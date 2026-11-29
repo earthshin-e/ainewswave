@@ -91,7 +91,24 @@
           "title": "최태원 'AI 인프라' 청사진 현실로…SK, 데이터센터 사업 가속",
           "link": "https://www.ebn.co.kr/news/articleView.html?idxno=1733049"
         }
-      ]
+      ],
+      "en": {
+        "title": "President Lee Pledges Government Support at Groundbreaking for GS's Donghae AI Data Center",
+        "points": [
+          "GS begins construction of Donghae AI data center on the 28th",
+          "President pledges to mobilize government capabilities for AI leadership",
+          "Outlets report the scale as 1.2 GW class, 2.4 GW and 30 trillion won"
+        ],
+        "body": [
+          "President Lee Jae-myung attended the groundbreaking ceremony for GS Group's artificial intelligence (AI) data center on the 28th at the Bukpyeong Second General Industrial Complex in Donghae, Gangwon Special Self-Governing Province, and said the government would mobilize its capabilities to make South Korea a leading AI nation. Digital Daily reported that the president said the government would mobilize all its capabilities so that Korea establishes global standards and sets the direction as a leading nation. iNews24 reported that he promised full government support to secure leadership in the global AI market and to revitalize the regional economy.",
+          "Media Today reported that, in his congratulatory remarks, the president said the whole world is waging a \"war without gunfire\" over AI technological superiority. EBN reported that the president said the government would mobilize all its capabilities so that Korea can establish itself as a leading nation in the AI hegemony race.",
+          "Outlets describe the scale differently. Techworld News wrote that construction has begun on the first phase of an AI data center campus totaling 2.4 gigawatts (GW), while Chosun Biz reported that the ceremony marked the start of a 1.2 GW-class AI data center. Chosun Biz wrote that it is the largest single facility in Asia. iNews24 reported that GS Group's 30 trillion won AI data center project is now on track, and EBN's headline described the project as the largest AI data center in Asia, with 30 trillion won invested.",
+          "Reports also covered the link to government policy. Techworld News and Chosun Biz noted that it came about five months after the government announced the \"Korea's Great Leap Forward three mega projects\" in June. Chosun Biz explained that the groundbreaking is the first case of starting construction of a GW-class AI data center among the three mega projects. EBN, citing the Ministry of Science and ICT, reported that the government plans to push in earnest institutional support for building large-scale AI infrastructure and the domestic development of related technologies.",
+          "iNews24 reported that GS Group plans to pool the group's core business capabilities in energy, power generation and construction to develop Donghae into a hub for its AI infrastructure business. In its headline, the outlet quoted GS Group Chairman Huh Tae-soo as calling the groundbreaking the starting point for a leap to a global hub.",
+          "The president also visited an AI data center site on the 21st. Digital Daily reported that he visited the construction site of SK's AI data center in Ulsan and stressed the significance of mega projects centered on major hubs nationwide to ease the concentration in Seoul and the capital region. EBN reported on the 26th that SK Group is giving concrete shape to its plan to transform into an \"AI infrastructure company\" through building the Ulsan AI data center and cooperating with global big tech.",
+          "Glossary: A gigawatt (GW) is a unit of power, with 1 GW equal to 1 billion watts, and it is used to express the size of a data center by its power capacity. An AI data center is a facility that houses and operates GPU servers used to train and run AI models."
+        ]
+      }
     },
     {
       "id": "h20261128-d7657bf70e7e",
@@ -149,7 +166,23 @@
           "title": "디노티시아, AI 스토리지 사업화 본격 시동…파트너 생태계 구축",
           "link": "https://it.chosun.com/news/articleView.html?idxno=3000000002037"
         }
-      ]
+      ],
+      "en": {
+        "title": "DNotitia Unveils Seahorse AI Storage, Combining Vector DB and AI Chip",
+        "points": [
+          "DNotitia unveils Seahorse AI Storage on the 27th",
+          "Combines a vector DB with a chip that accelerates AI data processing",
+          "VDPU cards and appliances to ship in Q2 next year"
+        ],
+        "body": [
+          "DNotitia held a product launch event for B2B IT industry attendees at the Imperial Palace Seoul in Seoul's Gangnam district on the 27th and unveiled \"Seahorse AI Storage.\" Digital Daily said the event was the company's first partner event, and Chosun Biz reported that DNotitia said it launched the product that day.",
+          "Outlets focus on different aspects of the product. Techworld News described it as a storage solution combining a vector database with a chip that accelerates AI data processing. Digital Daily reported that combining a vector DB with a semiconductor chip delivers full-stack data infrastructure, and wrote that a dedicated accelerator, the \"VDPU,\" was also unveiled. Chosun Biz described it as a product that lets companies search their documents, images and other holdings by meaning.",
+          "Digital Daily cited, as a headline quote, a remark made at the event that \"one unit replaces 10 CPU servers.\" The outlet reported that VDPU cards and appliances will be supplied in earnest from Q2 next year, and that the company will launch a B2B distributor and reseller partner network.",
+          "The business model is partner-centered. Chosun Biz reported that DNotitia shared how the product can be adopted, sold and deployed together with partners, and is looking for sales partners. Datanet said the event invited people from the cloud, system integration (SI), server and storage industries. IT Chosun reported that CEO Jung Moo-kyung said the party accessing data is shifting from people to AI and expressed his intention to find business opportunities together with partners.",
+          "Digital Today reported that over the past three years DNotitia has completed its product lineup by adding hardware based on a chip that accelerates AI data processing, following software and cloud, and that the company is entering the enterprise storage market with this product. Datanet described DNotitia as a company specializing in integrated long-term memory AI and semiconductor solutions.",
+          "Glossary: A vector database converts data such as documents and images into numerical vectors, stores them, and is used to find data with similar meaning. An accelerator refers to a chip built to process certain computations faster than a general-purpose CPU."
+        ]
+      }
     },
     {
       "id": "h20261128-d08a3e0e076a",
@@ -187,7 +220,21 @@
           "title": "오픈AI, 애플에 맞소송…\"공급망 압박·고용 계약으로 하드웨어 진출 방해\"",
           "link": "https://www.ddaily.co.kr/page/view/2026112806383187045"
         }
-      ]
+      ],
+      "en": {
+        "title": "OpenAI Countersues Apple in Trade Secrets Suit, Alleging Supply Chain Pressure",
+        "points": [
+          "OpenAI files counterclaim against Apple in U.S. federal court",
+          "Alleges pressure on suppliers and employment contracts hindered device development",
+          "Apple's trade secrets suit widens into a dispute between the two companies"
+        ],
+        "body": [
+          "OpenAI filed a countersuit (counterclaim) against Apple on the 27th (local time) in the U.S. District Court for the Northern District of California. EBN reported that OpenAI demanded damages and an end to the unlawful conduct on grounds including trade secret misappropriation, interference with contract performance and unfair competition. It is a response to Apple having first sued OpenAI for trade secret misappropriation.",
+          "Outlets stress different points. EBN wrote that OpenAI claimed Apple stole its confidential information. Digital Daily reported that OpenAI claimed Apple pressured suppliers to block cooperation, and also claimed that Apple blocked engineers from moving jobs through unfair employment contracts. AI Times reported that OpenAI claimed Apple pressured manufacturing partners to hinder the development of OpenAI's AI device, and also raised allegations of unfair employment contracts and trade secret misappropriation.",
+          "AI Times, citing reports by Bloomberg, Reuters and others, noted that the dispute is spreading beyond talent acquisition into competition over the hardware supply chain. Digital Daily summarized that the trade secrets suit Apple filed first has grown into an intellectual property dispute between the two companies.",
+          "Glossary: A counterclaim is a suit that a defendant files against the plaintiff within the same court proceeding. Trade secret misappropriation refers to acquiring or using, without permission, technology or business information that a company keeps confidential."
+        ]
+      }
     },
     {
       "id": "h20261128-2c26d4319d6f",
@@ -257,7 +304,23 @@
           "title": "마인드로직, 멀티 AI 플랫폼 ‘베이즈’에 바이브 코딩 탑재",
           "link": "https://www.datanet.co.kr/news/articleView.html?idxno=300392"
         }
-      ]
+      ],
+      "en": {
+        "title": "Amorepacific Runs Vibe Coding Training and Hackathon for About 360 Employees",
+        "points": [
+          "About 360 Amorepacific employees complete vibe coding training",
+          "Third vibe coding hackathon held on the 26th",
+          "Supports non-developer staff in building work programs themselves"
+        ],
+        "body": [
+          "Amorepacific is expanding \"vibe coding\" training, in which employees build work programs by conversing with AI. iNews24 reported that the company said on the 27th that it has run three rounds of training since August last year and about 360 employees have completed it.",
+          "Medical News reported that Amorepacific held the \"3rd Vibe Coding Hackathon\" on the 26th at Amore Hall in its global headquarters in Yongsan, Seoul, to strengthen employees' AI skills and practical application. The outlet described it as an attempt to build an organizational culture of solving workplace problems with AI.",
+          "Industry News reported that the company supports employees in developing the programs they need for work using AI and is pursuing a company-wide AI transformation (AX). Digital Daily wrote that the company is raising AI skills among employees in every function, from R&D to sales and production, and explained that the approach supports employees who are not professional developers in building the programs they need for work themselves.",
+          "This is not Amorepacific's only recent AI-related move. Kukmin Ilbo and Beta News reported that Amorepacific was invited to the \"Asia Beauty Tech Awards 2026\" held in Tokyo, Japan, on the 19th, where it presented the background to K-beauty's growth and the company's beauty tech innovation strategy. Beta News said CEO Kim Seung-hwan gave the keynote speech, and its headline presented the strategy as built around AI, devices and bio.",
+          "There was other coverage on the same theme. AI Times reported on the 26th that cases of public officials developing work programs themselves with AI are increasing in the public sector. Uses are varied, including business trip expense settlement, welfare program surveys and teacher personnel management, and the results include reduced work hours and replacing outside contractors. Datanet reported on the 20th that Mindlogic launched a vibe coding feature on its multi-AI platform \"Baze\" that lets users build and deploy apps through natural language conversation alone.",
+          "Glossary: Vibe coding is a way of building programs by describing the desired features to AI in natural language instead of writing code directly. AX is short for AI transformation, meaning applying AI across a company's operations and business to change them."
+        ]
+      }
     },
     {
       "id": "h20261128-b8ac7e35e71b",
@@ -320,7 +383,22 @@
           "title": "[시큐리티핫이슈] 누적된 '기술 부채' AI 공격 표적...국가기관 해킹 비상",
           "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=718588"
         }
-      ]
+      ],
+      "en": {
+        "title": "Aton CEO Woo Gil-soo: Financial Security Must Center on Verification Amid AI Hacking and Quantum Threats",
+        "points": [
+          "Says AI hacking and quantum computer threats are growing at once",
+          "Stresses financial security's focus shifting from detection to verification",
+          "Government to run intensive personal data protection inspections through February next year"
+        ],
+        "body": [
+          "Aton CEO Woo Gil-soo stressed that, in a financial environment where AI hacking and quantum computer threats are growing at the same time, the center of gravity of security must shift from \"detection\" to \"verification.\" Digital Today and Chosun Biz reported that Woo spoke on the 26th at \"Korea FinTech Week 2026\" at the aT Center in Yangjae, Seoul. Digital Today wrote that the talk took place at the \"Fintech Security Trends\" seminar. Techworld News described the same talk as an event on the 27th, so the date given differs.",
+          "Chosun Biz and Datanet reported that Woo spoke on the topic \"Growth and Development Direction of the Fintech Security and Authentication Industry.\" Datanet wrote that Aton presented a development direction for the financial security and authentication industry to respond to AI-based automated hacking and quantum computer threats. Techworld News reported that Woo stressed that, with AI hacking and the quantum computer's threat of breaking encryption approaching, the center of gravity of financial security should shift from the existing detection focus to a verification focus.",
+          "Digital Daily reported on the 27th that, as AI-powered hacking attacks spread and personal data breaches surge, the government is moving to an emergency response. It will strengthen the threat information sharing system among relevant ministries and begin intensive inspections of personal data protection practices at public institutions and private companies, and the headline states that the intensive inspection period runs through February next year.",
+          "Reports on the financial sector continued. Boannews summarized on the 24th that 2026 was the year AI automated hacking became reality for the financial sector, and wrote that the limits of the existing defense system, which relied on physical network separation and PC-installed security programs, were confirmed. The article covered both the \"Mythos\" shock in the first half and the open-source AI hacking tool \"Artex\" in the second half. Digital Today reported on the 26th that technical debt accumulated by putting off patches and upgrades is becoming a target of AI hacking attacks.",
+          "Glossary: A quantum computer computes using the principles of quantum mechanics, and concerns have been raised that it could break some existing encryption methods. Technical debt refers to the burden built up by taking shortcuts or putting off optimization in development or operations."
+        ]
+      }
     },
     {
       "id": "b20261128",
@@ -414,7 +492,22 @@
           "link": "https://www.aitimes.com/news/articleView.html?idxno=217896"
         }
       ],
-      "auto": true
+      "auto": true,
+      "en": {
+        "title": "Nov. 28 AI Briefing: Donghae AI Data Center Groundbreaking and OpenAI's Countersuit Against Apple",
+        "points": [
+          "GS Donghae AI data center breaks ground; president pledges support",
+          "OpenAI's countersuit against Apple widens device rivalry",
+          "Suspicions of Nvidia chips flowing into China and changes in the GPU rental market"
+        ],
+        "body": [
+          "President Lee Jae-myung attended the groundbreaking ceremony for GS Group's AI data center in Donghae, Gangwon Province, on the 28th and said the government would mobilize its capabilities. Chosun Biz described the data center as 1.2 GW class, Techworld News reported it as the first phase of a campus totaling 2.4 GW, and iNews24 reported it as a 30 trillion won project.",
+          "OpenAI filed a countersuit against Apple on the 27th (local time) in the U.S. District Court for the Northern District of California. Digital Daily reported that OpenAI claimed Apple pressured suppliers to block cooperation, and EBN reported that OpenAI demanded damages on grounds of trade secret misappropriation, interference with contract performance and unfair competition.",
+          "AI Times reported on the 28th that documents confirmed that Nvidia Blackwell chips, which are subject to export controls, were installed at a data center in Shanghai, China, linked to Alice Huang. Kukmin Ilbo reported, based on a CBS investigation released on the 26th (local time), that two U.S. companies that bought Nvidia chips in bulk are owned by Chinese companies.",
+          "In an article headlined that GPU rental prices fell 35%, EBN reported an analysis that this should be seen not as a collapse in AI demand but as a normalization of excess profits caused by supply shortages. The article noted that restructuring among GPU rental operators that grew their business by relying on borrowing will accelerate.",
+          "According to AI Times, a culture of giving among founders and researchers who built great wealth from Anthropic's initial public offering (IPO) is drawing attention. At least 50 current and former employees, including CEO Dario Amodei, have pledged to give away 10% or more of their lifetime income, and the headline stated that the co-founders had decided to donate 80% of their shares."
+        ]
+      }
     },
     {
       "id": "s20261128-d86b1e4d134d",
@@ -464,7 +557,21 @@
           "link": "https://www.aitimes.com/news/articleView.html?idxno=217891"
         }
       ],
-      "auto": true
+      "auto": true,
+      "en": {
+        "title": "Two U.S. Firms That Bought Nvidia AI Chips Found to Be Owned by Chinese Companies",
+        "points": [
+          "Two U.S. companies bought Nvidia AI chips in bulk",
+          "CBS and C4ADS investigation: actually owned by Chinese firms",
+          "Reports say chips flowed into China via Southeast Asia"
+        ],
+        "body": [
+          "Two Silicon Valley companies in the United States that bought Nvidia's most advanced AI chips in bulk were found to be actually owned by Chinese companies. Kukmin Ilbo reported on the 26th (local time) that this was confirmed in an investigation CBS conducted jointly with the Center for Advanced Defense Studies (C4ADS), a security-focused nonprofit.",
+          "Digital Today reported that Nvidia had supplied its most advanced GPUs to two U.S.-based priority partners, but both turned out to be effectively controlled by Chinese companies. Digital Daily wrote that signs were detected that these chips were rerouted into China via Southeast Asia, and gave the date the investigation was released as the 25th (local time), which differs from Kukmin Ilbo's date.",
+          "The trend has continued recently. AI Times reported on the 23rd that Chinese national Li Ming had been named as a key operator of a trading network suspected of diverting Nvidia's advanced AI chips to China via Southeast Asia. On the 28th, it reported that documents confirmed that Nvidia Blackwell chips, which are subject to export controls, were installed at a data center in Shanghai, China, linked to Alice Huang. The article wrote that even the serial numbers and manufacturer of the large server racks that CEO Jensen Huang had said were difficult to smuggle because of their size and weight were revealed.",
+          "Glossary: A GPU is a graphics processing unit, widely used to train and run AI models because it can easily process large volumes of computation at the same time."
+        ]
+      }
     },
     {
       "id": "s20261128-9e04338d65b3",
@@ -502,7 +609,21 @@
           "link": "https://www.ebn.co.kr/news/articleView.html?idxno=1733299"
         }
       ],
-      "auto": true
+      "auto": true,
+      "en": {
+        "title": "Bank of England: AI Firms' Surging Borrowing Raises Financial Market Risk",
+        "points": [
+          "Bank of England flags surge in AI firms' borrowing as a risk",
+          "Funds concentrate in data center investment; financing grows complex",
+          "Analysis of GPU rental industry restructuring also reported"
+        ],
+        "body": [
+          "The Bank of England (BOE), Britain's central bank, flagged the surge in AI companies' borrowing as a risk to global financial markets. Newsis reported that the analysis says huge sums are flowing into data center investment and financing structures are growing complex, raising the chance that a shock in one market spreads to another.",
+          "Digital Today, citing Reuters, reported on the 26th (local time) that the Bank of England warned in its semiannual Financial Stability Report that a surge in borrowing by AI companies and governments has raised risks to the global financial system. The outlet said the report also mentioned rising prices and interest rates amid the prolonged Middle East conflict. Newsis focused on AI companies' borrowing, while Digital Today also included government borrowing, a difference between the two.",
+          "Related analysis appeared around the same time. In an article on the 28th headlined that AI GPU rental prices fell 35%, EBN reported an analysis that the drop in rental prices should be seen as a normalization of excess profits caused by supply shortages rather than a slowdown in AI demand. The article noted that growth in the AI infrastructure market will continue, but restructuring among GPU rental operators that grew their business by relying on borrowing will accelerate.",
+          "Glossary: A financial stability report is a report that a central bank publishes regularly after reviewing risk factors in the financial system."
+        ]
+      }
     },
     {
       "id": "h20261127-9963b31b4943",
