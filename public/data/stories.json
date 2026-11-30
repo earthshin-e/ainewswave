@@ -84,7 +84,23 @@
           "title": "엔젤로보틱스 나동욱 이사, 국산 재활로봇의 임상 검증부터 해외 진출까지…보건복지부 장관표창",
           "link": "https://www.venturesquare.net/1131887"
         }
-      ]
+      ],
+      "en": {
+        "title": "Angel Robotics Officially Launches Robot Physical Intelligence Platform \"phorce\"",
+        "points": [
+          "Angel Robotics launches robot physical intelligence platform \"phorce\"",
+          "Bundles multiple actuator modules to control an entire robot",
+          "Opens wearable robot control technology to outside developers"
+        ],
+        "body": [
+          "Angel Robotics (CEO Kong Kyoung-chul) announced on the 30th that it has officially launched \"phorce,\" a robot physical intelligence platform. Phorce is a platform that bundles multiple actuator modules to control the movement of an entire robot. iNews24 introduced phorce as a hardware control engine that lowers the barrier to robot development.",
+          "AI Times reported that with the platform, control algorithms and AI models can be validated on real robots right away, without separately developing drive units and controllers. Datanet introduced phorce as playing the role of a \"robot hardware engine,\" and EBN wrote that the company is opening its in-house hardware control technology to outside developers to broaden the physical AI market. Robot Newspaper (로봇신문) and Techworld News spelled out phorce's full name as Physics-ready Onboard Robot Control Engine.",
+          "Outlets described the company's background in different ways. Medical Newspaper (의학신문) introduced Angel Robotics as a company that has led the medical and rehabilitation wearable robot market, and reported that it aims to expand the precise control capabilities built up in clinical settings into a general-purpose robot ecosystem and leap forward as a physical AI platform company. Hellot (헬로티) wrote that it is expanding into a platform business that opens up the hardware and control technology accumulated through wearable robot development and supplies physical-AI-based technology.",
+          "Robot Newspaper (로봇신문) and Techworld News reported that the launch gives concrete form to the business direction the company laid out when Kong Kyoung-chul was appointed CEO in October.",
+          "In recent Angel Robotics news, the company announced that Chief Medical Officer (CMO) Director Na Dong-wook received a Minister of Health and Welfare commendation in the 2026 government awards for contributors to health and medical technology promotion. Robot Newspaper (로봇신문) reported that the company announced this on the 26th, and VentureSquare explained that Na was recognized for contributions to the development, commercialization, clinical validation and overseas expansion of a domestically made wearable gait rehabilitation robot.",
+          "Glossary: An actuator is a drive device that receives energy such as electricity and actually moves parts such as a robot's joints. Physical AI refers to technology in which a device with a physical body, such as a robot, perceives and judges its surroundings with AI and moves accordingly."
+        ]
+      }
     },
     {
       "id": "h20261130-a391ee3db3d4",
@@ -148,7 +164,23 @@
           "title": "롯데이노베이트, AI·자동화 기술 앞세워 대외 사업 확대 가속",
           "link": "https://www.datanet.co.kr/news/articleView.html?idxno=300590"
         }
-      ]
+      ],
+      "en": {
+        "title": "Lotte Innovate Tests Humanoid Parking Guidance at Lotte World Tower Underground Parking Lot",
+        "points": [
+          "Humanoid trial at Lotte World Tower underground parking lot",
+          "Parking guidance test runs from the 30th through Dec. 18",
+          "Expanding physical-AI-based robots-as-a-service business"
+        ],
+        "body": [
+          "Lotte Innovate, together with Lotte Properties, will run a proof of concept (PoC) for humanoid-based parking guidance in the underground parking lots of Lotte World Tower and Lotte World Mall from the 30th through Dec. 18. Daily Elec (디일렉), Datanet and EBN gave the same period, while Chosun Biz, putting the focus on Lotte Properties deploying the humanoid, wrote that it runs from that day through the 18th of next month.",
+          "The outlets described the trial as an extension of existing deployments. Daily Elec (디일렉) reported that it extends the reach of physical AI technology to parking lots after convenience stores and stair walking, and EBN also wrote that it extends the humanoid's reach to the parking lot of a large complex after convenience stores.",
+          "Chosun Biz reported that Lotte Properties will review whether it can introduce physical AI across building management, starting with parking guidance. iNews24 and Datanet summarized Lotte Innovate's business strategy. According to the two outlets, the company plans to expand its robots-as-a-service (RaaS) business based on its robot perception, learning and control technologies and an integrated control platform, and to speed up robot transformation (RX) at industrial sites.",
+          "EBN explained that the strategy is to validate the technology at real industrial sites and pursue commercialization of robots as a service.",
+          "Earlier, Datanet reported that Lotte Innovate is widening its external business base by winning a series of orders in manufacturing, logistics and rail. It wrote that the company plans to add outside customers based on its experience accumulated at group companies and various industrial sites, and to respond to industry-specific digital transformation demand by combining AI and automation technologies.",
+          "Glossary: A proof of concept (PoC) is a process of testing in a realistic environment whether a technology is usable before it is fully introduced. Robots as a service (RaaS) refers to using robots like a service rather than buying them outright."
+        ]
+      }
     },
     {
       "id": "h20261130-4c1a325d4880",
@@ -205,7 +237,22 @@
           "title": "챗GPT 4년, '일 맡기는 AI'로…오픈AI \"韓 닷츠 이용 세계 3위\"",
           "link": "https://www.betanews.net/article/view/beta202611300124"
         }
-      ]
+      ],
+      "en": {
+        "title": "ChatGPT Turns 4: Korea Ranks No. 3 Worldwide in Users of OpenAI Agent \"Dots\"",
+        "points": [
+          "ChatGPT marks 4th anniversary, OpenAI releases 2026 review",
+          "Korean weekly users up more than 40% in a year",
+          "Korea ranks No. 3 in the world for weekly Dots users"
+        ],
+        "body": [
+          "On the 30th, the fourth anniversary of ChatGPT's release, OpenAI released the \"ChatGPT 2026 Review\" and an analysis of usage in Korea. Beta News reported that the company's explanation is that conversational AI that used to answer questions has changed in character into a personal AI agent that keeps handling work users hand off even after the conversation ends.",
+          "Outlets worded the Korean user figures slightly differently. IT Chosun reported that weekly active ChatGPT users in Korea grew more than 40% from a year earlier, and Digital Daily wrote that weekly users in Korea grew by more than 40% in a year. Chosun Biz and IT Chosun reported that Korea ranks No. 3 in the world by weekly active users of OpenAI's personal AI agent \"Dots.\"",
+          "Outlets differed on Korea's ranking in paid ChatGPT Pro subscribers. Chosun Biz wrote that Korea is in the top five worldwide, while Digital Daily put fifth place in Pro subscriptions in its headline.",
+          "Changes in how people use it were also noted. Techworld News reported that Korean users' usage is expanding from simple question-and-answer to file analysis, voice conversations and carrying out work with AI agents. iNews24 reported that OpenAI said on the 30th that it is expanding its role from conversational AI to a personal AI agent that keeps handling work users hand off.",
+          "Glossary: An AI agent is an AI that plans and carries out multiple steps of work on its own to achieve a goal entrusted by the user. Weekly active users refers to the number of users who used the service at least once during a week."
+        ]
+      }
     },
     {
       "id": "h20261130-6d272348a6ba",
@@ -274,7 +321,22 @@
           "title": "[헬로AX] 제조 AX로 생산성 28.6% 향상…코오롱베니트, AI 기반 공장 운영 고도화",
           "link": "https://www.hellot.net/news/article.html?no=116683"
         }
-      ]
+      ],
+      "en": {
+        "title": "Kolon Benit Selected as Partner Institution for Ministry of SMEs and Startups' 2027 Win-Win AX Leading Model",
+        "points": [
+          "Kolon Benit selected as partner institution for win-win AX leading model",
+          "Up to 1.2 billion won per company for 63 manufacturers next year",
+          "Participates in a consortium with the Korea Productivity Center"
+        ],
+        "body": [
+          "Kolon Benit announced on the 30th that it was selected as a partner institution in the win-win AX (AI transformation) leading model category of the Ministry of SMEs and Startups' \"2027 Smart Factory Deployment Support Program.\" According to Datanet, Kolon Benit is participating in a consortium with the Korea Productivity Center, with the Korea Productivity Center as the lead institution and Kolon Benit as the partner institution.",
+          "Daily Elec (디일렉) summarized the nature of the program. The explanation is that it is a government program that uses the manufacturing innovation experience and AI technology of large companies to support AX at small and midsize manufacturers. Tech M reported that the government will support AX at 63 small and midsize manufacturers next year with up to 1.2 billion won per company, and that program costs are shared among the government, large companies and manufacturers. According to Tech M, major Korean IT companies such as LG CNS, Naver Cloud and POSCO DX are participating in the program alongside Kolon Benit.",
+          "Digital Daily reported that Kolon Benit plans to standardize the manufacturing data and AI leading models it validated this year as lead institution and help spread them to more small and midsize manufacturers. Hellot (헬로티) wrote that Kolon Benit will cooperate with the government and public institutions to spread AI technology and operating know-how validated at manufacturing sites.",
+          "In recent Kolon Benit news, domestic supply of Cohesity's AI data assistant \"Gaia\" is moving into full swing. iNews24 reported on the 25th that the product helps companies search and analyze their stored backup and archive data with generative AI. Earlier, Hellot (헬로티) covered Kolon Benit's AI-based factory operations upgrades in an article headlined \"28.6% Productivity Gain From Manufacturing AX.\"",
+          "Glossary: AX is short for AI transformation, referring to a company introducing AI across its work and production processes to change how it operates. A smart factory is a factory that uses information and communication technology to automate production and manage it with data."
+        ]
+      }
     },
     {
       "id": "h20261130-243eb9b89a6c",
@@ -343,7 +405,22 @@
           "title": "커지는 국방 AI 예산… 통신·플랫폼 기업, 전담 TF 꾸리고 軍과 협력 강화",
           "link": "https://biz.chosun.com/it-science/ict/2026/11/25/OUQXWLVLHFESTCCI367F5JWZYM"
         }
-      ]
+      ],
+      "en": {
+        "title": "Naver Cloud to Develop AI Analysis Technology for Navy Maritime Information",
+        "points": [
+          "Naver Cloud and the Navy to develop AI analysis of maritime information",
+          "Aims to support operational decisions and search and rescue",
+          "Plans to link maritime information systems and demonstrate drift prediction"
+        ],
+        "body": [
+          "Naver Cloud announced on the 30th that it will develop technology that fuses and analyzes the Navy's maritime data with AI to support operational decision-making and search and rescue. EBN introduced it as a memorandum of understanding on maritime domain awareness (MDA) and AX with the Navy Maritime Information Group and Hannam University's National MDA Research Center. Techworld News and AI Newspaper (인공지능신문) wrote that the agreement was signed on the 27th.",
+          "EBN explained that the agreement aims to link the nine maritime information systems the Navy operates separately and strengthen AI-based data analysis capabilities. IT Chosun reported that the plan is to link separately operated information systems for maritime, weather and terrain data and use AI for the Navy's operational decision-making and maritime search and rescue work.",
+          "Digital Daily reported the specifics of the demonstration. The plan is to demonstrate technology that combines maritime, weather and terrain data to analyze whether an operation can be carried out, and that predicts a drifting person's path in the water to recommend vessels suited for the search. AI Newspaper (인공지능신문) framed it as defense AX, and Datanet put in its headline that AX is being pursued from operational support to search and rescue.",
+          "Earlier reports covered the defense AX market. Chosun Biz reported that telecom and IT companies are forming dedicated organizations to win defense AX contracts, saying KT and Naver Cloud set up dedicated defense AX task forces (TFs) and SK Telecom created an enterprise TF covering the public sector, defense and B2B.",
+          "Glossary: Maritime domain awareness (MDA) is the activity of gathering maritime-related information, such as ship movements and weather at sea, to understand the situation. A task force (TF) is an organization formed temporarily for a specific task."
+        ]
+      }
     },
     {
       "id": "b20261130",
@@ -560,7 +637,25 @@
           "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=719031"
         }
       ],
-      "auto": true
+      "auto": true,
+      "en": {
+        "title": "Nov. 30 AI Briefing: Angel Robotics phorce Launch, ChatGPT at 4 and KT's New Model",
+        "points": [
+          "Physical AI platform launch and field trials follow in succession",
+          "ChatGPT agent and KT high-efficiency model unveiled",
+          "AI transformation support and data center power cooperation expand"
+        ],
+        "body": [
+          "Angel Robotics officially launched its robot physical intelligence platform \"phorce\" on the 30th. It is a platform that bundles multiple actuator modules to control the movement of an entire robot, and AI Times reported that control algorithms and AI models can be validated on real robots without separately developing drive units and controllers. Hellot (헬로티) explained that it is a platform business that opens up the hardware and control technology accumulated through wearable robot development.",
+          "Naver Cloud will work with the Navy Maritime Information Group and Hannam University's National MDA Research Center to develop technology that analyzes maritime data with AI. Digital Daily reported that the plan is to demonstrate technology that combines maritime, weather and terrain data to analyze whether an operation can be carried out and predicts the drift path of a person in the water. EBN explained that it links the nine maritime information systems the Navy operates separately.",
+          "OpenAI released the \"ChatGPT 2026 Review\" for ChatGPT's fourth anniversary. Chosun Biz and IT Chosun reported that Korea ranks No. 3 in the world by weekly active users of the personal AI agent \"Dots,\" and IT Chosun reported that weekly active ChatGPT users in Korea grew more than 40% from a year earlier.",
+          "KT unveiled its in-house AI model \"Mi:eum K 3.0 Pro\" on the 30th. AI Times reported that it can run on a single Nvidia B200 GPU for inference, and Hellot (헬로티) wrote that it can operate with up to 80% less computing resources than competing models. Daily Elec (디일렉) explained that it has improved reasoning, coding and external tool use.",
+          "Kolon Benit was selected as a partner institution in the win-win AX leading model category of the Ministry of SMEs and Startups' 2027 Smart Factory Deployment Support Program. Tech M reported that the government will support AX at 63 small and midsize manufacturers next year with up to 1.2 billion won per company. Datanet explained that the Korea Productivity Center serves as the lead institution.",
+          "Lotte Innovate, together with Lotte Properties, will run a humanoid parking guidance trial in the underground parking lots of Lotte World Tower and Lotte World Mall from the 30th through Dec. 18. Daily Elec (디일렉) reported that it extends the reach to parking lots after convenience stores and stair walking.",
+          "SK ecoplant and Hyosung Heavy Industries will jointly develop a next-generation power system for AI data centers. The two companies signed a memorandum of understanding on the 25th, and EBN reported that as of 2:32 p.m. on the 30th, Hyosung Heavy Industries shares were trading at 1,883,000 won, up 9.22% from the previous trading day.",
+          "A senior vice president at Google DeepMind cited recursive self-improvement as the reason for improved Gemini performance and shorter release cycles for new models. EBN reported that DeepMind's policy is to achieve artificial general intelligence (AGI) while keeping human control."
+        ]
+      }
     },
     {
       "id": "s20261130-6d82bccf7c38",
@@ -624,7 +719,23 @@
           "link": "https://biz.chosun.com/it-science/ict/2026/11/25/OUQXWLVLHFESTCCI367F5JWZYM"
         }
       ],
-      "auto": true
+      "auto": true,
+      "en": {
+        "title": "KT Unveils AI Model \"Mi:eum K 3.0 Pro\" With Reduced Computing Needs",
+        "points": [
+          "KT unveils in-house AI model \"Mi:eum K 3.0 Pro\"",
+          "Runs inference on a single Nvidia B200",
+          "Stronger reasoning, coding and tool use"
+        ],
+        "body": [
+          "KT unveiled \"Mi:eum K 3.0 Pro,\" its in-house AI model with strengthened high-difficulty reasoning and agentic AI task performance, on the 30th. Daily Elec (디일렉) reported that it released the official version and explained that it improves reasoning, coding and external tool use compared with the previous model.",
+          "The burden of computing resources stood out most. AI Times reported that KT is targeting the enterprise market with a high-efficiency structure that can run on a single Nvidia B200 GPU for inference, and put a reduction in computing resources of up to 80% in its headline. Hellot (헬로티) wrote that it can operate with up to 80% less computing resources than competing models. EBN put the fact that it runs on one GPU in its headline.",
+          "EBN reported that the model inherits the previous version's Korean-language processing and AI reliability technologies and adds agentic AI functions that complete work on their own. Daily Elec (디일렉) explained that it strengthens agentic AI functions that connect multiple systems to automatically handle complex tasks.",
+          "iNews24, citing KT, reported that in a global AI model evaluation the model scored higher than models from some companies taking part in the government's project to build independent AI foundation models. Korea NGO Newspaper (한국NGO신문) reported the model's release the same day, together with news that KT is running a promotion for foreign customers living in Korea.",
+          "Earlier, Chosun Biz reported that KT has set up a dedicated defense AX task force (TF) together with Naver Cloud.",
+          "Glossary: Agentic AI refers to AI that plans and carries out multiple tasks on its own to achieve a goal, without a person instructing each step. A GPU is a chip that processes large amounts of computation at once and is widely used to run AI models."
+        ]
+      }
     },
     {
       "id": "s20261130-e78a5b9fb925",
@@ -681,7 +792,22 @@
           "link": "https://www.aitimes.com/news/articleView.html?idxno=217845"
         }
       ],
-      "auto": true
+      "auto": true,
+      "en": {
+        "title": "Hyundai Motor and Jeonbuk National University Hospital Team Up on Saemangeum Employee Medical Support and Physical AI",
+        "points": [
+          "Hyundai Motor signs agreement with Jeonbuk National University Hospital",
+          "Builds medical support system for Saemangeum employees and families",
+          "Cooperation on physical AI research, including hospital robot trials"
+        ],
+        "body": [
+          "On the 30th, Hyundai Motor signed a memorandum of understanding (MOU) with Jeonbuk National University Hospital on medical support and physical AI research cooperation to improve living conditions in the Saemangeum and Gunsan area. iNews24 reported that, ahead of the Saemangeum AI Valley project, the aim is to put in place a medical support system for employees working there and their families. IT Chosun also led with building a medical support system for employees and their families.",
+          "Another pillar of the cooperation is robot trials. Digital Daily reported that they will pursue trials of logistics and service robots inside the hospital while also working to secure the medical infrastructure needed for the Saemangeum AI Valley project. IT Chosun explained that they will pursue physical AI research and trials to apply the group's technological capabilities, such as robotics, in medical settings.",
+          "Kukmin Ilbo reported that the plan is to improve living conditions in line with Hyundai Motor Group's 9 trillion won investment in Saemangeum and to bring robot technology into medical settings. The outlets worded the recipients of the medical support differently: Kukmin Ilbo wrote Saemangeum industrial complex workers, while iNews24 and IT Chosun wrote employees and their families.",
+          "Recent reports on Hyundai Motor Group's robotics also continued. Robot Newspaper (로봇신문) reported that SoftBank completed its acquisition of the Robotics and AI Institute (RAI Institute) under Hyundai Motor Group. AI Times reported that LG Uplus announced on the 27th that it completed a technology trial applying 5G standalone (SA) mode to robots in actual operation with Hyundai Motor and Kia's Robotics Lab.",
+          "Glossary: Physical AI is technology in which a physical device such as a robot perceives and judges its environment with AI and moves accordingly. Living conditions refers to the living environment, such as medical care, education and housing, that people need to live and work in a region."
+        ]
+      }
     },
     {
       "id": "s20261130-7d9e70890af2",
@@ -744,7 +870,22 @@
           "link": "https://www.inews24.com/view/2030641"
         }
       ],
-      "auto": true
+      "auto": true,
+      "en": {
+        "title": "SK ecoplant and Hyosung Heavy Industries to Jointly Develop Next-Generation Power System for AI Data Centers",
+        "points": [
+          "SK ecoplant and Hyosung Heavy Industries to co-develop power system",
+          "Power equipment reflected from the AI data center design stage",
+          "Hyosung Heavy Industries up 9.22% intraday on the 30th"
+        ],
+        "body": [
+          "SK ecoplant and Hyosung Heavy Industries will jointly develop a next-generation power system for AI data centers. Daily Elec (디일렉), EBN and Electimes (전기신문) reported that SK ecoplant announced on the 30th that it signed a memorandum of understanding (MOU) with Hyosung Heavy Industries on the 25th at its headquarters in Susong-dong, Jongno District, Seoul, for technology cooperation on next-generation power infrastructure for AI data centers.",
+          "EBN explained that the plan is to reflect the characteristics of power equipment from the data center design stage and push on-site application of new power technologies. iNews24 reported that SK ecoplant aims to add next-generation power system design and integration technology to its existing engineering, procurement and construction (EPC) capabilities to respond to the growing power demand of increasingly advanced AI data centers. Electimes (전기신문) reported that it will strengthen system integration capabilities by linking power infrastructure design with next-generation power technology.",
+          "Shares also moved after the news emerged. EBN reported that as of 2:32 p.m. on the 30th on the KOSPI market, Hyosung Heavy Industries was trading at 1,883,000 won, up 159,000 won, or 9.22%, from the previous trading day.",
+          "Earlier, iNews24 reported that SK ecoplant introduced \"AXen,\" a design-specialized AI platform, to cut repetitive review work in the design process. The same outlet reported that SK ecoplant is pursuing technology cooperation with startups and small and midsize companies to improve power and cooling efficiency at AI data centers and automate design and construction work.",
+          "Glossary: EPC is a construction business model in which one company handles design, procurement and construction together. An MOU is a memorandum of understanding that confirms in writing the intent and scope of cooperation before a formal contract."
+        ]
+      }
     },
     {
       "id": "s20261130-de33855b3c37",
@@ -801,7 +942,22 @@
           "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=717754"
         }
       ],
-      "auto": true
+      "auto": true,
+      "en": {
+        "title": "Google DeepMind Executive Credits AI Recursive Self-Improvement for Gemini Performance Gains",
+        "points": [
+          "DeepMind executive cites self-improvement behind Gemini's leap",
+          "Contributed to shorter release cycles for new models",
+          "Policy of achieving AGI while keeping human control"
+        ],
+        "body": [
+          "A senior vice president at Google DeepMind cited recursive self-improvement as the reason for improved Gemini performance and shorter release cycles for new models. IT Chosun explained that it is a method in which AI upgrades itself and reflects the results in the next stage of development. Chosun Biz reported it as advances in recursive self-improvement (RSI) technology. The outlets also spelled the executive's name differently in Korean: IT Chosun wrote 카부쿠오글루, while EBN and Chosun Biz wrote 카부쿠오을루.",
+          "EBN reported that DeepMind is speeding up model development based on technology that lets AI improve its own performance, and that its policy is to ultimately achieve artificial general intelligence (AGI) on par with human intelligence while keeping human control. Chosun Biz wrote that the remarks came on the 29th (local time).",
+          "Digital Today reported that Google, which had been seen as lagging OpenAI and Anthropic in the race for frontier AI models, is now getting a different assessment. It explained that Google released several models in a short time and also posted impressive results on benchmarks.",
+          "Earlier, AI Times reported that OpenAI research vice president Noam Brown said recursive self-improvement is not fundamentally different from the process by which humanity has developed new technologies using existing ones. On DeepMind, Digital Today reported that it released \"gBench,\" a benchmark framework that comprehensively evaluates AI model performance and service operation capability, as open source.",
+          "Glossary: Recursive self-improvement refers to a cycle in which AI improves its own performance or development process and uses the result in the next round of improvement. A benchmark is a set of evaluation tasks created to compare the performance of different AI models on the same standard."
+        ]
+      }
     },
     {
       "id": "h20261129-c997c2d2bf13",
