@@ -877,7 +877,23 @@
           "title": "파네시아, SK 'K-AI 얼라이언스' 출격… \"CXL 기반 메모리 중심 소버린 AIDC 구축\"",
           "link": "https://www.ddaily.co.kr/page/view/2026112715544495873"
         }
-      ]
+      ],
+      "en": {
+        "title": "SK Sets Goal of 100 Member Companies and 100 Trillion Won in Value for K-AI Alliance",
+        "points": [
+          "K-AI Alliance Seoul Meetup 2026 held",
+          "Goal of 100 member companies and 100 trillion won in corporate value",
+          "Aims for a virtuous cycle of investment, revenue and reinvestment"
+        ],
+        "body": [
+          "The SK AI Committee has set a goal of growing the K-AI Alliance, a group of Korean and international artificial intelligence (AI) companies, to 100 member companies and 100 trillion won in corporate value. Chosun Biz reported that the SK AI Committee announced on the 29th that it had held the K-AI Alliance Seoul Meetup 2026, while Digital Daily and AI Newspaper (인공지능신문) reported that the event took place on the 27th at the Walkerhill Hotel in Seoul.",
+          "The outlets described the core of the plan as a structure that links AI industry investment, now concentrated in infrastructure, to service revenue. Digital Daily wrote that the plan is to develop a growth structure focused on infrastructure investment into a virtuous cycle of creating customer value, securing revenue and reinvesting in infrastructure. IT Chosun and EBN also reported that the strategy is to build a virtuous cycle running from AI infrastructure investment to service revenue and reinvestment.",
+          "AI Newspaper (인공지능신문) reported that the SK AI Committee (chaired by Yoo Young-sang) is moving to build an \"AI Flywheel\" by pooling companies' technology and business capabilities, from AI chips to infrastructure, models, services and applications. iNews24 wrote that it brings together companies' capabilities in each area, from AI chips to infrastructure, models and services.",
+          "The outlets worded the alliance's scope slightly differently. Chosun Biz, iNews24 and IT Chosun wrote that it involves cooperation among Korean and international AI companies, while EBN described it as an alliance of Korean AI companies. All outlets gave the same targets: 100 member companies and 100 trillion won in corporate value.",
+          "An AI infrastructure panel was also held at the event. Daily Elec (디일렉) reported that Jung Myoung-soo, CEO of AI interconnect company Panmnesia, took part in the panel on the 27th. iNews24 reported that Panmnesia presented a strategy for building memory-centered next-generation AI infrastructure, while Daily Elec described it as a memory-centered next-generation AI data center architecture and ways to use Compute Express Link (CXL). Digital Daily wrote that it is a strategy for building a CXL-based, memory-centered sovereign AI data center.",
+          "Glossary: CXL (Compute Express Link) is an open interconnect standard for quickly connecting devices such as CPUs, memory and accelerators. An interconnect is a connection technology that links chips and devices inside and outside servers so they can exchange data."
+        ]
+      }
     },
     {
       "id": "h20261129-b6d759060f2b",
@@ -940,7 +956,22 @@
           "title": "KT, 중소·벤처와 만든 기술 사업화…우수 협력과제 6건 시상",
           "link": "https://www.ddaily.co.kr/page/view/2026112713320510353"
         }
-      ]
+      ],
+      "en": {
+        "title": "KT Launches AI Marketing Service SomaAI on Small Business Platform Sajangeasy",
+        "points": [
+          "KT officially launches SomaAI on Sajangeasy",
+          "Business growth report revamped as sales report",
+          "Supports everything from store promotion to performance analysis"
+        ],
+        "body": [
+          "KT has officially launched the AI marketing service \"Small Business Marketing AI (SomaAI)\" on \"Sajangeasy,\" its integrated platform for small business owners. iNews24, AI Newspaper (인공지능신문), Digital Today and Chosun Biz reported that KT announced the news on the 29th. KT also revamped its existing \"Business Growth Report\" as the \"Sales Report.\"",
+          "Each outlet highlighted a different aspect of what the service does. IT Chosun reported that users can create promotional content and post it to social media (SNS) without dedicated marketing staff, and can check changes in sales that result from marketing activities. AI Newspaper (인공지능신문) highlighted in its headline that the service supports promotion planning, content creation and performance analysis, and described it as a strengthened AI-based integrated service that supports small business owners' store promotion and management. Chosun Biz said in its headline that it recommends marketing based on store and weather data.",
+          "Digital Today reported how it was developed. The outlet wrote that KT developed SomaAI jointly with AI technology company Connectbrick. AI Newspaper (인공지능신문) named Park Yoon-young as KT's CEO.",
+          "Also on the 27th of the same month, an event revealed results of cooperation between KT and small and midsize ventures. Platum reported that KT and the Gyeonggi Center for Creative Economy and Innovation held the \"2026 Bloom Together Results Sharing Session\" on the 27th at the KT Pangyo Building in Seongnam, Gyeonggi Province, where cooperation results such as a marketing AI agent added to KT's small business platform and an insurance claims support app were presented. Digital Daily said in its headline that six outstanding joint projects received awards at the event, held for the government's \"2026 Win-Win Growth Week.\"",
+          "Glossary: An AI agent is an AI service designed to take a goal set by the user and carry out the necessary tasks on its own by breaking them into multiple steps."
+        ]
+      }
     },
     {
       "id": "h20261129-4ce426df51de",
@@ -1029,7 +1060,24 @@
           "title": "삼성전자, DX 인사서 '로봇·AI' 방점…휴머노이드 기술리더 중용",
           "link": "https://www.ebn.co.kr/news/articleView.html?idxno=1732754"
         }
-      ]
+      ],
+      "en": {
+        "title": "Samsung Electronics to Unveil Its In-House Humanoid for the First Time at CES 2027 in January",
+        "points": [
+          "Samsung's in-house humanoid to debut at CES 2027",
+          "Combines dexterous hand manipulation with foldable phone hinge technology",
+          "First result half a year after the RX Business Office launched"
+        ],
+        "body": [
+          "Samsung Electronics will unveil its in-house developed humanoid for the first time at CES 2027 in Las Vegas in January next year. Chosun Biz, Digital Daily, Bloter and Tech M reported the news on the 29th. Tech M wrote that CES 2027 will run from Jan. 6 to 9, 2027 (local time).",
+          "The outlets cite different sources for the unveiling plan. Digital Today, citing a Reuters report, said Samsung Electronics showed a humanoid prototype to its board last week and plans to show it to the public in January next year. Tech M cited the industry as its source. iNews24 reported that Samsung Electronics' board visited the development site of the humanoid to be unveiled at CES 2027 and reviewed its technological competitiveness and commercialization strategy.",
+          "The technology's focus is the hand. Chosun Biz said in its headline that it focuses on dexterous hand manipulation, and Digital Daily reported that it is a robot hand using foldable phone hinge technology that focuses on precise manipulation. iNews24 also said in its headline that it incorporates foldable technology. Digital Daily wrote in its headline that it targets manufacturing sites.",
+          "The organizational background was also reported. Chosun Biz and Digital Daily wrote that Samsung Electronics created a dedicated robotics organization reporting directly to the CEO in July, and Bloter explained that the organization is the RX Business Office and that this is its first official result since launching half a year ago. Tech M also reported it as the first product of the Robotics Experience (RX) Business Office.",
+          "Related reports continued over the past two weeks. Chosun Biz reported on the 24th that the humanoid is equipped with 40 motors in total, 20 in each hand, to achieve precise hand movements, and is being developed with the goal of performing tasks at the level of assembling a smartphone. Robot Newspaper (로봇신문) reported on the 25th that interest is building in the robotics industry as the possibility emerged that Samsung Electronics will show a bipedal humanoid for the first time, and that many robot companies will exhibit at CES 2027. A report on the 24th also said a technical expert from the RX Business Office was promoted in Samsung Electronics' 2027 regular executive reshuffle. Digital Daily reported that 131 people in total were promoted in the reshuffle, and EBN reported that talent who led humanoid hardware and physical AI technology development were promoted together.",
+          "Bloter on the 29th also examined the humanoid rivalry between Hyundai Motor Group and Samsung Electronics. According to the outlet, Hyundai Motor Group is building a mass-production base by combining Boston Dynamics' technology with its existing auto parts supply chain, while Samsung Electronics is leading with the precision manufacturing technology it has accumulated in producing electronics. Digital Today noted that China's Unitree, Tesla and others are already in the humanoid market.",
+          "Glossary: A humanoid is a human-shaped robot with a body structure similar to a person's. Physical AI refers to technology in which AI perceives, judges and acts in the real world through a physical body such as a robot."
+        ]
+      }
     },
     {
       "id": "h20261129-34442c1a53d1",
@@ -1094,7 +1142,24 @@
           "title": "일론 머스크 \"AI업계 내년 자금난 심각\"…데이터센터 지연 경고",
           "link": "https://www.ebn.co.kr/news/articleView.html?idxno=1732696"
         }
-      ]
+      ],
+      "en": {
+        "title": "Musk: \"Google Interested in Renting More Compute From SpaceX\"",
+        "points": [
+          "Musk says Google showed interest in renting more computing resources",
+          "Google reportedly already has a roughly $30 billion rental deal",
+          "SpaceX's AI infrastructure rental business growing"
+        ],
+        "body": [
+          "SpaceX CEO Elon Musk was reported to have said that Google showed interest in renting additional artificial intelligence (AI) computing resources from SpaceX. Chosun Biz wrote that Google was reported to have shown interest in an additional rental, and AI Times reported that Musk said Google showed interest in renting more computing resources following its existing contract.",
+          "Chosun Biz reported the size of the existing contract. The outlet wrote that Google has already signed a deal with SpaceX to rent computing resources worth about $30 billion (about 40 trillion won).",
+          "Outlets gave different dates for the report. AI Times reported that Musk made the remarks on X on the 28th (local time), and IT Chosun reported that, according to Reuters on the 28th (local time), Musk mentioned Google's interest through X. Chosun Biz phrased it as \"according to Reuters and others\" on the 29th.",
+          "AI Times reported that as computing demand from major AI developers such as Google and Anthropic surges, SpaceX's AI infrastructure rental business is also growing rapidly.",
+          "Recent reports show remarks about SpaceX's AI strategy continuing. Digital Today reported on the 26th that Musk was said to have questioned SpaceX's competitiveness in developing its own AI and judged that renting out high-performance computing resources to outside companies could be more profitable than using them for internal development. Beta News reported that Musk said on X on the 26th that SpaceX has yet to win even a bronze medal in the race for digital superintelligence.",
+          "There were also reports on financing and the market environment. AI Times reported on the 21st that creditors providing tens of billions of dollars to SpaceX for GPU purchases were said to have tried to restrict taking the chips into space because it would be hard to recover collateral. EBN reported on the 23rd, citing Business Insider, that Musk warned on X on the 21st (local time) that delays in data center operations could leave the AI industry facing a major funding crunch next year.",
+          "Glossary: A GPU (graphics processing unit) is a chip that excels at processing many calculations at once and is widely used for training and running AI models. Computing resources, or compute, refers to the computing power secured through such chips and servers."
+        ]
+      }
     },
     {
       "id": "h20261129-e1989fe09b79",
@@ -1140,7 +1205,23 @@
           "title": "커지는 해킹 위험에… 국민성장펀드, AI 보안 기업에 투자",
           "link": "https://biz.chosun.com/stock/finance/2026/11/26/BFVFH744YZDENDUN62CXHRJZAU"
         }
-      ]
+      ],
+      "en": {
+        "title": "National Growth Fund Approves 4.3 Trillion Won for 5 Projects, Including Hyundai Motor AI Infrastructure",
+        "points": [
+          "National Growth Fund backs 5 projects with about 4.3 trillion won",
+          "Includes GPU deployment at Hyundai Motor's Saemangeum AI data center",
+          "Cumulative approvals this year reach 28.3 trillion won"
+        ],
+        "body": [
+          "The National Growth Fund will provide about 4.3 trillion won to support Hyundai Motor Group's artificial intelligence (AI) infrastructure buildout and the development of advanced industries at Doosan, Korean Air and others. According to Chosun Biz, the Financial Services Commission held a National Growth Fund management deliberation committee meeting on the 26th. The same outlet reported that cumulative approvals this year reached 28.3 trillion won, close to the annual target of 30 trillion won.",
+          "Hyundai-related projects account for the bulk of the amount. Chosun Biz said in its headline that 2.2 trillion won will go into Hyundai Motor's AI projects, and in a separate report said five projects were approved, including one to bring about 20,000 graphics processing units (GPUs) into Hyundai Motor Group's Saemangeum AI data center. Sisa Journal e reported that about half of the total support was allocated to the Saemangeum GPU deployment.",
+          "Other recipients were also reported. Sisa Journal e mentioned Korean Air drones in its headline, and Chosun Biz wrote that Doosan is also a recipient.",
+          "Chosun Biz explained the nature of the fund. The outlet said the National Growth Fund pools policy funds and private capital to invest in advanced industries such as AI and semiconductors or to lend at low interest rates.",
+          "A recent report pointed to a move to broaden the areas of AI investment. Chosun Biz reported on the 26th that, following a string of hacking incidents in the financial sector, the National Growth Fund will invest in AI security companies. The explanation is that this widens AI investment, which had focused on AI chips, AI models and data centers, to security.",
+          "Glossary: A GPU (graphics processing unit) is a chip that excels at processing many calculations at once and is widely used for training and running AI models. An AI data center is a facility that gathers and operates such GPU servers."
+        ]
+      }
     },
     {
       "id": "b20261129",
@@ -1278,7 +1359,24 @@
           "link": "https://www.inews24.com/view/2031546"
         }
       ],
-      "auto": true
+      "auto": true,
+      "en": {
+        "title": "Nov. 29 AI Briefing: Samsung Humanoid at CES, SK Alliance Expands",
+        "points": [
+          "Samsung humanoid to debut at CES 2027 next year",
+          "SK and KT expand corporate AI cooperation and services",
+          "National Growth Fund 4.3 trillion won, Google interested in compute"
+        ],
+        "body": [
+          "Samsung Electronics will unveil its in-house developed humanoid for the first time at CES 2027 in Las Vegas in January next year. Chosun Biz reported that it focuses on dexterous hand manipulation, and Digital Daily reported that it is a robot hand using foldable phone hinge technology. Bloter described it as the first official result of the RX Business Office, which launched in July.",
+          "The SK AI Committee set a goal of growing the K-AI Alliance to 100 member companies and 100 trillion won in corporate value. Chosun Biz reported that the SK AI Committee announced on the 29th that it had held the K-AI Alliance Seoul Meetup 2026. Digital Daily wrote that the plan is for a virtuous cycle that links an infrastructure-investment-centered growth structure to revenue and reinvestment in infrastructure.",
+          "KT officially launched the AI marketing service SomaAI on Sajangeasy, its platform for small business owners, and revamped the Business Growth Report as the Sales Report. iNews24 and AI Newspaper (인공지능신문) reported that KT announced the news on the 29th. Digital Today reported that KT developed SomaAI jointly with AI technology company Connectbrick.",
+          "SpaceX CEO Elon Musk was reported to have said that Google showed interest in renting additional AI computing resources from SpaceX. Chosun Biz reported that Google has already signed a deal to rent computing resources worth about $30 billion (about 40 trillion won). AI Times reported that as computing demand from Google, Anthropic and others surges, SpaceX's AI infrastructure rental business is growing rapidly.",
+          "The National Growth Fund will provide about 4.3 trillion won to support Hyundai Motor Group's AI infrastructure buildout and the development of advanced industries at Doosan, Korean Air and others. Chosun Biz reported that cumulative approvals this year reached 28.3 trillion won, close to the annual target of 30 trillion won, and Sisa Journal e reported that about half of the support was allocated to the Saemangeum GPU deployment.",
+          "A research team led by Professor Ahn Chang-wook of the AI Department at the Gwangju Institute of Science and Technology (GIST) and AI music company Curistic used AI to recreate the early vocal tone and rap style of rapper Kim Ha-on. Beta News said in its headline that social media videos related to songs by the AI rapper NOAH have passed 7 million cumulative views.",
+          "On the policy side, a forum on protecting users of AI services will be held on the 30th. iNews24 reported that the policy forum, hosted by Democratic Party lawmaker Lee Ju-hee and organized by the Korea Information Society Development Institute, will be held at 3 p.m. The outlets gave different venues: IT Chosun wrote the Synergy Work Center conference hall in Yeouido, Seoul, while iNews24 wrote the Irum Center in Yeouido, Seoul."
+        ]
+      }
     },
     {
       "id": "s20261129-bd2b96933d80",
@@ -1335,7 +1433,22 @@
           "link": "https://www.venturesquare.net/1131710"
         }
       ],
-      "auto": true
+      "auto": true,
+      "en": {
+        "title": "GIST Research Team Uses AI to Recreate Rapper Kim Ha-on's Voice and Rap Style",
+        "points": [
+          "GIST and Curistic recreate Kim Ha-on's voice and rap with AI",
+          "Videos tied to AI rapper NOAH reach 7 million views",
+          "Reproduces fast delivery and complex rhythms"
+        ],
+        "body": [
+          "A research team led by Professor Ahn Chang-wook of the AI Department at the Gwangju Institute of Science and Technology (GIST) and AI music company Curistic used artificial intelligence to recreate the early vocal tone and rap style of rapper Kim Ha-on. Beta News said in its headline that social media videos related to \"Skateboard,\" a song by the AI rapper \"NOAH\" that uses the technology, have passed 7 million cumulative views.",
+          "AI Newspaper (인공지능신문) explained the scope of the implementation. The outlet reported that the AI went beyond reproducing a singer's vocal tone to recreate the fast delivery and complex rhythms typical of rap and hip-hop, as well as an artist's own musical expression. Kukmin Ilbo introduced Curistic as an AI music company founded by Professor Ahn, and in its headline described Kim as a \"Show Me the Money winner.\"",
+          "Outlets gave the announcement timing differently. Kukmin Ilbo reported that GIST released an explanation of the achievement on the 29th.",
+          "Recent reports on AI music also continued. Datanet reported on the 24th that a song by the AI music project \"Mumuru\" topped the Kumyoung karaoke popularity chart. VentureSquare reported on the 26th that global music distributor SoundRepublica took charge of exclusive domestic and international distribution of Mumuru's new song \"It Doesn't Matter Either Way.\" Digital Today reported on the 25th that global music streaming platform Tidal will fully ban distribution of tracks made solely by AI. The outlet explained that this is because mass production of music with AI threatens real artists' income and the music ecosystem.",
+          "Glossary: Speech synthesis is a technology by which a computer creates a human voice, and AI models that have learned the pitch and tone of a voice perform it. The AI rapper in this story refers to a virtual singer made with such technology."
+        ]
+      }
     },
     {
       "id": "h20261128-086574884287",
@@ -1424,7 +1537,24 @@
           "title": "최태원 'AI 인프라' 청사진 현실로…SK, 데이터센터 사업 가속",
           "link": "https://www.ebn.co.kr/news/articleView.html?idxno=1733049"
         }
-      ]
+      ],
+      "en": {
+        "title": "President Lee Jae-myung Pledges Government Resources at Groundbreaking for GS's Donghae AI Data Center",
+        "points": [
+          "Groundbreaking for GS's Donghae AI data center on the 28th",
+          "President pledges to mobilize government capabilities to make Korea an AI leader",
+          "Scale reported as 1.2GW-class, 2.4GW and 30 trillion won depending on the outlet"
+        ],
+        "body": [
+          "President Lee Jae-myung attended the groundbreaking ceremony for GS Group's artificial intelligence (AI) data center on the 28th at the Bukpyeong No. 2 General Industrial Complex in Donghae, Gangwon Special Self-Governing Province, and said the government will mobilize its capabilities so that Korea becomes a leading AI nation. Digital Daily reported that the president said the government will mobilize all its capabilities so that Korea establishes itself as a leading country that sets global standards and points the way. iNews24 reported that he pledged full government support to secure leadership in the global AI market and to revitalize the regional economy.",
+          "Media Today reported that, in his congratulatory remarks, the president said the whole world is engaged in a \"war without gunfire\" over AI technological superiority. EBN reported that the president said the government will mobilize all its capabilities so that Korea can establish itself as a leader in the AI hegemony race.",
+          "Outlets gave the scale differently. Techworld News wrote that construction began on the first phase of a campus for AI data centers totaling 2.4 gigawatts (GW), while Chosun Biz reported that the ceremony was for building a 1.2GW-class AI data center. Chosun Biz wrote that it is the largest in Asia for a single facility. iNews24 reported that GS Group's AI data center project worth 30 trillion won is now on track, and EBN introduced the project in its headline as an Asia's largest AI data center with 30 trillion won invested.",
+          "Its relationship to government policy was also reported. Techworld News and Chosun Biz noted that it comes about five months after the government announced the \"Korea's Great Leap Forward: Three Mega Projects\" in June. Chosun Biz explained that this groundbreaking is the first case of starting construction on a GW-class AI data center among the three mega projects. EBN, citing the Ministry of Science and ICT, reported that the government plans to push institutional support for building large-scale AI infrastructure and the localization of related technologies in earnest.",
+          "iNews24 reported that GS Group plans to pool the group's core business capabilities in energy, power generation and construction to develop Donghae as a hub for its AI infrastructure business. In its headline, the outlet presented the groundbreaking, in the words of GS Group Chairman Huh Tae-soo, as the starting point for a leap to a global hub.",
+          "The president also visited an AI data center site on the 21st. Digital Daily reported that the president visited the construction site of SK's AI data center in Ulsan and stressed the meaning of mega projects centered on major hubs nationwide to ease the concentration in Seoul and the capital region. EBN reported on the 26th that SK Group is firming up its plan to transform into an \"AI infrastructure company\" through construction of the Ulsan AI data center and cooperation with global big tech.",
+          "Glossary: A gigawatt (GW) is a unit of power equal to 1 billion watts, used to express data center scale in terms of power capacity. An AI data center is a facility that gathers and operates the GPU servers used for training and running AI models."
+        ]
+      }
     },
     {
       "id": "h20261128-d7657bf70e7e",
@@ -1482,7 +1612,23 @@
           "title": "디노티시아, AI 스토리지 사업화 본격 시동…파트너 생태계 구축",
           "link": "https://it.chosun.com/news/articleView.html?idxno=3000000002037"
         }
-      ]
+      ],
+      "en": {
+        "title": "DeNotitia Unveils Seahorse AI Storage Combining Vector DB and AI Chip",
+        "points": [
+          "DeNotitia unveils Seahorse AI Storage on the 27th",
+          "Combines vector DB with AI data processing acceleration chip",
+          "VDPU cards and appliances to ship in Q2 next year"
+        ],
+        "body": [
+          "DeNotitia held a product launch event for B2B IT industry officials on the 27th at the Imperial Palace Seoul in Gangnam District, Seoul, and unveiled \"Seahorse AI Storage.\" Digital Daily reported that the event was the company's first partner event, and Chosun Biz reported that DeNotitia said it launched the product that day.",
+          "Outlets focused on different aspects of the product. Techworld News described it as a storage solution that combines a vector database with an AI data processing acceleration chip. Digital Daily reported that it combines a vector DB with a semiconductor chip to deliver full-stack data infrastructure, and wrote that a dedicated accelerator, the \"VDPU,\" was also unveiled. Chosun Biz explained that it is a product that lets companies search their documents, images and other data by meaning.",
+          "Digital Daily quoted in its headline a statement at the event that one unit replaces 10 CPU servers. The outlet reported that VDPU cards and appliances will be supplied in earnest from the second quarter of next year, and that a B2B distributor and reseller partner network will be activated.",
+          "The business approach is partner-centered. Chosun Biz reported that DeNotitia shared how the product can be adopted, sold and deployed together with partners, and is looking for sales partners. Datanet said the event invited people from the cloud, system integration (SI), server and storage industries. IT Chosun reported that CEO Jung Moo-kyung said the party accessing data is shifting from people to AI, and that the company will seek business opportunities together with partners.",
+          "Digital Today reported that, over the past three years, DeNotitia has completed its product lineup by adding hardware based on an AI data processing acceleration chip after software and cloud, and will enter the enterprise storage market with this product. Datanet described DeNotitia as a company specializing in long-term memory AI and integrated semiconductor solutions.",
+          "Glossary: A vector database is a database that converts data such as documents and images into numerical vectors, stores them, and is used to find data with similar meaning. An accelerator is a chip built to process specific computations faster than a general-purpose CPU."
+        ]
+      }
     },
     {
       "id": "h20261128-d08a3e0e076a",
@@ -1520,7 +1666,21 @@
           "title": "오픈AI, 애플에 맞소송…\"공급망 압박·고용 계약으로 하드웨어 진출 방해\"",
           "link": "https://www.ddaily.co.kr/page/view/2026112806383187045"
         }
-      ]
+      ],
+      "en": {
+        "title": "OpenAI Countersues Over Apple Trade Secrets Suit, Alleges Supply Chain Pressure",
+        "points": [
+          "OpenAI files counterclaim against Apple in U.S. federal court",
+          "Alleges pressure on suppliers and employment contracts to hinder device development",
+          "Apple's trade secrets suit widens into a dispute between the two companies"
+        ],
+        "body": [
+          "OpenAI filed a countersuit (counterclaim) against Apple on the 27th (local time) in the U.S. District Court for the Northern District of California. EBN reported that OpenAI demanded damages and an end to wrongful conduct on grounds including trade secret misappropriation, interference with contract performance and unfair competition. It is a response to Apple's earlier trade secrets lawsuit against OpenAI.",
+          "Outlets stressed different points. EBN wrote that OpenAI claimed Apple stole its confidential information. Digital Daily reported that OpenAI claimed Apple pressured suppliers to block cooperation, and also claimed Apple blocked engineers from changing jobs through unfair employment contracts. AI Times reported that OpenAI claimed Apple pressured manufacturing partners to hinder the development of its AI device, and also raised allegations of unfair employment contracts and trade secret misappropriation.",
+          "AI Times, citing reports from Bloomberg, Reuters and others, noted that the dispute is spreading beyond talent acquisition into competition over the hardware supply chain. Digital Daily summarized that the trade secrets suit Apple filed first has spread into an intellectual property dispute between the two companies.",
+          "Glossary: A counterclaim is a lawsuit that a defendant files against the plaintiff within the same court proceeding. Trade secret misappropriation is the act of acquiring or using, without permission, technology or business information that a company keeps confidential."
+        ]
+      }
     },
     {
       "id": "h20261128-2c26d4319d6f",
@@ -1590,7 +1750,23 @@
           "title": "마인드로직, 멀티 AI 플랫폼 ‘베이즈’에 바이브 코딩 탑재",
           "link": "https://www.datanet.co.kr/news/articleView.html?idxno=300392"
         }
-      ]
+      ],
+      "en": {
+        "title": "Amorepacific Runs Vibe Coding Training for 360-Plus Employees and a Hackathon",
+        "points": [
+          "360-plus Amorepacific employees complete vibe coding training",
+          "Third vibe coding hackathon held on the 26th",
+          "Supports non-developer roles in building work programs themselves"
+        ],
+        "body": [
+          "Amorepacific is expanding \"vibe coding\" training, in which employees build work programs by conversing with AI. iNews24 reported that the company announced on the 27th that it has run three training sessions since August last year and that more than 360 employees have completed them.",
+          "Medical Newspaper (의학신문) reported that Amorepacific held the \"3rd Vibe Coding Hackathon\" on the 26th at Amore Hall in its global headquarters in Yongsan, Seoul, to strengthen employees' AI skills and apply them to real work. The outlet described it as an attempt to build an organizational culture that solves workplace problems with AI.",
+          "Industry News (인더스트리뉴스) reported that the company supports employees in developing the programs they need for work with AI themselves, and is pursuing company-wide AI transformation (AX). Digital Daily wrote that it is raising employees' AI skills across roles from research and development to sales and production, and explained that the approach supports employees in building the programs they need for work themselves even if they are not professional developers.",
+          "This is not Amorepacific's only recent AI move. Kukmin Ilbo and Beta News reported that Amorepacific was invited to the \"Asia Beauty Tech Awards 2026\" held in Tokyo, Japan, on the 19th, where it presented the background to K-beauty's growth and the company's beauty tech innovation strategy. Beta News reported that CEO Kim Seung-hwan gave the keynote speech and, in its headline, introduced the strategy as built around AI, devices and bio.",
+          "There were also other reports on the same topic. AI Times reported on the 26th that cases of public sector workers developing work programs with AI themselves are mounting. The uses are varied, including business trip expense settlement, welfare program surveys and teacher personnel management, and results include reduced work hours and replacing outside contractors. Datanet reported on the 20th that Mindlogic launched a vibe coding feature on its multi-AI platform \"Bayes\" that lets users build and deploy apps through natural-language conversation alone.",
+          "Glossary: Vibe coding is a way of building programs in which, instead of writing code directly, a developer describes the desired functions to AI in natural language. AX is short for AI transformation, meaning applying AI across a company's work and business to change it."
+        ]
+      }
     },
     {
       "id": "h20261128-b8ac7e35e71b",
@@ -1653,7 +1829,22 @@
           "title": "[시큐리티핫이슈] 누적된 '기술 부채' AI 공격 표적...국가기관 해킹 비상",
           "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=718588"
         }
-      ]
+      ],
+      "en": {
+        "title": "Aton CEO Woo Gil-soo: \"Against AI Hacking and Quantum Threats, Financial Security Must Center on Verification\"",
+        "points": [
+          "Diagnoses simultaneous growth of AI hacking and quantum computer threats",
+          "Stresses shift in financial security from detection to verification",
+          "Government to run intensive personal data protection inspections through February next year"
+        ],
+        "body": [
+          "Aton CEO Woo Gil-soo stressed that, in a financial environment where AI hacking and quantum computer threats are growing at the same time, the center of gravity in security must shift from \"detection\" to \"verification.\" Digital Today and Chosun Biz reported that Woo spoke on the 26th at Korea FinTech Week 2026, held at the aT Center in Yangjae, Seoul. Digital Today wrote that the talk was given at the \"Fintech Security Trends\" seminar. Techworld News wrote that the same talk took place at an event on the 27th, a different date.",
+          "Chosun Biz and Datanet reported that Woo spoke on the theme \"Growth and Development Directions of the Fintech Security and Authentication Industry.\" Datanet wrote that Aton presented development directions for the financial security and authentication industry to respond to AI-based automated hacking and quantum computer threats. Techworld News reported that Woo stressed that, as the threat of quantum computers breaking encryption approaches alongside AI hacking, financial security's center of gravity must shift from the existing detection focus to a verification focus.",
+          "Digital Daily reported on the 27th that, as AI-powered hacking attacks spread and personal data breaches surge, the government is moving to an emergency response. It will strengthen the threat information sharing system among ministries and begin intensive inspections of personal data protection at public institutions and private companies, and the headline said the inspection period runs through February next year.",
+          "Reports on the financial sector continued. Boannews (보안뉴스) summarized on the 24th that 2026 was the year AI automated hacking became a reality for the financial sector, and wrote that the limits of the existing defense system, which relied on physical network separation and PC-installed security programs, were confirmed. The article covered both the \"Mythos\" shock in the first half and the open-source AI hacking tool \"Artex\" in the second half. Digital Today reported on the 26th that technical debt built up by putting off patches and upgrades is becoming a target of AI hacking attacks.",
+          "Glossary: A quantum computer is a computer that calculates using the principles of quantum mechanics, and concerns have been raised that it could break some existing encryption methods. Technical debt refers to the burden that builds up when shortcuts are taken in development or operations or optimization is put off."
+        ]
+      }
     },
     {
       "id": "b20261128",
@@ -1747,7 +1938,22 @@
           "link": "https://www.aitimes.com/news/articleView.html?idxno=217896"
         }
       ],
-      "auto": true
+      "auto": true,
+      "en": {
+        "title": "Nov. 28 AI Briefing: Donghae AI Data Center Groundbreaking and OpenAI's Countersuit Against Apple",
+        "points": [
+          "GS Donghae AI data center breaks ground, president pledges support",
+          "OpenAI's countersuit against Apple widens device competition",
+          "Suspected flow of Nvidia chips into China and changes in the GPU rental market"
+        ],
+        "body": [
+          "President Lee Jae-myung attended the groundbreaking ceremony for GS Group's AI data center in Donghae, Gangwon, on the 28th and said the government will mobilize its capabilities. Chosun Biz reported the data center as 1.2GW-class, Techworld News as the first phase of a campus totaling 2.4GW, and iNews24 as a 30 trillion won project.",
+          "OpenAI filed a countersuit against Apple on the 27th (local time) in the U.S. District Court for the Northern District of California. Digital Daily reported that OpenAI claimed Apple pressured suppliers to block cooperation, and EBN reported that it demanded damages on grounds of trade secret misappropriation, interference with contract performance and unfair competition.",
+          "AI Times reported on the 28th that documents confirmed that Nvidia Blackwell chips, which are subject to export controls, were installed in a Shanghai, China, data center linked to Alice Huang. Kukmin Ilbo reported, based on a CBS investigation released on the 26th (local time), that two U.S. companies that bought Nvidia chips in bulk are owned by Chinese companies.",
+          "In an article headlined \"GPU Rental Prices Plunge 35%,\" EBN presented an analysis that the drop should be seen not as a collapse in AI demand but as a normalization of excess profits caused by supply shortages. The article noted that restructuring of GPU rental operators that grew by relying on borrowing will accelerate.",
+          "According to AI Times, a culture of giving among founders and researchers who gained great wealth from Anthropic's initial public offering (IPO) is drawing attention. At least 50 current and former employees, including CEO Dario Amodei, have pledged to donate 10% or more of their lifetime income, and the headline said the co-founders decided to donate 80% of their shares."
+        ]
+      }
     },
     {
       "id": "s20261128-d86b1e4d134d",
@@ -1797,7 +2003,21 @@
           "link": "https://www.aitimes.com/news/articleView.html?idxno=217891"
         }
       ],
-      "auto": true
+      "auto": true,
+      "en": {
+        "title": "Two U.S. Firms That Bought Nvidia AI Chips Found to Be Owned by Chinese Companies",
+        "points": [
+          "Two U.S. companies bought Nvidia AI chips in bulk",
+          "CBS and C4ADS investigation finds Chinese ownership",
+          "Reports say chips flowed into China via Southeast Asia"
+        ],
+        "body": [
+          "Two Silicon Valley companies in the United States that bought Nvidia's most advanced AI chips in bulk turned out to be owned by Chinese companies. Kukmin Ilbo reported on the 26th (local time) that this was confirmed in an investigation CBS conducted jointly with the Center for Advanced Defense Studies (C4ADS), a security-focused nonprofit.",
+          "Digital Today reported that Nvidia had supplied its most advanced GPUs to two U.S.-based priority partners, but both companies turned out to be effectively controlled by Chinese companies. Digital Daily wrote that signs were detected that the chips were routed into China via Southeast Asia, and gave the date the findings were released as the 25th (local time), different from Kukmin Ilbo.",
+          "The recent trend continues. AI Times reported on the 23rd that Chinese national Li Ming was named as a key operator of a network of transactions suspected of diverting Nvidia's advanced AI chips to China via Southeast Asia. On the 28th it reported that documents confirmed that Nvidia Blackwell chips, which are subject to export controls, were installed in a Shanghai, China, data center linked to Alice Huang. The article wrote that even the serial numbers and manufacturers of the large server racks that CEO Jensen Huang had said were hard to smuggle because of their size and weight came to light.",
+          "Glossary: A GPU is a graphics processing unit, a chip suited to processing large amounts of computation at once and widely used for training and running AI models."
+        ]
+      }
     },
     {
       "id": "s20261128-9e04338d65b3",
@@ -1835,7 +2055,21 @@
           "link": "https://www.ebn.co.kr/news/articleView.html?idxno=1733299"
         }
       ],
-      "auto": true
+      "auto": true,
+      "en": {
+        "title": "Bank of England: \"Surge in AI Company Borrowing Raises Financial Market Risk\"",
+        "points": [
+          "Bank of England names surge in AI company borrowing as a risk factor",
+          "Money concentrates in data center investment, funding structures grow complex",
+          "Analysis of GPU rental industry restructuring also reported"
+        ],
+        "body": [
+          "The Bank of England (BOE), the U.K. central bank, named the surge in AI company borrowing as a risk factor for global financial markets. Newsis reported that the analysis is that enormous sums are flowing into data center investment and funding structures are growing more complex, making it more likely that a shock in one market spreads to another.",
+          "Digital Today, citing Reuters, reported on the 26th (local time) that the Bank of England warned in its semiannual Financial Stability Report that surging borrowing by AI companies and governments has raised risks to the global financial system. The outlet reported that the report also mentioned rising prices and interest rates amid the prolonged Middle East conflict. The difference is that Newsis focused on AI company borrowing, while Digital Today also wrote about government borrowing.",
+          "A related analysis came out around the same time. In a Nov. 28 article headlined \"AI GPU Rental Prices Plunge 35%,\" EBN presented an analysis that the drop in rental prices should be seen as a normalization of excess profits caused by supply shortages rather than a slowdown in AI demand. The article noted that growth in the AI infrastructure market will continue, but restructuring of GPU rental operators that grew by relying on borrowing will accelerate.",
+          "Glossary: A financial stability report is a report that a central bank issues regularly after reviewing risk factors in the financial system."
+        ]
+      }
     },
     {
       "id": "h20261127-9963b31b4943",
