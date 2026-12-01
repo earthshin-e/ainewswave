@@ -89,7 +89,22 @@
           "title": "안랩, AI 에이전트 중심 보안 플랫폼 사업 본격화",
           "link": "https://it.chosun.com/news/articleView.html?idxno=3000000002264"
         }
-      ]
+      ],
+      "en": {
+        "title": "AhnLab launches two AI security platforms and steps up AI-centered business",
+        "points": [
+          "AhnLab launches AhnLab AI PLUS product line",
+          "Two products: AI security operations and integrated endpoint",
+          "Launched after September declaration of AI-native shift"
+        ],
+        "body": [
+          "AhnLab (CEO Kang Seok-gyun) said on Dec. 1 that it has launched AhnLab AI PLUS, a line of AI-based security platforms, and is stepping up its AI-centered next-generation security business. According to iNews24 and Chosun Biz, among others, the line consists of two products: AhnLab AI PLUS SecOps, an AI-based security operations platform, and AhnLab AI PLUS Endpoint, an integrated endpoint security platform.",
+          "Outlets explained the background to the launch in slightly different ways. Techworld News reported that after declaring a shift to an \"AI-native platform\" last September, AhnLab is stepping up its \"AhnLab AI PLUS\" strategy through concrete product launches. Boannews (보안뉴스) also explained that the company unveiled as actual products the AI vision and strategy it announced last September. Boannews also highlighted in its headline that AhnLab will invest 100 billion won in AI over three years.",
+          "Some outlets also covered what the products do. IT Chosun reported that AhnLab released an AI agent-based security operations automation platform and is expanding its software-as-a-service (SaaS)-centered security platform business. It explained that the structure has AI comprehensively analyze data collected from multiple security products and carry out everything from prioritizing threats to in-depth investigation and deriving response measures. EBN reported that the strategy combines AI agents with existing security solutions to automate everything from threat analysis to incident response and to broaden the company's position in the global security platform market.",
+          "Performance figures appeared in the headlines of some outlets. TheElec (디일렉) wrote in its headline that 19,000 security alerts are condensed to 17, and Chosun Biz introduced in its headline that threat analysis time is cut to one-tenth. There is no confirmed material on the conditions under which these two figures were produced, so they are presented here only as what the outlets' headlines said.",
+          "Glossary: SecOps refers to security operations work that monitors, analyzes and responds to security threats. An endpoint is a device used at the edge of a network, such as a PC or server, and endpoint security means protecting such devices from malware and other threats."
+        ]
+      }
     },
     {
       "id": "h20261201-e215f140a1e0",
@@ -152,7 +167,22 @@
           "title": "타임X AI, 도심형 AI 데이터센터 시장 공략 본격화",
           "link": "https://www.datanet.co.kr/news/articleView.html?idxno=300674"
         }
-      ]
+      ],
+      "en": {
+        "title": "GS Neotek and LG Electronics to cooperate on liquid cooling for AI data centers",
+        "points": [
+          "GS Neotek and LG Electronics sign data center collaboration MOU",
+          "Targeting the liquid cooling market for high-heat GPUs",
+          "Model linking design, construction and operations"
+        ],
+        "body": [
+          "GS Neotek is teaming up with LG Electronics to enter the market for liquid cooling solutions for AI data centers (AIDC). According to Digital Daily and iNews24, among others, GS Neotek said on Dec. 1 that it signed a memorandum of understanding (MOU) with LG Electronics on \"building a data center collaboration framework.\" Techworld News reported that the agreement was signed on Nov. 30 at LG Science Park in Seoul, while EBN described the venue as the ISC building at LG Science Park.",
+          "The core of the cooperation is to connect everything from design to operations. iNews24 reported that the two companies will build a model that reflects joint technical specifications from the early design stage and links construction and integrated operations. EBN explained that they are launching a cooperation framework that combines cooling equipment manufacturing technology with know-how in building large data centers to carry out everything from design to operations.",
+          "Several outlets made similar points about why liquid cooling. Datanet (데이터넷) reported that as AI computing volume surges, liquid cooling that stably cools high-heat GPUs has become important. Digital Today introduced the two companies as cooperating in areas such as liquid cooling (TCS) piping and containment, which are essential for high-heat GPUs inside server rooms. Further details of the cooperation items could not be confirmed from the summaries.",
+          "There was also other recent coverage on the same topic. Datanet reported on the 30th of last month that Time X AI is stepping up new business centered on urban AI data centers following a change in its largest shareholder.",
+          "Glossary: Liquid cooling is a method of removing heat from servers and semiconductors using liquid instead of air. A GPU is a graphics processing unit, which processes large amounts of computation simultaneously and is widely used for AI training and inference."
+        ]
+      }
     },
     {
       "id": "h20261201-01b70dcbd27b",
@@ -227,7 +257,22 @@
           "title": "현대차 AI·대한항공 무인기 등···국민성장펀드 4.3조 투입",
           "link": "https://www.sisajournal-e.com/news/articleView.html?idxno=425405"
         }
-      ]
+      ],
+      "en": {
+        "title": "Financial Services Commission to support AI industry with more than 10 trillion won and revise network separation rules",
+        "points": [
+          "More than 10 trillion won for the AI industry through the National Growth Fund",
+          "Improvements to network separation and data rules in finance",
+          "Pilot of AI agent financial transactions and new business types pursued"
+        ],
+        "body": [
+          "Financial authorities said they will support the AI industry and its related ecosystem with more than 10 trillion won through the National Growth Fund. According to Digital Daily, Financial Services Commission Chairman Lee Eog-weon presented the plan on Dec. 1 at a meeting titled \"A New Future Created by AI and Finance,\" held at the Korea Financial Telecommunications and Clearings Institute in Seoul. The commission also plans to ease network separation rules to expand AI use in the financial sector.",
+          "Outlets differed on the period of support. Digital Today and EBN reported that more than 10 trillion won will be supplied every year, while Digital Daily and Gametalk (게임톡) wrote that more than 10 trillion won will be supplied next year. Gametalk reported that investment targets will expand to AI security in addition to AI chips and data centers, and that support by stage of corporate growth will also be pursued.",
+          "Institutional changes were also discussed. Digital Today reported that to accelerate AI transformation (AX) in the financial sector, the commission will improve network separation and data rules and lay an institutional foundation, including piloting AI agent financial transactions and creating new financial business types. EBN explained that it will also prepare new business types and consumer protection rules needed to launch AI agent-based financial services. iNews24 reported that financial firms with strong security capabilities will be exempted from network separation rules and limited information sharing between affiliates and strategic partners will be allowed. Chosun Biz reported that rules on the use of personal credit information will also be revised.",
+          "Coverage of the National Growth Fund has also continued recently. According to Chosun Biz, the commission held the National Growth Fund steering committee on the 26th and decided on support totaling 4.3 trillion won for five projects, bringing this year's cumulative approvals to 28.3 trillion won, close to the annual target of 30 trillion won. Chosun Biz reported that 2.2 trillion won of this will go to Hyundai Motor Group's AI business, while Gametalk wrote in its headline that 1.2 trillion won will support Hyundai's GPU procurement. Whether the two outlets refer to items of the same scope cannot be confirmed from the summaries alone. Sisa Journal-e (시사저널e) reported that about half of the total support was allocated to the introduction of GPUs in Saemangeum.",
+          "Glossary: Network separation is a security method that keeps a business's internal network separate from the external internet. AX means AI transformation, the work of introducing AI into the operations of companies or institutions and changing them."
+        ]
+      }
     },
     {
       "id": "h20261201-a98e95de4a37",
@@ -290,7 +335,22 @@
           "title": "베스핀글로벌, SW제품 품질대상 13년 역사상 첫 AI 제품 대상…공공 AX 기술 경쟁력 입증",
           "link": "https://www.venturesquare.net/1131247"
         }
-      ]
+      ],
+      "en": {
+        "title": "Bespin Global: In 2027, AI will be judged by financial results rather than investment size",
+        "points": [
+          "Bespin Global publishes 2027 AI market outlook report",
+          "Revenue and cost results, not investment size, will be the standard",
+          "Outlook on autonomous AI work and changes to organizational operations"
+        ],
+        "body": [
+          "Bespin Global published a report on Dec. 1 titled \"2027: How AI Becomes Business Performance: AX Strategy to Maximize Business Value.\" According to Techworld News, the report forecast that in 2027 companies' AI competitiveness will be judged by how much real performance, such as revenue growth and cost savings, they achieve rather than by the size of their investment. This is an outlook the company presented in its own report.",
+          "iNews24 reported that the report analyzes research from global research institutions, consulting firms and international organizations, along with major corporate cases, to present directions for AI use by industry. VentureSquare introduced the four major changes the report identified for the 2027 AI market: proving financial results, AI integration centered on core workflows, autonomous work by AI, and a shift in how companies operate.",
+          "IT Chosun reported that next year, financial results such as revenue growth and cost savings are expected to become the standard for AI competitiveness, rather than how much was invested in AI. It also said that as AI advances to the stage of performing work directly, companies' business processes and organizational operations are expected to change. Digital Today introduced the report as Bespin Global's 2027 AI market outlook report.",
+          "Recent coverage of Bespin Global includes its win at the Korea SW Product Quality Awards. Digital Today reported on the 25th that Bespin Global won the grand prize at the awards, hosted by the Ministry of Science and ICT and organized by the Telecommunications Technology Association (TTA). The winning product is the HelpNow Agentic AI Platform. VentureSquare reported that the product won the Minister of Science and ICT Award, the grand prize, at the 13th awards, and became the first AI product ever to win the grand prize.",
+          "Glossary: AX means AI transformation, the work of introducing AI into a company's operations and business methods and changing them. Agentic AI refers to AI that carries out multiple steps on its own to reach a goal without being instructed each time."
+        ]
+      }
     },
     {
       "id": "h20261201-9e88eb92dc46",
@@ -340,7 +400,21 @@
           "title": "소음 큰 정비 현장에서 쓰는 음성 AI, 아르토에이아이 매쉬업벤처스서 시드 투자 유치",
           "link": "https://platum.kr/archives/299816"
         }
-      ]
+      ],
+      "en": {
+        "title": "Mashup Ventures makes seed investment in Arto AI, an on-device voice AI for industrial sites",
+        "points": [
+          "Mashup Ventures makes seed investment in Arto AI",
+          "On-device voice AI for aviation and defense maintenance sites",
+          "Funds to go toward speech recognition and maintenance document integration"
+        ],
+        "body": [
+          "Mashup Ventures, an early-stage startup investor, has made a seed investment in Arto AI (CEO Kim Jung-ho), a developer of on-device voice AI for industrial sites. According to Datanet (데이터넷) and AI Times, among others, the investment became known on Dec. 1, and AI Times reported that the investment amount was not disclosed.",
+          "Arto AI is targeting industrial sites that are noisy and run on closed networks. AI Times reported that the company's voice conversation agent is designed for maintenance, repair and overhaul (MRO) sites in aviation and defense. Platum (플래텀) also described it as on-device voice AI used at aviation and defense maintenance sites. VentureSquare explained that the agent operates without an external network connection.",
+          "There was also reporting on performance and the use of the funds. VentureSquare reported that Arto AI's in-house speech recognition model recorded recognition accuracy of more than 90% even in high-noise environments of 90 to 110 decibels. Whether this figure has been independently verified has not been confirmed. Startup Today (스타트업투데이) reported that the investment will be used to advance speech recognition performance in high-noise environments and maintenance document integration features.",
+          "Glossary: On-device AI refers to processing data inside a device without going through the internet or an external server. MRO refers to the maintenance, repair and overhaul of aircraft and equipment."
+        ]
+      }
     },
     {
       "id": "b20261201",
@@ -469,7 +543,21 @@
           "link": "https://www.datanet.co.kr/news/articleView.html?idxno=300754"
         }
       ],
-      "auto": true
+      "auto": true,
+      "en": {
+        "title": "Dec. 1 AI Briefing: Anthropic slows its pace and the government's AI investment plan",
+        "points": [
+          "Anthropic delays next-model training by at least six weeks",
+          "Financial Services Commission plans more than 10 trillion won in support for the AI industry",
+          "Big tech makes a string of changes to office AI and data policies"
+        ],
+        "body": [
+          "Anthropic will delay training of its next model by at least six weeks and moderate the pace of its development. Chosun Biz reported that CEO Dario Amodei posted an essay on his personal blog on Nov. 30 (local time) saying development needs to be slowed. AI Times reported that the company will set a 14-day waiting period before using a new model to improve the next-generation model and will move more than 100 technical staff to safety work.",
+          "The Financial Services Commission said it will support the AI industry and its ecosystem with more than 10 trillion won through the National Growth Fund. Digital Today and EBN wrote that it will be supplied every year, while Digital Daily wrote that it will be supplied next year. The commission also plans to revise network separation and data rules in the financial sector.",
+          "AWS unveiled document, spreadsheet and presentation apps based on AI agents, challenging the office software market that Microsoft and Google have led. Google said it will introduce a setting that lets users keep their search history while opting out of its use for AI training, and Apple announced that it will partner with major news organizations to use their articles in Siri AI answers and provide source links.",
+          "News from Korean companies continued as well. AhnLab launched AhnLab AI PLUS, made up of an AI security operations platform and an integrated endpoint security platform. GS Neotek signed an MOU with LG Electronics to cooperate on liquid cooling for AI data centers, and Megazone Cloud was named AWS's global \"AI Consulting Partner of the Year\" as the first Korean company to win it. Bespin Global released an outlook report saying AI in 2027 will be judged by financial results rather than investment size. Mashup Ventures made a seed investment in Arto AI, a developer of on-device voice AI for industrial sites."
+        ]
+      }
     },
     {
       "id": "s20261201-0a0d926cf630",
@@ -519,7 +607,21 @@
           "link": "https://biz.chosun.com/it-science/ict/2026/12/01/SGTKEEOQ4NCDVDWYVJJUE5V6VA"
         }
       ],
-      "auto": true
+      "auto": true,
+      "en": {
+        "title": "AWS unveils AI agent-based document, spreadsheet and slide apps",
+        "points": [
+          "AWS unveils AI-based document and spreadsheet apps",
+          "Slides and other productivity apps added to AWS Quick",
+          "Challenging the office market led by Microsoft and Google"
+        ],
+        "body": [
+          "Amazon Web Services (AWS) has unveiled document writing, spreadsheet and presentation software based on AI agents. According to Hellot (헬로티) and AI Times, it is a challenge to the business software market that Microsoft (MS) and Google have led. The announcement was made on Nov. 30 (local time) at an event in Las Vegas.",
+          "Digital Today, citing CNBC, reported that AWS unveiled productivity apps aimed at Microsoft Word, Excel and PowerPoint on Amazon Quick, its AI-based work platform. AI Times explained that the tool is built so that AI agents and people can work together.",
+          "There was other AWS coverage as well. Techworld News reported that AWS strengthened the features of its AI workspace, AWS Quick, and unveiled Project Code Confidence, which detects rare software errors. Chosun Biz reported, in an interview with an AWS vice president, that last month AWS released a feature that lets AI agents find and buy software directly from its marketplace.",
+          "Glossary: An AI agent is AI that judges and carries out multiple steps of work on its own according to a user's instructions. Productivity apps refer to software used for office work, such as writing documents, calculating tables and making presentation materials."
+        ]
+      }
     },
     {
       "id": "s20261201-57e032bd54ea",
@@ -563,7 +665,21 @@
           "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=718001"
         }
       ],
-      "auto": true
+      "auto": true,
+      "en": {
+        "title": "Google introduces setting to keep search history while opting out of AI training",
+        "points": [
+          "Google revises policy on use of search history for AI training",
+          "History is saved while AI training can be refused",
+          "To be applied gradually over the coming months"
+        ],
+        "body": [
+          "Google is changing how it uses users' search history to train AI models. According to AI Times, users can save their search history while refusing to let that data be used for AI training. The move comes amid continued criticism over the use of user data, and Google announced it on its official blog on Nov. 30 (local time).",
+          "IT Chosun reported that Google is changing its policy of using search history to train generative AI models, and that users will be able to set separately whether their search service usage records are used for AI training. Chosun Biz reported that Google said on Nov. 30 (local time) that it is overhauling its data management features, and in its headline said the feature will be applied gradually over the coming months.",
+          "Earlier, Google introduced a similar separation in the Gemini app as well. Digital Today, citing 9to5Mac on the 24th (local time), reported that Google revamped the privacy settings of the Gemini app so that keeping conversation history and model training can each be set separately.",
+          "Glossary: AI model training is the process of showing a large amount of data to an AI so it learns patterns. Search history refers to the record of what a user searched for that remains in the service."
+        ]
+      }
     },
     {
       "id": "s20261201-e0ea66ace1fc",
@@ -620,7 +736,22 @@
           "link": "https://www.epnc.co.kr/news/articleView.html?idxno=410569"
         }
       ],
-      "auto": true
+      "auto": true,
+      "en": {
+        "title": "Megazone Cloud becomes first Korean company to win AWS global AI consulting partner award",
+        "points": [
+          "Megazone Cloud named AWS AI Consulting Partner of the Year",
+          "Sole winner in the global category, first for a Korean company",
+          "AWS re:Invent 2026 Partner Awards"
+        ],
+        "body": [
+          "Megazone Cloud has been named the sole winner of Amazon Web Services' (AWS) \"AI Consulting Partner of the Year\" award in the global category. According to iNews24 and Datanet (데이터넷), among others, Megazone Cloud is the first Korean company to win in the global category of the AWS Partner Awards. The company announced this on Dec. 1.",
+          "Outlets described the awards setting similarly. Datanet reported that it was selected at the Partner Awards Gala of \"AWS re:Invent 2026,\" and Chosun Biz explained that the awards ceremony was held at that conference in Las Vegas on Nov. 30 (local time). Digital Today wrote that the event is being held in Las Vegas.",
+          "Customer cases were cited as the reason for the award. Digital Daily reported that Megazone Cloud was recognized for supporting AI adoption and work automation at companies such as Hanatour and GC Biopharma. Digital Daily and Chosun Biz also stressed in their headlines that it is the first Korean company to win.",
+          "There were other AWS announcements as well. Techworld News reported that AWS strengthened the features of its AI workspace, AWS Quick, and unveiled a software error detection tool.",
+          "Glossary: An AI consulting partner is a cloud partner that helps companies set strategy and build systems to adopt AI. AWS re:Invent is a large annual conference that AWS holds every year."
+        ]
+      }
     },
     {
       "id": "s20261201-e497f80d3137",
@@ -683,7 +814,22 @@
           "link": "https://www.ddaily.co.kr/page/view/2026120116120988195"
         }
       ],
-      "auto": true
+      "auto": true,
+      "en": {
+        "title": "Anthropic delays next-model training by at least six weeks to moderate development pace",
+        "points": [
+          "Anthropic delays next-model training by at least six weeks",
+          "14-day waiting period introduced before using new models",
+          "OpenAI also disclosed pausing training in September"
+        ],
+        "body": [
+          "Anthropic has decided to moderate the pace of its development on its own to keep AI from going beyond human control. According to Chosun Biz, CEO Dario Amodei posted an essay titled \"We Need to Slow Down Frontier AI Development\" on his personal blog on Nov. 30 (local time) and said the company will delay training of its next model.",
+          "AI Times reported the specific measures in detail. They include a 14-day waiting period before a new AI model is used to improve the performance of the next-generation model, a delay of at least six weeks in pretraining of the next-generation model, and moving more than 100 technical staff to safety-related work. IT Chosun put it as Anthropic pushing back the training schedule for its next-generation AI model to next year for safety. Because the six-week delay and the delay to next year are worded differently, it cannot be known from the summaries alone whether they refer to the same schedule.",
+          "IT Chosun reported that OpenAI also disclosed that it temporarily paused training of its highest-performing AI model last September, and that both companies stressed the need to moderate the pace of AI development. AI Newspaper (인공지능신문) reported that an argument has been made that, ahead of an era in which AI itself accelerates the development of next-generation AI, humans must keep control. The gist of the argument is that legal and institutional safeguards should be put in place so that safety and security technologies can keep up with the pace of model performance gains.",
+          "Coverage related to Anthropic has continued recently. Newsis (뉴시스) reported that Anthropic raised more than $100 billion last month in the largest initial public offering (IPO) ever, and Chosun Biz, citing the Financial Times, reported that OpenAI is struggling to attract investment. Digital Daily reported that Anthropic announced it used an unreleased AI model to discover a theoretical weakness in post-quantum cryptography (PQC) technology.",
+          "Glossary: Pretraining is the learning stage in which an AI model first acquires its basic abilities from massive amounts of data. An initial public offering (IPO) is when an unlisted company offers its shares to general investors for trading for the first time."
+        ]
+      }
     },
     {
       "id": "s20261201-b73cdf3f146b",
@@ -746,7 +892,22 @@
           "link": "https://www.ngonews.kr/news/articleView.html?idxno=244320"
         }
       ],
-      "auto": true
+      "auto": true,
+      "en": {
+        "title": "Apple partners with global news organizations to strengthen Siri AI answers",
+        "points": [
+          "Apple forms content partnerships with major news organizations for Siri AI",
+          "Real-time news and past reporting used in answers",
+          "Source links provided with answers"
+        ],
+        "body": [
+          "Apple has teamed up with major news organizations around the world to improve the quality of answers from its AI assistant, Siri AI. According to AI Times, Apple signed agreements on Nov. 30 (local time) with The Associated Press, BBC, CNN, The Atlantic and others to use their news content. In Korea, Chosun Ilbo was included among the initial partner outlets.",
+          "IT Chosun reported that the service reflects not only past articles from news organizations but also real-time reporting in AI answers, and that users can also check the original articles used in an answer. TechM (테크M), citing major foreign media reports on Dec. 1, interpreted the partnership as a strategy to raise the accuracy and timeliness of AI answers and widen influence in the information search market. This is the outlet's interpretation.",
+          "Gametalk (게임톡) reported that Apple formed commercial partnerships with 25 news organizations and did not disclose the terms of the contracts. Digital Daily covered source link provision and changes in traffic from the view that the contracts show the era of \"free AI training\" is coming to an end.",
+          "Meanwhile, there is also a regulatory issue surrounding Siri and Apple's AI features. Korea NGO Times (한국NGO신문) and iNews24 reported on the 26th that the Fair Trade Commission will deliberate on allegations that Apple violated the Act on Labeling and Advertising over the AI features advertised for the iPhone 16. iNews24 reported that the allegation is that Apple concealed the fact that it might not be able to provide Apple Intelligence on time.",
+          "Glossary: A content partnership is a contract in which a news organization allows its articles to be used by an AI service. Zero-click refers to the phenomenon in which users stop at the answer shown on a search results page without clicking a link."
+        ]
+      }
     },
     {
       "id": "h20261130-532f8daf7a6c",
