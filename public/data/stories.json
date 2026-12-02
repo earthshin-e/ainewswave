@@ -5,6 +5,1007 @@
   ],
   "stories": [
     {
+      "id": "b20261202",
+      "type": "briefing",
+      "title": "12월 2일 AI 브리핑: 모두의 AI 15일 출시와 AWS 오픈AI 보안 협력",
+      "category": "일반",
+      "published": "2026-12-02T09:10:49.397Z",
+      "points": [
+        "정부 주도 AI 서비스와 제도 도입 잇따라",
+        "AI 에이전트 보안과 데이터 인프라 협력",
+        "데이터센터 설비 수주와 AI 인재 모집"
+      ],
+      "body": [
+        "과학기술정보통신부는 전 국민 AI 서비스의 공동 브랜드를 '모두의 AI'로 확정하고 15일 SK텔레콤, 카카오, KT 컨소시엄의 서비스 3종을 동시에 출시한다고 밝혔다. EBN에 따르면 전 국민이 무료로 쓰는 서비스다. 디지털데일리는 코레일 승차권 예매 API 개방과 에이전트의 KTX 대리 예매를 전했다.",
+        "AWS와 오픈AI는 'AWS 리인벤트 2026'에서 사이버 보안과 기업용 AI 분야 협력을 넓힌다고 밝혔다. 데이터넷은 오픈AI의 사이버보안 특화 모델과 AWS 보안 기술을 결합해 취약점 탐지부터 대응까지 지원한다고 전했다. 아이뉴스24는 제목에서 취약점 대응에 최대 2500만달러를 지원한다고 적었다.",
+        "식품의약품안전처가 의약품 AI 심사 보조시스템 '심비'를 가동했다. 조선비즈에 따르면 AI가 허가 신청자료를 요약하고 기존 허가자료를 검색해 심사자의 검토서 작성을 돕고, 제약사도 신청 전 제출자료의 오류를 AI로 확인할 수 있다. 조선비즈와 EBN은 2028년 전 분야로 확대한다고 전했고, 데일리팜은 2028년까지 총 223억원이 투입된다고 밝혔다.",
+        "국가인공지능전략위원회는 서울스퀘어에서 '글로벌 AI 전략적 협력 TF'를 출범하고 킥오프 회의를 열었다. AI타임스에 따르면 부처와 기관별로 분산된 국가 AI 대외협력 역량을 하나로 모으는 것이 목적이다. 디지털데일리는 국가별 수요를 분석해 중점 협력 대상국을 선정하고 대표 사업을 발굴한다는 구상이라고 전했다.",
+        "델 테크놀로지스는 엔비디아와 협력해 '델 AI 데이터 플랫폼'을 고도화한다고 밝혔다. 디지털투데이와 데이터넷에 따르면 GPU 가속 기술을 데이터 엔진에 적용해 데이터 준비와 SQL 쿼리 실행 속도를 높인다. 아이뉴스24는 AI 에이전트의 데이터 접근 권한을 저장소 단계에서 통제하는 기능도 강화한다고 전했다.",
+        "에스투더블유(S2W)는 싱가포르 정부기관과 안보 AI 플랫폼 '자비스'와 보안 AI 솔루션 '퀘이사'의 3년 공급 재계약을 맺었다. AI타임스는 수사 특화 AI 에이전트가 새로 추가돼 공급 범위가 넓어졌다고 전했다. IT조선은 해외 공공기관 대상 사업을 확대한다고 설명했다.",
+        "오텍캐리어는 지난달 30일 경북 구미의 200메가와트급 AI 데이터센터에 1000억원 규모의 냉동기 '30XFZ' 160대를 공급하는 본계약을 맺었다. 디지털데일리와 EBN은 단일 프로젝트 기준 역대 최대 규모라고 전했다.",
+        "크래프톤은 국내외 대학 학부생을 대상으로 'AI 펠로우십' 5기를 모집한다. 디지털투데이에 따르면 국적과 전공 제한이 없고 접수는 27일까지다. 인벤은 선발자가 2027년 6월부터 8월까지 AI 리서치 인턴십에 참여하며 장학금 1000만원과 급여를 받는다고 전했다."
+      ],
+      "sources": [
+        {
+          "id": "6f79842fc364",
+          "name": "디지털투데이",
+          "title": "전국민 AI 서비스 명칭 '모두의 AI' 확정…15일 동시 출시",
+          "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=719874"
+        },
+        {
+          "id": "ad6a7a78d000",
+          "name": "EBN",
+          "title": "전 국민 AI 서비스 이름 '모두의 AI' 확정…15일 3종 동시 출시",
+          "link": "https://www.ebn.co.kr/news/articleView.html?idxno=1733734"
+        },
+        {
+          "id": "9442dae02f34",
+          "name": "디지털데일리",
+          "title": "전국민 ‘모두의AI’ 15일 출시…KTX 승차권, 에이전트가 대신 예매",
+          "link": "https://www.ddaily.co.kr/page/view/2026120209260390602"
+        },
+        {
+          "id": "73384c3fc0c8",
+          "name": "아이뉴스24",
+          "title": "과기정통부 \"전국민 AI 서비스 '모두의 AI'로 확정\"",
+          "link": "https://www.inews24.com/view/2032784"
+        },
+        {
+          "id": "f0c78d18dd11",
+          "name": "아이뉴스24",
+          "title": "AWS·오픈AI, 보안 AI 협력 강화⋯취약점 대응에 최대 2500만달러 지원",
+          "link": "https://www.inews24.com/view/2033150"
+        },
+        {
+          "id": "b3e57afeee4f",
+          "name": "데이터넷",
+          "title": "AWS·오픈AI 협력 확대 ··· 모델 공급 넘어 기업 AI 보안 혁신 박차",
+          "link": "https://www.datanet.co.kr/news/articleView.html?idxno=300773"
+        },
+        {
+          "id": "c9c7b35dd6e8",
+          "name": "디지털투데이",
+          "title": "FDE부터 보안까지...AWS-오픈AI 엔터프라이즈 AX 협력 확장",
+          "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=719852"
+        },
+        {
+          "id": "1c9329256161",
+          "name": "바이라인네트워크",
+          "title": "AWS·오픈AI, 사이버 보안 동맹 강화",
+          "link": "https://byline.network/2026/12/1-1522"
+        },
+        {
+          "id": "d6c7326fbe8d",
+          "name": "데일리팜",
+          "title": "식약처, 223억원 투입 AI 심사 보조 '심비' 본격 가동",
+          "link": "https://www.dailypharm.com/user/news/345269"
+        },
+        {
+          "id": "1ea6a4fa1995",
+          "name": "조선비즈",
+          "title": "식약처, 의약품 허가·심사에 AI 도입…2028년 전 분야로 확대",
+          "link": "https://biz.chosun.com/science-chosun/medicine-health/2026/12/02/NPJ7K4WNW5CQHNR2NM7V6BUJG4"
+        },
+        {
+          "id": "9ea3b5646218",
+          "name": "EBN",
+          "title": "식약처, 의약품 AI 심사시스템 첫 가동…2028년 전면 확대",
+          "link": "https://www.ebn.co.kr/news/articleView.html?idxno=1733689"
+        },
+        {
+          "id": "a0d56bae8762",
+          "name": "히트뉴스",
+          "title": "식약처, 의약품 AI 심사 보조시스템 '심비' 가동",
+          "link": "https://www.hitnews.co.kr/news/articleView.html?idxno=81291"
+        },
+        {
+          "id": "d0e5d697a2df",
+          "name": "아이뉴스24",
+          "title": "국가AI전략위 \"글로벌 AI 전략적 협력 TF 출범\"",
+          "link": "https://www.inews24.com/view/2032859"
+        },
+        {
+          "id": "3b683e916d1f",
+          "name": "AI타임스",
+          "title": "국가AI전략위 '글로벌 AI 협력 TF' 출범...\"AI 시그니처 사업 발굴 추진\"",
+          "link": "https://www.aitimes.com/news/articleView.html?idxno=218004"
+        },
+        {
+          "id": "5c3b4d4e1146",
+          "name": "디지털데일리",
+          "title": "AI전략위 ‘글로벌 협력 TF’ 출범 “국가별 맞춤 공동사업 발굴”",
+          "link": "https://www.ddaily.co.kr/page/view/2026120116554230855"
+        },
+        {
+          "id": "747491e5aa68",
+          "name": "테크월드뉴스",
+          "title": "국가AI전략위, ‘글로벌 AI 전략적 협력 TF’ 출범…K-AI 협력모델 발굴",
+          "link": "https://www.epnc.co.kr/news/articleView.html?idxno=410613"
+        },
+        {
+          "id": "8142679e9710",
+          "name": "벤처스퀘어",
+          "title": "델 테크놀로지스, 엔비디아와 AI 데이터 플랫폼 고도화…데이터 처리 성능 최대 5.84배",
+          "link": "https://www.venturesquare.net/1133337"
+        },
+        {
+          "id": "2cdd4a2b488f",
+          "name": "데이터넷",
+          "title": "델, ‘델 AI 데이터 플랫폼’ 고도화 ··· 새로운 GPU 가속 기술 적용",
+          "link": "https://www.datanet.co.kr/news/articleView.html?idxno=300804"
+        },
+        {
+          "id": "0d22835c1cd8",
+          "name": "조선비즈",
+          "title": "델 테크놀로지스, AI 데이터 플랫폼 고도화… GPU로 SQL 처리 가속",
+          "link": "https://biz.chosun.com/it-science/ict/2026/12/02/RWN6T25DEZBHNDK2MWVHQW34ZU"
+        },
+        {
+          "id": "000922df0689",
+          "name": "아이뉴스24",
+          "title": "델, 엔비디아와 협력해 AI 데이터 플랫폼 고도화",
+          "link": "https://www.inews24.com/view/2033120"
+        },
+        {
+          "id": "edb6fe259837",
+          "name": "디지털투데이",
+          "title": "S2W, 싱가포르 정부기관과 안보·보안 AI 솔루션 공급 재계약",
+          "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=719993"
+        },
+        {
+          "id": "58f2bee7ba1c",
+          "name": "AI타임스",
+          "title": "S2W, 싱가포르 정부기관과 3년 재계약…수사 AI 에이전트 추가",
+          "link": "https://www.aitimes.com/news/articleView.html?idxno=218009"
+        },
+        {
+          "id": "9b1dffb0dfb4",
+          "name": "IT조선",
+          "title": "S2W, 싱가포르 정부기관과 보안 AI 솔루션 3년 재계약",
+          "link": "https://it.chosun.com/news/articleView.html?idxno=3000000002402"
+        },
+        {
+          "id": "63a61642c676",
+          "name": "벤처스퀘어",
+          "title": "에스투더블유, 싱가포르 정부기관과 3년 공급 재계약…수사 특화 AI 에이전트 추가",
+          "link": "https://www.venturesquare.net/1133361"
+        },
+        {
+          "id": "3a1376fe4cc4",
+          "name": "아이뉴스24",
+          "title": "오텍캐리어, AI 데이터센터서 1000억 '잭팟'⋯역대 최대 수주",
+          "link": "https://www.inews24.com/view/2032757"
+        },
+        {
+          "id": "e9a26bd10f7c",
+          "name": "디지털데일리",
+          "title": "오텍캐리어, 구미 AI 데이터센터에 1000억원 규모 냉동기 공급…역대 최대 수주",
+          "link": "https://www.ddaily.co.kr/page/view/2026120209080248030"
+        },
+        {
+          "id": "aeed17db979c",
+          "name": "EBN",
+          "title": "단일 프로젝트 역대 최대…오텍캐리어, 구미 AI 데이터센터 1000억원 규모 수주",
+          "link": "https://www.ebn.co.kr/news/articleView.html?idxno=1733661"
+        },
+        {
+          "id": "055c26620a58",
+          "name": "전기신문",
+          "title": "오텍캐리어, 구미 AI 데이터센터에 1000억원 규모 냉동기 공급",
+          "link": "https://www.electimes.com/news/articleView.html?idxno=375585"
+        },
+        {
+          "id": "aa44c0182f2d",
+          "name": "디지털투데이",
+          "title": "크래프톤, AI 펠로우십 5기 모집…장학금 1000만원 지원",
+          "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=719997"
+        },
+        {
+          "id": "d904ab16d4c1",
+          "name": "조선비즈",
+          "title": "크래프톤, AI 인재 양성 프로그램 5기 모집",
+          "link": "https://biz.chosun.com/it-science/ict/2026/12/02/LTMXJP5W2RCGBA236AIY4PJWNQ"
+        },
+        {
+          "id": "727c6efe3c0c",
+          "name": "인벤",
+          "title": "크래프톤, AI 펠로우십 5기 장학생 모집",
+          "link": "https://www.inven.co.kr/webzine/news/?news=324071"
+        },
+        {
+          "id": "cb90ec7f58fd",
+          "name": "아이뉴스24",
+          "title": "크래프톤, 'AI 펠로우십' 5기 모집…국적·전공 제한 無",
+          "link": "https://www.inews24.com/view/2032980"
+        }
+      ],
+      "auto": true
+    },
+    {
+      "id": "h20261202-f3e8fa5a9751",
+      "title": "크래프톤, AI 데이터센터 자회사 세우고 5270억원 투자 결정",
+      "category": "기업",
+      "published": "2026-12-02T09:10:25.149Z",
+      "points": [
+        "AI 인프라에 총 5270억원 투자 결정",
+        "데이터센터 자회사에 2500억원 출자",
+        "GPU 확보에 2770억원 투입"
+      ],
+      "body": [
+        "크래프톤이 인공지능(AI) 신사업 확장을 위해 총 5270억원 규모의 투자를 결정했다. 디지털투데이와 게임톡에 따르면 크래프톤은 1일 이사회를 열고 AI 데이터센터 전담 자회사 설립에 2500억원을 출자하고, 그래픽처리장치(GPU) 확보에 2770억원을 투자하기로 했다. 국민일보는 한국거래소 공시를 근거로 같은 내용을 전했고, 인벤은 두 공시 금액을 합하면 5270억원이라고 적었다.",
+        "신설 자회사의 이름과 투자 대상은 매체마다 표현이 조금 다르다. 인벤은 신설법인을 '크래프톤그리드(KRAFTON GRID)'라고 쓰고 2770억원이 GPU와 부대설비를 사들이는 데 쓰인다고 전했다. 이포커스도 GPU와 부대설비 구입에 2770억원이라고 적었다. 반면 디지털투데이와 조선비즈는 GPU 클러스터 확보 또는 GPU 추가 확보라고만 표현했고, 게임톡은 100% 자회사 '크래프톤 그리드'를 세운다고 전했다.",
+        "투자 목적에 대한 설명도 매체별로 결이 다르다. AI타임스는 크래프톤이 그동안 빌려 쓰던 AI 연산자원을 직접 사들여 운영하게 된다고 썼다. IT조선은 자체 AI 모델 개발과 AI 사업 외연 확장에 필요한 연산 기반을 마련한다는 구상이라고 전했다. 인더스트리뉴스는 GPU 추가 확보로 단기 연구개발 역량을 끌어올리고, 데이터센터 전담 법인으로 중장기 AI 경쟁력의 기반을 다진다는 설명을 실었다. 디지털데일리는 부제에서 NHN클라우드와 엘리스그룹을 통한 GPU 인프라 확보와 자체 AI 모델 사업화를 짚었다.",
+        "AI 전환의 배경에 대해 디일렉은 크래프톤이 지난해 10월 'AI 퍼스트' 전환을 선언한 이후 이어진 투자라는 점을 설명했다. 블로터와 테크M도 'AI 퍼스트' 기조 아래 AI 사업을 넓혀 온 흐름 속의 결정이라고 전했다.",
+        "최근 흐름도 있다. 크래프톤은 11월 25일 자체 개발한 거대언어모델(LLM) '라온-1 미니' 정식 버전을 공개했다. 디일렉에 따르면 이 모델은 설계부터 학습까지 전 과정을 크래프톤이 독자적으로 수행한 것으로, 전체 300억개 파라미터 규모다. IT조선은 약 300억개 가운데 답변을 생성할 때는 약 40억개만 쓰도록 설계했고 기업과 개발자가 모델을 내려받아 활용할 수 있다고 전했다. 한편 아이뉴스24는 2일 보도에서 크래프톤이 올해 3분기까지 창출한 잉여현금흐름의 95%를 주주환원에 썼고 인수합병과 지분 투자도 이어졌다며, 이번 투자로 곳간 부담이 커질 수 있는지를 짚었다.",
+        "용어 풀이: GPU(그래픽처리장치)는 원래 화면 그래픽을 처리하는 칩이지만 많은 계산을 동시에 처리할 수 있어 AI 모델의 학습과 추론에 널리 쓰인다. 데이터센터는 서버와 저장장치, 네트워크 장비를 한곳에 모아 운영하는 시설이다."
+      ],
+      "sources": [
+        {
+          "id": "683e7d45fbae",
+          "name": "이포커스",
+          "title": "크래프톤, AI 인프라에 5270억원 투자 결정…데이터센터 자회사 신설",
+          "link": "https://www.e-focus.co.kr/news/articleView.html?idxno=3003422"
+        },
+        {
+          "id": "10cf8528b72d",
+          "name": "블로터",
+          "title": "크래프톤, AI 인프라에 5270억 투자…데이터센터 자회사 설립",
+          "link": "https://www.bloter.net/news/articleView.html?idxno=680149"
+        },
+        {
+          "id": "8d7233ca460f",
+          "name": "게임톡",
+          "title": "크래프톤, AI 데이터센터 자회사 설립하고 GPU 확보에 나선다",
+          "link": "https://www.gametoc.co.kr/news/articleView.html?idxno=113598"
+        },
+        {
+          "id": "f3e8fa5a9751",
+          "name": "디지털투데이",
+          "title": "크래프톤, AI 신사업에 5270억원 투자…AI 데이터센터 자회사 설립",
+          "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=719682"
+        },
+        {
+          "id": "7cf8fbf4d090",
+          "name": "디지털데일리",
+          "title": "AI에 5270억 베팅한 크래프톤…데이터센터 직접 구축한다",
+          "link": "https://www.ddaily.co.kr/page/view/2026120117265415866"
+        },
+        {
+          "id": "587c36625845",
+          "name": "조선비즈",
+          "title": "크래프톤, AI 신사업에 5270억원 투자…데이터센터 자회사 설립",
+          "link": "https://biz.chosun.com/it-science/ict/2026/12/01/JMHK6VTPYVHCPITBX7TFNXOSQA"
+        },
+        {
+          "id": "cd491150ee9b",
+          "name": "IT조선",
+          "title": "크래프톤, AI 인프라에 5270억원… 데이터센터 자회사 신설",
+          "link": "https://it.chosun.com/news/articleView.html?idxno=3000000002299"
+        },
+        {
+          "id": "c42e7ef9b04b",
+          "name": "디일렉",
+          "title": "크래프톤, AI에 5270억원 추가 베팅…자체 데이터센터도 구축",
+          "link": "https://www.thelec.kr/news/articleView.html?idxno=66148"
+        },
+        {
+          "id": "5854b0f73016",
+          "name": "국민일보",
+          "title": "크래프톤, AI 데이터센터 사업 추진… 5270억원 투자",
+          "link": "https://www.kmib.co.kr/article/20261201501628"
+        },
+        {
+          "id": "2c2b6ae1d522",
+          "name": "AI타임스",
+          "title": "크래프톤, 자체 AI 인프라에 5000억 쏜다...데이터센터 자회사 설립",
+          "link": "https://www.aitimes.com/news/articleView.html?idxno=217998"
+        },
+        {
+          "id": "00c1e8bc6355",
+          "name": "테크M",
+          "title": "AI에 힘 쏟는 크래프톤...AI 데이터센터 전담 자회사 설립 등 5270억원 투자",
+          "link": "https://www.techm.kr/news/articleView.html?idxno=157966"
+        },
+        {
+          "id": "a3c918bffc16",
+          "name": "게임톡",
+          "title": "크래프톤, AI 신사업 확장에 5270억 원 통큰 투자",
+          "link": "https://www.gametoc.co.kr/news/articleView.html?idxno=113587"
+        },
+        {
+          "id": "35bc4e4dbece",
+          "name": "EBN",
+          "title": "크래프톤, AI 신사업 5270억 투자…GPU 늘리고 데이터센터 자회사 세운다",
+          "link": "https://www.ebn.co.kr/news/articleView.html?idxno=1733628"
+        },
+        {
+          "id": "ecc79fcb159d",
+          "name": "인더스트리뉴스",
+          "title": "크래프톤, AI 인프라에 5270억 투자…자체 데이터센터 구축 나선다",
+          "link": "https://www.industrynews.co.kr/news/articleView.html?idxno=90589"
+        },
+        {
+          "id": "ef7c88136489",
+          "name": "플래텀",
+          "title": "크래프톤, AI 데이터센터 자회사 세운다… AI 인프라에 5,270억 원 투자",
+          "link": "https://platum.kr/archives/299929"
+        },
+        {
+          "id": "be4db9fe23d6",
+          "name": "인벤",
+          "title": "크래프톤, GPU·AI 데이터센터에 5270억원 투자",
+          "link": "https://www.inven.co.kr/webzine/news/?news=324027"
+        },
+        {
+          "id": "4b2c57aa84df",
+          "name": "디지털데일리",
+          "title": "크래프톤, 독자 개발 LLM ‘라온-1 미니’ 출시…AI 모델 경쟁 본격화",
+          "link": "https://www.ddaily.co.kr/page/view/2026112514294197667"
+        },
+        {
+          "id": "27cff07ac8ba",
+          "name": "IT조선",
+          "title": "크래프톤, 독자 언어모델 ‘라온-1 미니’ 공개… 상업 활용 가능",
+          "link": "https://it.chosun.com/news/articleView.html?idxno=3000000001793"
+        },
+        {
+          "id": "5b0f577ad17d",
+          "name": "디일렉",
+          "title": "크래프톤, 자체 개발 AI 언어모델 '라온-1 미니' 출시",
+          "link": "https://www.thelec.kr/news/articleView.html?idxno=65925"
+        },
+        {
+          "id": "77ed9287b6d8",
+          "name": "아이뉴스24",
+          "title": "번 돈 95% 주주환원 크래프톤⋯AI 대규모 투자 '곳간' 부담 커지나",
+          "link": "https://www.inews24.com/view/2032984"
+        }
+      ],
+      "author": "Haley Yun"
+    },
+    {
+      "id": "h20261202-694d9424212d",
+      "title": "LG전자, 이족보행 휴머노이드 '클로이드' 모습 공개하고 CES 2027 예고",
+      "category": "로봇",
+      "published": "2026-12-02T09:10:25.149Z",
+      "points": [
+        "LG 월드 프리미어 초청장에 클로이드 공개",
+        "내년 1월 5일 CES 앞두고 행사 개최",
+        "삼성전자와 휴머노이드 경쟁 본격화"
+      ],
+      "body": [
+        "LG전자가 이족보행 기반 휴머노이드 로봇 '클로이드(CLOiD)'의 모습을 처음 공개했다. 1일 LG전자가 발송한 글로벌 프레스 콘퍼런스 'LG 월드 프리미어' 초청장에 두 다리로 선 클로이드의 모습이 담겼다. 디일렉에 따르면 행사는 내년 1월 5일 오전 8시(현지시간) 미국 라스베이거스 만달레이베이 컨벤션센터에서 열리며, 세계 최대 가전, IT 전시회 CES 2027에 앞서 열린다. 테크M은 언론과 파트너사 관계자 1000여명이 초청됐다고 전했다.",
+        "이번 공개의 성격은 매체마다 다르게 표현됐다. 많은 매체가 제목에서 '첫 공개'라고 썼지만, 조선비즈는 두 다리로 서 있는 모습을 처음 공개했고 CES에 앞서 피지컬 AI 기술로 만든 미래 생활공간의 청사진을 선보일 계획이라고 설명했다. 디일렉은 LG전자가 CES 2027에서 클로이드를 처음 공개한다고 전했다. AI타임스는 LG전자가 로봇사업에 진출한 뒤 처음으로 두 발로 선 휴머노이드를 공개한다고 적었다.",
+        "변화의 핵심으로는 이동 방식이 꼽혔다. 디지털데일리는 기존 바퀴 기반 이동 방식에서 이족보행 형태로 발전했다고 전했고, 류재철 최고경영자가 직접 피지컬 AI 비전을 제시한다고 썼다. EBN은 클로이드를 두 다리로 걷는 가정용 로봇이라고 소개하며 AI 기술의 적용 범위를 가전에서 일상생활 전반으로 넓히겠다는 방향이라고 전했다.",
+        "삼성전자와의 경쟁 구도도 함께 보도됐다. 아이뉴스24는 삼성전자와 LG전자가 내년 1월 CES 2027에서 자체 개발한 휴머노이드 로봇을 선보이고 기아도 전시관을 마련한다고 전했다. 인더스트리뉴스는 두 회사가 휴머노이드 자존심 대결을 펼친다며 '화려한 묘기보다 일하는 로봇'이라는 표현을 제목에 썼고, 디지털데일리는 중국 제조사의 3분기 출하 비중이 약 97%라는 수치를 제시했다.",
+        "최근 흐름으로 삼성전자 소식이 있다. 11월 29일 로이터통신 보도를 인용한 AI타임스와 로봇신문, EBN은 삼성전자가 내년 1월 CES 2027에서 자체 개발한 첫 휴머노이드를 공개할 것으로 알려졌다고 전했다. 디일렉은 2일 보도에서 삼성전자 휴머노이드에 2개의 배터리 팩이 탑재되고 스스로 배터리를 교체하는 기능도 내장한다고 전했다.",
+        "용어 풀이: 피지컬 AI는 AI가 화면 속 텍스트나 이미지를 넘어 로봇, 자율주행차, 스마트 가전 같은 물리적 기계에 결합해 현실 세계를 인식하고 행동하는 기술을 가리킨다. 이족보행은 사람처럼 두 발로 걷는 방식이다."
+      ],
+      "sources": [
+        {
+          "id": "d006b0af5047",
+          "name": "디지털데일리",
+          "title": "中 선점한 휴머노이드 시장…삼성·LG, '일하는 로봇' 사업화 모색",
+          "link": "https://www.ddaily.co.kr/page/view/2026120116341434153"
+        },
+        {
+          "id": "23d1d1e8a6c7",
+          "name": "AI타임스",
+          "title": "LG전자, 첫 이족보행 휴머노이드 로봇 완성...CES 2027서 공개",
+          "link": "https://www.aitimes.com/news/articleView.html?idxno=217992"
+        },
+        {
+          "id": "9507fecbf01c",
+          "name": "아이뉴스24",
+          "title": "삼성·LG 휴머노이드 CES 출격…'일하는 로봇' 경쟁 본격화",
+          "link": "https://www.inews24.com/view/2032473"
+        },
+        {
+          "id": "4c5d284523be",
+          "name": "인더스트리뉴스",
+          "title": "삼성·LG, CES 2027서 ‘휴머노이드 대전’…“화려한 묘기보다 일하는 로봇”",
+          "link": "https://www.industrynews.co.kr/news/articleView.html?idxno=90583"
+        },
+        {
+          "id": "87fa045998ec",
+          "name": "테크M",
+          "title": "LG전자, 이족보행 클로이드 'LG 월드 프리미어' 공개...피지컬 AI 선점",
+          "link": "https://www.techm.kr/news/articleView.html?idxno=157953"
+        },
+        {
+          "id": "694d9424212d",
+          "name": "아이뉴스24",
+          "title": "LG전자, CES서 두 발로 걷는 '클로이드' 첫 공개",
+          "link": "https://www.inews24.com/view/2032314"
+        },
+        {
+          "id": "e0cca017723d",
+          "name": "IT조선",
+          "title": "LG전자, CES서 휴머노이드 ‘클로이드’ 공개",
+          "link": "https://it.chosun.com/news/articleView.html?idxno=3000000002235"
+        },
+        {
+          "id": "62cdc4629fa9",
+          "name": "인더스트리뉴스",
+          "title": "LG전자, 이족보행 휴머노이드 ‘클로이드’ 첫 공개…CES 2027서 ‘피지컬 AI’ 청사진 제시",
+          "link": "https://www.industrynews.co.kr/news/articleView.html?idxno=90516"
+        },
+        {
+          "id": "8f7e12e9fe33",
+          "name": "조선비즈",
+          "title": "LG전자, 두 발로 선 휴머노이드 ‘클로이드’ 모습 첫 공개… CES서 피지컬 AI 비전 발표",
+          "link": "https://biz.chosun.com/it-science/ict/2026/12/01/SWXAZGNINBBH3AUNZBOTQJJREQ"
+        },
+        {
+          "id": "2162756edc3c",
+          "name": "디지털데일리",
+          "title": "두 다리로 선 '클로이드'…LG전자, CES 2027서 피지컬 AI 비전 제시",
+          "link": "https://www.ddaily.co.kr/page/view/2026120109062982435"
+        },
+        {
+          "id": "791a93f5d808",
+          "name": "테크월드뉴스",
+          "title": "LG전자 휴머노이드 ‘클로이드’, CES 2027서 존재감 드러낸다",
+          "link": "https://www.epnc.co.kr/news/articleView.html?idxno=410522"
+        },
+        {
+          "id": "b9124f92d4e9",
+          "name": "EBN",
+          "title": "LG전자, CES 2027서 '피지컬 AI' 비전 공개…이족보행 클로이드 첫선",
+          "link": "https://www.ebn.co.kr/news/articleView.html?idxno=1733530"
+        },
+        {
+          "id": "2cde33aeaee0",
+          "name": "한국NGO신문",
+          "title": "LG전자 \"글로벌 무대에서 피지컬 AI 비전 공개한다\"",
+          "link": "https://www.ngonews.kr/news/articleView.html?idxno=244727"
+        },
+        {
+          "id": "690eb2bfb94f",
+          "name": "디일렉",
+          "title": "LG전자, CES서 이족보행 휴머노이드 '클로이드' 첫 공개",
+          "link": "https://www.thelec.kr/news/articleView.html?idxno=66103"
+        },
+        {
+          "id": "463ac34e7c52",
+          "name": "AI타임스",
+          "title": "삼성전자, CES서 첫 휴머노이드 공개…로봇 손에 폴더블 기술",
+          "link": "https://www.aitimes.com/news/articleView.html?idxno=217915"
+        },
+        {
+          "id": "5121da87bad5",
+          "name": "로봇신문",
+          "title": "삼성전자, CES 2027서 첫 휴머노이드 로봇 공개 추진",
+          "link": "https://www.irobotnews.com/news/articleView.html?idxno=49853"
+        },
+        {
+          "id": "2e8d2f6e662a",
+          "name": "디일렉",
+          "title": "삼성전자 휴머노이드에 '2개의 심장'…쉴새없이 일한다",
+          "link": "https://www.thelec.kr/news/articleView.html?idxno=66253"
+        }
+      ],
+      "author": "Kevin Wong"
+    },
+    {
+      "id": "h20261202-8142679e9710",
+      "title": "델, 엔비디아와 'AI 데이터 플랫폼' 고도화…GPU 가속과 접근 제어 적용",
+      "category": "기업",
+      "published": "2026-12-02T09:10:25.149Z",
+      "points": [
+        "델 AI 데이터 플랫폼 고도화 발표",
+        "GPU 가속으로 데이터 준비와 SQL 처리",
+        "AI 에이전트 데이터 접근을 저장소에서 통제"
+      ],
+      "body": [
+        "델 테크놀로지스가 엔비디아와 협력해 '델 AI 데이터 플랫폼'을 고도화한다고 2일 밝혔다. 데이터넷과 디지털투데이에 따르면 이 플랫폼은 '엔비디아 기반 델 AI 팩토리'의 데이터 핵심 구성요소다. 델은 새로운 GPU 가속 기술을 데이터 엔진에 적용해 데이터를 더 빠르게 준비하고 SQL 쿼리를 신속하게 실행할 수 있도록 지원한다.",
+        "발표의 배경에 대해 조선비즈는 기업의 AI 에이전트 도입이 늘어나는 흐름에 맞춘 것이라고 설명했다. 헬로티도 AI 에이전트 시대에 맞춰 데이터 준비와 쿼리 처리 속도를 끌어올리는 신규 기능을 발표했다고 전했다.",
+        "기능은 크게 두 갈래로 소개됐다. 하나는 GPU 가속이고, 다른 하나는 데이터 접근 제어다. 아이뉴스24는 AI 에이전트가 여러 시스템의 데이터를 활용하는 환경에서 에이전트의 데이터 접근 권한을 저장소 단계에서 통제하는 기능을 강화한다고 전했다. 인공지능신문은 GPU 가속 기술과 정책 기반 데이터 접근 제어 기능을 적용해 AI 에이전트의 데이터 처리 성능과 보안성을 강화한 기업용 AI 데이터 인프라를 구현한다고 썼다.",
+        "성능 수치는 매체별로 달리 소개됐다. 벤처스퀘어와 인공지능신문은 제목에서 데이터 처리 성능이 최대 5.84배 향상된다고 적었다. 벤처스퀘어는 요약에서 델의 내부 테스트 결과 GPU 가속 스파크가 CPU 기반 환경보다 최대 4배 빠른 성능을 기록했다고 전했다.",
+        "용어 풀이: SQL 쿼리는 데이터베이스에서 데이터를 조회하고 처리할 때 쓰는 질의 언어로 작성한 명령이다. GPU 가속은 수많은 연산을 동시에 처리하는 GPU에 계산 일부를 맡겨 처리 속도를 높이는 방식이다."
+      ],
+      "sources": [
+        {
+          "id": "f038b9ce3512",
+          "name": "헬로티",
+          "title": "델 테크놀로지스, 엔비디아와 손잡고 AI 데이터 플랫폼 GPU 가속 대폭 강화",
+          "link": "https://www.hellot.net/news/article.html?no=116861"
+        },
+        {
+          "id": "000922df0689",
+          "name": "아이뉴스24",
+          "title": "델, 엔비디아와 협력해 AI 데이터 플랫폼 고도화",
+          "link": "https://www.inews24.com/view/2033120"
+        },
+        {
+          "id": "8142679e9710",
+          "name": "벤처스퀘어",
+          "title": "델 테크놀로지스, 엔비디아와 AI 데이터 플랫폼 고도화…데이터 처리 성능 최대 5.84배",
+          "link": "https://www.venturesquare.net/1133337"
+        },
+        {
+          "id": "2cdd4a2b488f",
+          "name": "데이터넷",
+          "title": "델, ‘델 AI 데이터 플랫폼’ 고도화 ··· 새로운 GPU 가속 기술 적용",
+          "link": "https://www.datanet.co.kr/news/articleView.html?idxno=300804"
+        },
+        {
+          "id": "f155f20065ae",
+          "name": "베타뉴스",
+          "title": "델 테크놀로지스, 엔비디아와 협력해 ‘델 AI 데이터 플랫폼’ 고도화",
+          "link": "https://www.betanews.net/article/view/beta202612020024"
+        },
+        {
+          "id": "ec91c72c5aed",
+          "name": "디지털투데이",
+          "title": "델, 엔비디아와 협력해 'AI 데이터 플랫폼’ 고도화...SQL 쿼리 속도 높인다",
+          "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=719876"
+        },
+        {
+          "id": "0d22835c1cd8",
+          "name": "조선비즈",
+          "title": "델 테크놀로지스, AI 데이터 플랫폼 고도화… GPU로 SQL 처리 가속",
+          "link": "https://biz.chosun.com/it-science/ict/2026/12/02/RWN6T25DEZBHNDK2MWVHQW34ZU"
+        },
+        {
+          "id": "7b63a0e3ea25",
+          "name": "인공지능신문",
+          "title": "델, 엔비디아와 에이전틱 AI 데이터 인프라 고도화…데이터 처리 성능 최대 5.84배 향상",
+          "link": "https://www.aitimes.kr/news/articleView.html?idxno=42982"
+        }
+      ],
+      "author": "Chloe Park"
+    },
+    {
+      "id": "h20261202-edb6fe259837",
+      "title": "S2W, 싱가포르 정부기관과 보안 AI 공급 3년 재계약",
+      "category": "보안",
+      "published": "2026-12-02T09:10:25.149Z",
+      "points": [
+        "싱가포르 정부기관과 3년 공급 재계약",
+        "자비스와 퀘이사 공급 이어가기로",
+        "수사 특화 AI 에이전트 공급 범위에 추가"
+      ],
+      "body": [
+        "데이터 인텔리전스 기업 에스투더블유(S2W)가 싱가포르 정부기관과 보안 AI 솔루션 공급 계약을 3년 더 이어가기로 했다. S2W는 2일 밝혔다. S2W는 공공, 정부기관용 안보 AI 플랫폼 '자비스(XARVIS)'와 기업, 기관용 보안 AI 솔루션 '퀘이사(QUAXAR)'를 계속 공급한다. 벤처스퀘어는 퀘이사를 사이버위협 인텔리전스 솔루션으로 소개했다.",
+        "계약의 성격을 부르는 표현은 매체마다 달랐다. 디일렉은 공급 계약을 3년 연장했다고, IT조선은 계약을 갱신했다고 적었고 AI타임스, 보안뉴스, 디지털투데이는 3년 재계약이라고 표현했다. 벤처스퀘어와 보안뉴스는 S2W가 2024년 두 제품을 처음 공급한 뒤 이번에 재계약이 이뤄졌다고 전했다.",
+        "이번 계약에서 눈에 띄는 대목은 공급 범위의 확대다. 벤처스퀘어는 재계약에 수사 특화 자율형 AI 에이전트가 포함됐다고 전했고, AI타임스는 수사 특화 AI 에이전트가 새로 추가돼 공급 범위가 넓어졌다고 썼다. IT조선은 기존보다 계약 기간을 늘리고 수사 특화 AI 에이전트를 공급 범위에 추가하며 해외 공공기관 대상 사업을 확대한다고 설명했다. 디지털데일리는 S2W가 수사 특화 AI 에이전트를 앞세워 해외 시장을 공략한다고 전했다.",
+        "디일렉은 자비스 소개에서 다크웹을 언급하며 이 제품이 다크웹 등의 정보를 다룬다고 전했다.",
+        "용어 풀이: 다크웹은 일반 검색엔진으로는 찾기 어렵고 별도 소프트웨어로 접속하는 인터넷 영역이다. 사이버위협 인텔리전스는 사이버 공격과 관련한 정보를 수집하고 분석해 위협에 대비하는 활동을 말한다."
+      ],
+      "sources": [
+        {
+          "id": "63a61642c676",
+          "name": "벤처스퀘어",
+          "title": "에스투더블유, 싱가포르 정부기관과 3년 공급 재계약…수사 특화 AI 에이전트 추가",
+          "link": "https://www.venturesquare.net/1133361"
+        },
+        {
+          "id": "edb6fe259837",
+          "name": "디지털투데이",
+          "title": "S2W, 싱가포르 정부기관과 안보·보안 AI 솔루션 공급 재계약",
+          "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=719993"
+        },
+        {
+          "id": "85da2e519a3d",
+          "name": "디일렉",
+          "title": "S2W, 싱가포르 정부와 보안 AI 공급 3년 더",
+          "link": "https://www.thelec.kr/news/articleView.html?idxno=66208"
+        },
+        {
+          "id": "9b1dffb0dfb4",
+          "name": "IT조선",
+          "title": "S2W, 싱가포르 정부기관과 보안 AI 솔루션 3년 재계약",
+          "link": "https://it.chosun.com/news/articleView.html?idxno=3000000002402"
+        },
+        {
+          "id": "58f2bee7ba1c",
+          "name": "AI타임스",
+          "title": "S2W, 싱가포르 정부기관과 3년 재계약…수사 AI 에이전트 추가",
+          "link": "https://www.aitimes.com/news/articleView.html?idxno=218009"
+        },
+        {
+          "id": "5ba1aa0669bc",
+          "name": "보안뉴스",
+          "title": "에스투더블유, 싱가포르 정부와 안보·보안 AI 3년 재계약",
+          "link": "https://www.boannews.com/news/articleView.html?idxno=147690"
+        },
+        {
+          "id": "0d5b9c5be832",
+          "name": "디지털데일리",
+          "title": "S2W, 싱가포르 정부기관과 장기 공급 계약…'수사 특화 AI' 주목",
+          "link": "https://www.ddaily.co.kr/page/view/2026120209132060768"
+        }
+      ],
+      "author": "Ashley Yang"
+    },
+    {
+      "id": "h20261202-6f79842fc364",
+      "title": "과기정통부, 전 국민 AI 서비스 '모두의 AI' 15일 3종 동시 출시",
+      "category": "정책",
+      "published": "2026-12-02T09:10:25.149Z",
+      "points": [
+        "공동 브랜드 '모두의 AI' 확정",
+        "15일 SKT, 카카오, KT 서비스 동시 출시",
+        "코레일 승차권 예매 API 개방"
+      ],
+      "body": [
+        "과학기술정보통신부가 국산 인공지능 모델을 기반으로 만든 전 국민 AI 서비스의 공동 브랜드를 '모두의 AI'로 확정하고 오는 15일 3종을 동시에 출시한다고 2일 밝혔다. EBN에 따르면 개발은 SK텔레콤, 카카오, KT 컨소시엄 3곳이 맡았고 전 국민이 무료로 쓸 수 있는 서비스다. 헬로티는 12월 15일 출시되는 개별 서비스 이름을 SKT 에이닷올, 카카오 톡톡박사, KT 이음큐브라고 전했다.",
+        "공공서비스 연계도 함께 알려졌다. 디지털데일리는 한국철도공사(코레일)가 승차권 예매 API를 개방하고, AI 에이전트가 KTX 승차권을 대신 예매하는 기능이 추진된다고 전했다. 정부는 공공서비스 연계 대상을 넓혀 갈 계획이라고 이 매체는 덧붙였다. 바이라인네트워크도 제목에서 KTX 예매도 이용할 수 있다고 적었다.",
+        "최근 흐름을 보면 연계 계획이 구체화돼 온 과정이 드러난다. 조선비즈는 11월 26일 박윤규 정보통신산업진흥원(NIPA) 원장이 올해는 챗봇 중심으로 서비스를 제공하고 내년에 KTX 예매와 공공 혜택 알림 등 특화 AI 에이전트 서비스를 추가하는 방향으로 기획하고 있다고 말했다고 전했다. 아이뉴스24도 같은 날 KTX 승차권 예매와 공공 혜택 안내 등을 수행하는 특화 에이전트를 연계하는 방안을 소개했다.",
+        "출시를 앞두고 운영 방식을 둘러싼 논의도 있었다. 1일 보도에서 디지털투데이는 이재명 대통령이 국민 이용을 촉진하기 위한 데이터 배당과 바우처 지급을 통한 사업자 간 경쟁 체계 마련을 주문했다고 전했다. 디지털데일리는 서비스 운영 방식에 변화가 필요하다는 이 대통령의 지적이 나왔다고 전하며, 제목에 '출시일 연기되나'와 '쿠폰 활용 유료 모델'이라는 표현을 썼다. 2일 과기정통부 발표에서도 출시일은 15일로 확인됐다.",
+        "용어 풀이: AI 에이전트는 사용자의 요청을 받아 여러 단계를 스스로 판단하고 실행하는 AI 서비스를 말한다. API는 서로 다른 소프트웨어가 기능과 데이터를 주고받도록 정해 둔 연결 방식이다."
+      ],
+      "sources": [
+        {
+          "id": "ad6a7a78d000",
+          "name": "EBN",
+          "title": "전 국민 AI 서비스 이름 '모두의 AI' 확정…15일 3종 동시 출시",
+          "link": "https://www.ebn.co.kr/news/articleView.html?idxno=1733734"
+        },
+        {
+          "id": "95a7111218bf",
+          "name": "바이라인네트워크",
+          "title": "전국민 AI 서비스 ‘모두의 AI’ 15일 출시…“KTX 예매도 이용 가능”",
+          "link": "https://byline.network/2026/12/2-504"
+        },
+        {
+          "id": "9442dae02f34",
+          "name": "디지털데일리",
+          "title": "전국민 ‘모두의AI’ 15일 출시…KTX 승차권, 에이전트가 대신 예매",
+          "link": "https://www.ddaily.co.kr/page/view/2026120209260390602"
+        },
+        {
+          "id": "01378b3a64c0",
+          "name": "헬로티",
+          "title": "전국민 인공지능 서비스 '모두의 AI'로 확정",
+          "link": "https://www.hellot.net/news/article.html?no=116822"
+        },
+        {
+          "id": "73384c3fc0c8",
+          "name": "아이뉴스24",
+          "title": "과기정통부 \"전국민 AI 서비스 '모두의 AI'로 확정\"",
+          "link": "https://www.inews24.com/view/2032784"
+        },
+        {
+          "id": "6f79842fc364",
+          "name": "디지털투데이",
+          "title": "전국민 AI 서비스 명칭 '모두의 AI' 확정…15일 동시 출시",
+          "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=719874"
+        },
+        {
+          "id": "6fe4065a99bc",
+          "name": "디지털투데이",
+          "title": "정부, '모두의 AI' 15일 공개…李 대통령 \"데이터 제공 배당 검토\"",
+          "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=719622"
+        },
+        {
+          "id": "0aa716046e36",
+          "name": "디지털데일리",
+          "title": "‘모두의AI’ 출시일 연기되나?…李 “정식 출시 미루고, 쿠폰 활용 유료 모델 돼야”",
+          "link": "https://www.ddaily.co.kr/page/view/2026120112111970197"
+        },
+        {
+          "id": "cff6ee794054",
+          "name": "조선비즈",
+          "title": "NIPA “‘모두의 AI’ 12월 공개… 내년 KTX 예매 연계 추진\"",
+          "link": "https://biz.chosun.com/it-science/ict/2026/11/26/JAZ6PLB4KBHOHFGALCH345RZGM"
+        },
+        {
+          "id": "8e9f56a004e9",
+          "name": "아이뉴스24",
+          "title": "박윤규 NIPA 원장 \"모두의 AI, 산업 플랫폼으로\"⋯KTX 예매 등 AI 에이전트 연계",
+          "link": "https://www.inews24.com/view/2030996"
+        }
+      ],
+      "author": "Ethan Chen"
+    },
+    {
+      "id": "s20261202-aa44c0182f2d",
+      "title": "크래프톤, 학부생 대상 'AI 펠로우십' 5기 모집",
+      "category": "기업",
+      "published": "2026-12-02T08:58:21.000Z",
+      "points": [
+        "크래프톤 AI 펠로우십 5기 모집",
+        "국적과 전공 제한 없이 학부생 지원",
+        "장학금 1000만원 지원"
+      ],
+      "body": [
+        "크래프톤이 국내외 대학 학부생을 대상으로 '크래프톤 AI 펠로우십' 5기 참가자를 모집한다고 2일 밝혔다. 디지털투데이에 따르면 지원 대상은 국적과 전공에 관계없이 신청할 수 있고, 접수는 오는 27일까지 공식 홈페이지에서 진행된다. 인벤은 지원서를 12월 2일부터 27일 오전까지 받는다고 전했다.",
+        "조선비즈와 아이뉴스24는 이 프로그램이 크래프톤이 AI 인재 양성을 위해 2022년부터 운영해 온 장학 프로그램이라고 설명했다. 조선비즈는 학부생이 실제 연구 과제를 수행하고 그 결과를 논문으로 발전시킬 수 있도록 지원한다고 전했다. 인벤에 따르면 선발된 인원은 2027년 6월부터 8월까지 크래프톤 AI 리서치 인턴십에 참여하며 장학금 1000만원과 급여를 받는다.",
+        "최근 흐름으로는 크래프톤의 AI 투자 확대가 있다. 크래프톤은 1일 이사회에서 AI 데이터센터 자회사 설립과 GPU 확보에 총 5270억원을 투자하기로 했다고 디지털투데이가 전했고, 11월 25일에는 자체 개발 LLM '라온-1 미니' 정식 버전을 공개했다고 디지털데일리가 보도했다. 디지털데일리는 이번 모집을 두고 연구 인프라 확충과 함께 차세대 AI 인재 육성에도 박차를 가하는 행보라고 설명했다.",
+        "용어 풀이: 펠로우십은 장학금 등 지원을 받으며 일정 기간 연구나 실무 과제에 참여하는 프로그램을 말한다."
+      ],
+      "sources": [
+        {
+          "id": "cbd3332de2a3",
+          "name": "디지털데일리",
+          "title": "AI 인재 확보 나선 크래프톤…‘AI 펠로우십’ 5기 모집",
+          "link": "https://www.ddaily.co.kr/page/view/2026120217140239659"
+        },
+        {
+          "id": "d904ab16d4c1",
+          "name": "조선비즈",
+          "title": "크래프톤, AI 인재 양성 프로그램 5기 모집",
+          "link": "https://biz.chosun.com/it-science/ict/2026/12/02/LTMXJP5W2RCGBA236AIY4PJWNQ"
+        },
+        {
+          "id": "aa44c0182f2d",
+          "name": "디지털투데이",
+          "title": "크래프톤, AI 펠로우십 5기 모집…장학금 1000만원 지원",
+          "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=719997"
+        },
+        {
+          "id": "c1f26188ef04",
+          "name": "인더스트리뉴스",
+          "title": "크래프톤, ‘AI 펠로우십’ 5기 모집… 학부생 AI 핵심 인재 조기 확보 총력",
+          "link": "https://www.industrynews.co.kr/news/articleView.html?idxno=90644"
+        },
+        {
+          "id": "cb90ec7f58fd",
+          "name": "아이뉴스24",
+          "title": "크래프톤, 'AI 펠로우십' 5기 모집…국적·전공 제한 無",
+          "link": "https://www.inews24.com/view/2032980"
+        },
+        {
+          "id": "727c6efe3c0c",
+          "name": "인벤",
+          "title": "크래프톤, AI 펠로우십 5기 장학생 모집",
+          "link": "https://www.inven.co.kr/webzine/news/?news=324071"
+        },
+        {
+          "id": "f3e8fa5a9751",
+          "name": "디지털투데이",
+          "title": "크래프톤, AI 신사업에 5270억원 투자…AI 데이터센터 자회사 설립",
+          "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=719682"
+        },
+        {
+          "id": "4b2c57aa84df",
+          "name": "디지털데일리",
+          "title": "크래프톤, 독자 개발 LLM ‘라온-1 미니’ 출시…AI 모델 경쟁 본격화",
+          "link": "https://www.ddaily.co.kr/page/view/2026112514294197667"
+        }
+      ],
+      "auto": true
+    },
+    {
+      "id": "s20261202-f0c78d18dd11",
+      "title": "AWS와 오픈AI, 사이버 보안과 기업용 AI 에이전트 협력 확대",
+      "category": "보안",
+      "published": "2026-12-02T08:42:56.000Z",
+      "points": [
+        "AWS와 오픈AI 사이버 보안 협력 확대",
+        "취약점 탐지부터 대응까지 AI 모델 제공",
+        "양사 엔지니어가 고객 AI 도입 공동 지원"
+      ],
+      "body": [
+        "아마존웹서비스(AWS)와 오픈AI가 협력을 사이버 보안과 기업용 AI 분야로 넓힌다. 아이뉴스24와 디지털투데이에 따르면 양사는 미국 라스베이거스에서 열린 'AWS 리인벤트 2026'에서 기업이 AI를 더 안전하게 구축하고 확장하도록 지원하는 협력 강화안을 2일 밝혔다.",
+        "내용은 두 갈래로 정리된다. 아이뉴스24는 보안 취약점을 찾고 대응책을 제안하는 AI 모델을 제공한다고 전했다. 데이터넷은 오픈AI의 사이버보안 특화 모델과 AWS의 보안 기술을 결합해 취약점 탐지부터 대응까지 지원하고, 양사 엔지니어가 고객사의 AI 기술 도입을 공동 지원한다고 썼다. 인공지능신문은 기업 소프트웨어의 보안 취약점 탐지와 수정부터 AI 애플리케이션 개발과 실제 운영 환경 구축까지 양사의 역량을 활용한다고 설명했다.",
+        "바이라인네트워크는 오픈AI의 최신 AI 모델, AWS의 클라우드 인프라, 기업 운영 환경에 대한 지식을 결합해 사이버 보안을 '머신 속도'로 끌어올린다는 전략이라고 전했다. 아이뉴스24는 제목에서 취약점 대응에 최대 2500만달러를 지원한다고 적었다. 지원 대상과 방식은 해당 요약이 중간에 끊겨 확인되지 않는다. 디지털투데이는 제목에서 이번 협력을 엔터프라이즈 AX 협력 확장이라고 표현했다.",
+        "용어 풀이: 취약점은 소프트웨어나 시스템에 존재하는 보안상의 약점으로, 공격자가 악용할 수 있는 부분을 가리킨다."
+      ],
+      "sources": [
+        {
+          "id": "f0c78d18dd11",
+          "name": "아이뉴스24",
+          "title": "AWS·오픈AI, 보안 AI 협력 강화⋯취약점 대응에 최대 2500만달러 지원",
+          "link": "https://www.inews24.com/view/2033150"
+        },
+        {
+          "id": "1c9329256161",
+          "name": "바이라인네트워크",
+          "title": "AWS·오픈AI, 사이버 보안 동맹 강화",
+          "link": "https://byline.network/2026/12/1-1522"
+        },
+        {
+          "id": "c19a97c16e52",
+          "name": "인공지능신문",
+          "title": "오픈AI와 AWS, AI 동맹 사이버보안으로 확대…기업용 AI 에이전트 상용화 가속",
+          "link": "https://www.aitimes.kr/news/articleView.html?idxno=42986"
+        },
+        {
+          "id": "c9c7b35dd6e8",
+          "name": "디지털투데이",
+          "title": "FDE부터 보안까지...AWS-오픈AI 엔터프라이즈 AX 협력 확장",
+          "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=719852"
+        },
+        {
+          "id": "b3e57afeee4f",
+          "name": "데이터넷",
+          "title": "AWS·오픈AI 협력 확대 ··· 모델 공급 넘어 기업 AI 보안 혁신 박차",
+          "link": "https://www.datanet.co.kr/news/articleView.html?idxno=300773"
+        }
+      ],
+      "auto": true
+    },
+    {
+      "id": "s20261202-d0e5d697a2df",
+      "title": "국가AI전략위, '글로벌 AI 전략적 협력 TF' 출범",
+      "category": "정책",
+      "published": "2026-12-02T05:35:02.000Z",
+      "points": [
+        "국가AI전략위 글로벌 AI 협력 TF 출범",
+        "분산된 AI 대외협력 역량을 하나로 결집",
+        "국가별 맞춤 협력 사업 발굴 추진"
+      ],
+      "body": [
+        "국가인공지능전략위원회가 2일 서울스퀘어에서 '글로벌 AI 전략적 협력 TF'를 출범하고 킥오프 회의를 열었다. 아이뉴스24는 위원장이 이재명 대통령인 이 위원회가 AI 패권 경쟁과 기술 블록화가 심화되는 가운데 부처별, 기관별로 분산돼 있던 국가 AI 대외협력 역량을 하나로 모으기 위해 TF를 만들었다고 전했다.",
+        "목표와 방식은 매체마다 강조점이 달랐다. AI타임스는 TF가 정책 컨트롤타워로서 분산된 대외협력 역량을 실질적 성과 중심의 실행 체계로 전환하기 위해 추진됐다고 전했고, 제목에는 'AI 시그니처 사업 발굴 추진'을 올렸다. 디지털데일리는 국가별 AI 기술 경쟁력과 수요를 분석해 중점 협력 대상국을 선정하고, 한국이 주도하는 글로벌 AI 협력 대표 사업을 발굴한다는 구상이라고 설명했다. 테크월드뉴스는 'K-AI 협력모델 발굴'이라는 표현을 제목에 썼다.",
+        "최근 흐름으로 위원회의 현장 행보가 있다. 테크월드뉴스에 따르면 하정우 상근 부위원장은 11월 30일 충북 청주 일대를 찾아 심텍의 AX 선도공장 등 제조 현장의 AI 전환 상황을 점검했다. 디지털데일리는 12월 1일 하 부위원장이 AX를 지역 주력산업으로 넓히고 청년에게 일할 기회를 만들어야 한다고 밝혔다고 전했다.",
+        "용어 풀이: TF(태스크포스)는 특정 과제를 해결하기 위해 여러 기관이나 부서의 인력을 모아 한시적으로 꾸리는 조직이다."
+      ],
+      "sources": [
+        {
+          "id": "747491e5aa68",
+          "name": "테크월드뉴스",
+          "title": "국가AI전략위, ‘글로벌 AI 전략적 협력 TF’ 출범…K-AI 협력모델 발굴",
+          "link": "https://www.epnc.co.kr/news/articleView.html?idxno=410613"
+        },
+        {
+          "id": "3b683e916d1f",
+          "name": "AI타임스",
+          "title": "국가AI전략위 '글로벌 AI 협력 TF' 출범...\"AI 시그니처 사업 발굴 추진\"",
+          "link": "https://www.aitimes.com/news/articleView.html?idxno=218004"
+        },
+        {
+          "id": "d0e5d697a2df",
+          "name": "아이뉴스24",
+          "title": "국가AI전략위 \"글로벌 AI 전략적 협력 TF 출범\"",
+          "link": "https://www.inews24.com/view/2032859"
+        },
+        {
+          "id": "d97b4ae7730d",
+          "name": "디지털투데이",
+          "title": "AI전략위, 글로벌 AI 협력 TF 출범…부처별 역량 결집",
+          "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=719729"
+        },
+        {
+          "id": "5c3b4d4e1146",
+          "name": "디지털데일리",
+          "title": "AI전략위 ‘글로벌 협력 TF’ 출범 “국가별 맞춤 공동사업 발굴”",
+          "link": "https://www.ddaily.co.kr/page/view/2026120116554230855"
+        },
+        {
+          "id": "431f0e384a14",
+          "name": "테크월드뉴스",
+          "title": "국가AI전략위, 충북 제조 AX 현장 점검…반도체·배터리 인프라 연계",
+          "link": "https://www.epnc.co.kr/news/articleView.html?idxno=410492"
+        },
+        {
+          "id": "3a2ed9776f82",
+          "name": "디지털데일리",
+          "title": "하정우 AI전략위 부위원장 “AX를 통해서 또 한 번 도약”… 지역·청년 균형 지원 강조 [현장]",
+          "link": "https://www.ddaily.co.kr/page/view/2026120116320454565"
+        }
+      ],
+      "auto": true
+    },
+    {
+      "id": "s20261202-3a1376fe4cc4",
+      "title": "오텍캐리어, 구미 AI 데이터센터에 1000억원 규모 냉동기 공급",
+      "category": "기업",
+      "published": "2026-12-02T05:03:32.000Z",
+      "points": [
+        "구미 200MW급 AI 데이터센터 냉동기 계약",
+        "공랭식 냉동기 30XFZ 160대 공급",
+        "단일 프로젝트 기준 역대 최대 규모"
+      ],
+      "body": [
+        "오텍캐리어가 경북 구미에 구축되는 AI 데이터센터에 1000억원 규모의 냉동기를 공급한다. 아이뉴스24와 전기신문에 따르면 오텍캐리어는 지난달 30일 구미에 조성되는 200메가와트(MW)급 AI 데이터센터에 고효율 공랭식 냉동기 '30XFZ' 160대를 공급하는 본계약을 체결했다.",
+        "계약 규모에 대한 평가도 이어졌다. 디지털데일리와 EBN은 이번 계약이 단일 프로젝트 기준 역대 최대 규모라고 전했다. 디지털데일리는 오텍캐리어가 인천 부평에 이어 구미에서 대규모 계약을 확보했다며 대형 AI 데이터센터 냉각설비 수주를 확대하고 있다고 설명했다. 테크월드뉴스는 오텍그룹 계열사인 오텍캐리어가 데이터센터 냉각 사업을 넓히고 있다고 전했다.",
+        "데이터센터 냉각은 최근 다른 기업들의 움직임도 이어지는 분야다. 바이라인네트워크는 11월 30일 네이버클라우드가 내년부터 새로 구축하는 모든 데이터센터 서버실에 직접액체냉각(DLC)을 기본 적용한다고 전했다. 디지털데일리는 GS네오텍과 LG전자가 AI 데이터센터 액체냉각 신사업에서 협력한다고 12월 1일 보도했다.",
+        "용어 풀이: 공랭식 냉동기는 공기를 이용해 장비에서 나온 열을 바깥으로 내보내는 방식의 냉각 장치다."
+      ],
+      "sources": [
+        {
+          "id": "055c26620a58",
+          "name": "전기신문",
+          "title": "오텍캐리어, 구미 AI 데이터센터에 1000억원 규모 냉동기 공급",
+          "link": "https://www.electimes.com/news/articleView.html?idxno=375585"
+        },
+        {
+          "id": "3a1376fe4cc4",
+          "name": "아이뉴스24",
+          "title": "오텍캐리어, AI 데이터센터서 1000억 '잭팟'⋯역대 최대 수주",
+          "link": "https://www.inews24.com/view/2032757"
+        },
+        {
+          "id": "845cf9b74d04",
+          "name": "테크월드뉴스",
+          "title": "오텍캐리어, AI 데이터센터 냉각 사업 확대…구미서 1000억원 계약",
+          "link": "https://www.epnc.co.kr/news/articleView.html?idxno=410590"
+        },
+        {
+          "id": "e9a26bd10f7c",
+          "name": "디지털데일리",
+          "title": "오텍캐리어, 구미 AI 데이터센터에 1000억원 규모 냉동기 공급…역대 최대 수주",
+          "link": "https://www.ddaily.co.kr/page/view/2026120209080248030"
+        },
+        {
+          "id": "aeed17db979c",
+          "name": "EBN",
+          "title": "단일 프로젝트 역대 최대…오텍캐리어, 구미 AI 데이터센터 1000억원 규모 수주",
+          "link": "https://www.ebn.co.kr/news/articleView.html?idxno=1733661"
+        },
+        {
+          "id": "e215f140a1e0",
+          "name": "디지털데일리",
+          "title": "GS네오텍-LG전자, AI 데이터센터 액체냉각 신사업 협력",
+          "link": "https://www.ddaily.co.kr/page/view/2026120116295498958"
+        },
+        {
+          "id": "39c967944b1a",
+          "name": "바이라인네트워크",
+          "title": "네이버클라우드, 내년부터 신규 데이터센터에 DLC 기본 적용…AI 팩토리 냉각 체계 전환",
+          "link": "https://byline.network/2026/11/1127-9"
+        }
+      ],
+      "auto": true
+    },
+    {
+      "id": "s20261202-d6c7326fbe8d",
+      "title": "식약처, 의약품 AI 심사 보조시스템 '심비' 가동",
+      "category": "정책",
+      "published": "2026-12-02T05:01:50.000Z",
+      "points": [
+        "식약처 의약품 AI 심사 보조시스템 심비 가동",
+        "허가 신청자료 요약과 기존 자료 검색 지원",
+        "2028년 전 분야로 확대 계획"
+      ],
+      "body": [
+        "식품의약품안전처가 2일 의약품 AI 심사 보조시스템 '심비' 개통 기념식을 열고 본격 가동에 들어갔다. 데일리팜에 따르면 이 사업에는 2026년부터 2028년까지 총 223억원이 투입된다.",
+        "조선비즈는 AI가 허가 신청자료를 요약하고 기존 허가자료를 검색해 심사자의 검토서 작성을 돕는다고 전했다. 제약사도 허가 신청 전에 제출자료의 오류나 미비점을 AI로 확인할 수 있다. 히트뉴스와 EBN은 심사자의 반복 업무를 줄이고 제약사의 신청자료 준비를 지원해 심사 효율성을 높이는 구상이라고 설명했다. 조선비즈와 EBN은 제목에서 이 시스템을 2028년 전 분야로 확대한다고 밝혔다.",
+        "의학신문은 AI 심사 보조 투입으로 제약업계의 고질적 불만인 허가심사기간이 얼마나 줄어들지에 관심이 쏠린다고 전했다.",
+        "최근 흐름으로 식약처의 AI 관련 움직임이 이어졌다. 데일리팜은 11월 27일 심비가 12월 2일 정식 출범한다고 보도하면서, 당초 11월 초 업계 설명회에서 윤곽을 드러낼 예정이었으나 내부 검증을 강화했다고 전했다. 같은 날 데일리팜은 식품의약품안전평가원이 12월 4일 의약품 부작용 예측 연구를 지원하는 통합 데이터 플랫폼 'K-PREDICT' 시범운영에 들어간다고 보도했다.",
+        "용어 풀이: 의약품 허가 심사는 제약사가 의약품을 판매하기 전에 정부가 효능과 안전성에 관한 자료를 검토해 판매 허용 여부를 정하는 절차다."
+      ],
+      "sources": [
+        {
+          "id": "1ea6a4fa1995",
+          "name": "조선비즈",
+          "title": "식약처, 의약품 허가·심사에 AI 도입…2028년 전 분야로 확대",
+          "link": "https://biz.chosun.com/science-chosun/medicine-health/2026/12/02/NPJ7K4WNW5CQHNR2NM7V6BUJG4"
+        },
+        {
+          "id": "9ea3b5646218",
+          "name": "EBN",
+          "title": "식약처, 의약품 AI 심사시스템 첫 가동…2028년 전면 확대",
+          "link": "https://www.ebn.co.kr/news/articleView.html?idxno=1733689"
+        },
+        {
+          "id": "d6c7326fbe8d",
+          "name": "데일리팜",
+          "title": "식약처, 223억원 투입 AI 심사 보조 '심비' 본격 가동",
+          "link": "https://www.dailypharm.com/user/news/345269"
+        },
+        {
+          "id": "71e136ae6467",
+          "name": "의학신문",
+          "title": "'AI 심사보조 시작' 의약품 허가 빨라지나?",
+          "link": "https://www.bosa.co.kr/news/articleView.html?idxno=3017854"
+        },
+        {
+          "id": "a0d56bae8762",
+          "name": "히트뉴스",
+          "title": "식약처, 의약품 AI 심사 보조시스템 '심비' 가동",
+          "link": "https://www.hitnews.co.kr/news/articleView.html?idxno=81291"
+        },
+        {
+          "id": "4c1249a36eac",
+          "name": "데일리팜",
+          "title": "식약처 AI 심사관 이름은 '심비'…12월 2일 전격 공개",
+          "link": "https://www.dailypharm.com/user/news/345117"
+        },
+        {
+          "id": "dd0f4c48eaef",
+          "name": "데일리팜",
+          "title": "식약처, AI·멀티오믹스로 의약품 부작용 예측한다",
+          "link": "https://www.dailypharm.com/user/news/345127"
+        }
+      ],
+      "auto": true
+    },
+    {
       "id": "h20261201-f766af20b250",
       "author": "Kevin Wong",
       "title": "안랩, AI 보안 플랫폼 2종 출시하고 AI 중심 사업 본격화",
