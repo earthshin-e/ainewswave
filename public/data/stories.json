@@ -219,7 +219,25 @@
           "link": "https://www.inews24.com/view/2032980"
         }
       ],
-      "auto": true
+      "auto": true,
+      "en": {
+        "title": "Dec. 2 AI Briefing: 'Everyone's AI' Launches on the 15th, AWS and OpenAI Expand Security Partnership",
+        "points": [
+          "Government-led AI services and systems roll out one after another",
+          "Partnerships on AI agent security and data infrastructure",
+          "Data center equipment orders and AI talent recruitment"
+        ],
+        "body": [
+          "The Ministry of Science and ICT finalized 'Modu-ui AI' (Everyone's AI) as the shared brand for the nationwide AI services and said three services from the SK Telecom, Kakao and KT consortia will launch together on the 15th. According to EBN, the services are free for all citizens. Digital Daily reported on Korail opening its train ticket reservation API and on agents booking KTX tickets on users' behalf.",
+          "AWS and OpenAI said at 'AWS re:Invent 2026' that they are widening their cooperation in cybersecurity and enterprise AI. Datanet reported that OpenAI's security-specialized model will be combined with AWS security technology to support everything from vulnerability detection to response. iNews24 wrote in its headline that up to $25 million will be provided for vulnerability response.",
+          "The Ministry of Food and Drug Safety has started operating 'Simbi,' an AI-assisted drug review system. According to Chosun Biz, the AI summarizes marketing application materials and searches previously approved materials to help reviewers write their review reports, and drug companies can also use AI to check their submissions for errors before applying. Chosun Biz and EBN reported that it will be expanded to all areas by 2028, and Dailypharm said a total of 22.3 billion won will be invested through 2028.",
+          "The National AI Strategy Committee launched the 'Global AI Strategic Cooperation TF' at Seoul Square and held a kickoff meeting. According to AI Times, the aim is to bring together national AI external cooperation capabilities scattered across ministries and agencies. Digital Daily reported that the plan is to analyze each country's needs, select priority partner countries and develop flagship projects.",
+          "Dell Technologies said it is upgrading the 'Dell AI Data Platform' in cooperation with Nvidia. According to Digital Today and Datanet, GPU acceleration technology is applied to the data engine to speed up data preparation and SQL query execution. iNews24 reported that the company is also strengthening a feature that controls AI agents' data access at the storage level.",
+          "S2W signed a three-year renewal with a Singaporean government agency to supply its security AI platform 'XARVIS' and its security AI solution 'QUAXAR.' According to AI Times, an investigation-specialized AI agent was newly added, widening the scope of supply. IT Chosun explained that the company is expanding its business with overseas public institutions.",
+          "Autec Carrier signed a main contract on the 30th of last month to supply 160 units of its chiller '30XFZ,' worth 100 billion won, to a 200-megawatt AI data center in Gumi, North Gyeongsang Province. Digital Daily and EBN reported that it is the largest ever for a single project.",
+          "Krafton is recruiting its fifth cohort of the 'AI Fellowship' for undergraduates at universities in Korea and abroad. According to Digital Today, there are no restrictions on nationality or major, and applications close on the 27th. Inven reported that selected participants will join an AI research internship from June to August 2027 and receive a 10 million won scholarship and a salary."
+        ]
+      }
     },
     {
       "id": "h20261202-f3e8fa5a9751",
@@ -361,7 +379,23 @@
           "link": "https://www.inews24.com/view/2032984"
         }
       ],
-      "author": "Haley Yun"
+      "author": "Haley Yun",
+      "en": {
+        "title": "Krafton Sets Up AI Data Center Subsidiary, Decides on 527 Billion Won Investment",
+        "points": [
+          "Decides to invest a total of 527 billion won in AI infrastructure",
+          "250 billion won to be contributed to the data center subsidiary",
+          "277 billion won to go toward securing GPUs"
+        ],
+        "body": [
+          "Krafton has decided to invest a total of 527 billion won to expand its new artificial intelligence (AI) business. According to Digital Today and Gametoc, Krafton's board met on the 1st and decided to contribute 250 billion won to set up a subsidiary dedicated to AI data centers and to invest 277 billion won in securing graphics processing units (GPUs). Kukmin Ilbo reported the same details based on a Korea Exchange disclosure, and Inven wrote that the two disclosed amounts add up to 527 billion won.",
+          "Outlets describe the new subsidiary's name and the investment target slightly differently. Inven wrote that the new entity is called 'KRAFTON GRID' and that the 277 billion won will be used to buy GPUs and auxiliary facilities. E-Focus also wrote that 277 billion won is for purchasing GPUs and auxiliary facilities. Digital Today and Chosun Biz, on the other hand, described it only as securing a GPU cluster or securing additional GPUs, and Gametoc reported that a wholly owned subsidiary, 'Krafton Grid,' will be established.",
+          "Explanations of the investment's purpose also differ by outlet. AI Times wrote that Krafton will now buy and operate the AI computing resources it had been renting. IT Chosun reported that the plan is to prepare the computing base needed to develop its own AI models and expand its AI business. Industry News carried an explanation that securing additional GPUs will raise short-term R&D capability, while a dedicated data center entity will lay the foundation for mid- to long-term AI competitiveness. Digital Daily pointed out in its subheading the securing of GPU infrastructure through NHN Cloud and Elice Group and the commercialization of its own AI model.",
+          "On the background to the AI shift, The Elec explained that the investment follows Krafton's declaration last October of an 'AI First' transformation. Bloter and Tech M also reported that the decision comes amid a push to expand its AI business under the 'AI First' stance.",
+          "There have also been recent developments. On Nov. 25, Krafton released the official version of 'Raon-1 Mini,' a large language model (LLM) it developed itself. According to The Elec, Krafton carried out the entire process from design to training on its own, and the model has 30 billion parameters in total. IT Chosun reported that it is designed to use only about 4 billion of those roughly 30 billion parameters when generating answers, and that companies and developers can download and use the model. Meanwhile, in a report on the 2nd, iNews24 said Krafton spent 95% of the free cash flow it generated through the third quarter of this year on shareholder returns and continued with mergers, acquisitions and equity investments, and looked at whether this investment could strain its finances.",
+          "Glossary: A GPU (graphics processing unit) was originally a chip for processing on-screen graphics, but because it can handle many calculations at the same time, it is widely used for training and running AI models. A data center is a facility that houses servers, storage devices and network equipment in one place and operates them."
+        ]
+      }
     },
     {
       "id": "h20261202-694d9424212d",
@@ -485,7 +519,23 @@
           "link": "https://www.thelec.kr/news/articleView.html?idxno=66253"
         }
       ],
-      "author": "Kevin Wong"
+      "author": "Kevin Wong",
+      "en": {
+        "title": "LG Electronics Unveils Bipedal Humanoid 'CLOiD' and Previews CES 2027",
+        "points": [
+          "CLOiD shown in LG World Premiere invitation",
+          "Event to be held ahead of CES on Jan. 5 next year",
+          "Humanoid competition with Samsung Electronics heats up"
+        ],
+        "body": [
+          "LG Electronics has shown for the first time what its bipedal humanoid robot 'CLOiD' looks like. The invitation to the global press conference 'LG World Premiere,' sent out by LG Electronics on the 1st, features CLOiD standing on two legs. According to The Elec, the event will be held at 8 a.m. local time on Jan. 5 next year at the Mandalay Bay Convention Center in Las Vegas, ahead of CES 2027, the world's largest consumer electronics and IT show. Tech M reported that about 1,000 people from the media and partner companies have been invited.",
+          "Outlets described the nature of this reveal differently. Many outlets wrote 'first reveal' in their headlines, but Chosun Biz explained that it was the first time the robot was shown standing on two legs and that, ahead of CES, LG plans to present a blueprint of a future living space built with physical AI technology. The Elec reported that LG Electronics will unveil CLOiD for the first time at CES 2027. AI Times wrote that LG Electronics is showing a humanoid standing on two feet for the first time since entering the robot business.",
+          "The way it moves was cited as the key change. Digital Daily reported that it has evolved from the earlier wheel-based mobility to a bipedal form, and wrote that CEO Ryu Jae-cheol will personally present the physical AI vision. EBN introduced CLOiD as a home robot that walks on two legs and reported that the direction is to extend the reach of AI technology from home appliances to everyday life as a whole.",
+          "The competitive picture with Samsung Electronics was also reported. iNews24 reported that Samsung Electronics and LG Electronics will show their own humanoid robots at CES 2027 in January, and that Kia will also set up an exhibition hall. Industry News said the two companies are set for a humanoid pride match and used the phrase 'robots that work, not flashy tricks' in its headline, while Digital Daily cited a figure of about 97% for Chinese manufacturers' share of third-quarter shipments.",
+          "As a recent development, there is news about Samsung Electronics. AI Times, Robot Newspaper and EBN, citing a Reuters report on Nov. 29, reported that Samsung Electronics is expected to unveil its first self-developed humanoid at CES 2027 in January next year. In a report on the 2nd, The Elec reported that Samsung Electronics' humanoid will carry two battery packs and will also have a built-in function to swap its batteries on its own.",
+          "Glossary: Physical AI refers to technology in which AI goes beyond text and images on a screen and is combined with physical machines such as robots, self-driving cars and smart appliances to perceive and act in the real world. Bipedal means walking on two feet like a person."
+        ]
+      }
     },
     {
       "id": "h20261202-8142679e9710",
@@ -554,7 +604,22 @@
           "link": "https://www.aitimes.kr/news/articleView.html?idxno=42982"
         }
       ],
-      "author": "Chloe Park"
+      "author": "Chloe Park",
+      "en": {
+        "title": "Dell Upgrades 'AI Data Platform' With Nvidia, Adding GPU Acceleration and Access Control",
+        "points": [
+          "Dell announces upgrade to its AI Data Platform",
+          "GPU acceleration for data preparation and SQL processing",
+          "AI agents' data access controlled at the storage level"
+        ],
+        "body": [
+          "Dell Technologies said on the 2nd that it is upgrading the 'Dell AI Data Platform' in cooperation with Nvidia. According to Datanet and Digital Today, the platform is a core data component of the 'Dell AI Factory with Nvidia.' Dell applies new GPU acceleration technology to the data engine to help prepare data faster and run SQL queries more quickly.",
+          "On the background to the announcement, Chosun Biz explained that it responds to the growing adoption of AI agents by companies. Hellot also reported that the company announced new features that speed up data preparation and query processing for the era of AI agents.",
+          "The features were introduced in two broad strands: one is GPU acceleration, and the other is data access control. iNews24 reported that, in environments where AI agents use data from multiple systems, the company is strengthening a feature that controls agents' data access permissions at the storage level. AI Newspaper (인공지능신문) wrote that by applying GPU acceleration technology and policy-based data access control, it delivers enterprise AI data infrastructure with stronger data processing performance and security for AI agents.",
+          "Performance figures were presented differently by outlet. VentureSquare and AI Newspaper (인공지능신문) wrote in their headlines that data processing performance improves by up to 5.84 times. In its summary, VentureSquare reported that in Dell's internal tests, GPU-accelerated Spark recorded performance up to 4 times faster than a CPU-based environment.",
+          "Glossary: A SQL query is a command written in a query language used to retrieve and process data in a database. GPU acceleration is a method of speeding up processing by handing part of the computation to a GPU, which handles many operations at the same time."
+        ]
+      }
     },
     {
       "id": "h20261202-edb6fe259837",
@@ -617,7 +682,22 @@
           "link": "https://www.ddaily.co.kr/page/view/2026120209132060768"
         }
       ],
-      "author": "Ashley Yang"
+      "author": "Ashley Yang",
+      "en": {
+        "title": "S2W Signs Three-Year Renewal With Singaporean Government Agency to Supply Security AI",
+        "points": [
+          "Three-year supply renewal with a Singaporean government agency",
+          "XARVIS and QUAXAR supply to continue",
+          "Investigation-specialized AI agent added to the scope of supply"
+        ],
+        "body": [
+          "Data intelligence company S2W has agreed to extend its contract to supply security AI solutions to a Singaporean government agency for another three years. S2W announced this on the 2nd. S2W will continue to supply 'XARVIS,' a national security AI platform for public and government agencies, and 'QUAXAR,' a security AI solution for companies and institutions. VentureSquare introduced QUAXAR as a cyber threat intelligence solution.",
+          "Outlets used different expressions for the nature of the contract. The Elec wrote that the supply contract was extended for three years, and IT Chosun wrote that the contract was renewed, while AI Times, Boan News and Digital Today described it as a three-year renewal. VentureSquare and Boan News reported that the renewal came after S2W first supplied the two products in 2024.",
+          "The notable point of this contract is the wider scope of supply. VentureSquare reported that an investigation-specialized autonomous AI agent is included in the renewal, and AI Times wrote that an investigation-specialized AI agent was newly added, widening the scope of supply. IT Chosun explained that the company is extending the contract term from before, adding the investigation-specialized AI agent to the scope of supply and expanding its business with overseas public institutions. Digital Daily reported that S2W is targeting overseas markets with the investigation-specialized AI agent.",
+          "In introducing XARVIS, The Elec mentioned the dark web and reported that the product handles information from the dark web and other sources.",
+          "Glossary: The dark web is a part of the internet that is hard to find with ordinary search engines and is accessed with separate software. Cyber threat intelligence refers to the activity of collecting and analyzing information about cyberattacks to prepare for threats."
+        ]
+      }
     },
     {
       "id": "h20261202-6f79842fc364",
@@ -698,7 +778,22 @@
           "link": "https://www.inews24.com/view/2030996"
         }
       ],
-      "author": "Ethan Chen"
+      "author": "Ethan Chen",
+      "en": {
+        "title": "Ministry of Science and ICT to Launch Three 'Everyone's AI' Nationwide AI Services Together on the 15th",
+        "points": [
+          "Shared brand 'Modu-ui AI' (Everyone's AI) finalized",
+          "SKT, Kakao and KT services launch together on the 15th",
+          "Korail opens its train ticket reservation API"
+        ],
+        "body": [
+          "The Ministry of Science and ICT said on the 2nd that it has finalized 'Modu-ui AI' (Everyone's AI) as the shared brand for nationwide AI services built on domestic AI models and will launch three of them together on the 15th. According to EBN, development was handled by three consortia led by SK Telecom, Kakao and KT, and the services are free for all citizens. Hellot reported the names of the individual services launching on Dec. 15 as SKT's A. All, Kakao's Toktok Baksa and KT's Eum Cube.",
+          "Links to public services were also announced. Digital Daily reported that the Korea Railroad Corporation (Korail) will open its train ticket reservation API and that a feature allowing AI agents to book KTX tickets on users' behalf is being pursued. The outlet added that the government plans to widen the range of public services connected. Byline Network also wrote in its headline that KTX reservations will be available too.",
+          "Looking at recent developments, the process by which the linking plans took shape comes into view. Chosun Biz reported that on Nov. 26, Park Yoon-kyu, head of the National IT Industry Promotion Agency (NIPA), said the plan is to provide chatbot-centered services this year and add specialized AI agent services such as KTX reservations and public benefit alerts next year. iNews24 also introduced, the same day, a plan to link specialized agents that handle tasks such as KTX ticket reservations and public benefit guidance.",
+          "Ahead of the launch, there was also discussion about how the services will be run. In a report on the 1st, Digital Today said President Lee Jae-myung called for data dividends and voucher payments to encourage public use and for setting up a system of competition among providers. Digital Daily reported that President Lee pointed out that changes are needed in how the services are operated, and used the phrases 'Will the launch date be postponed?' and 'a paid model using coupons' in its headline. The ministry's announcement on the 2nd also confirmed the launch date as the 15th.",
+          "Glossary: An AI agent is an AI service that takes a user's request and judges and carries out multiple steps on its own. An API is a defined way for different pieces of software to exchange functions and data."
+        ]
+      }
     },
     {
       "id": "s20261202-aa44c0182f2d",
@@ -766,7 +861,21 @@
           "link": "https://www.ddaily.co.kr/page/view/2026112514294197667"
         }
       ],
-      "auto": true
+      "auto": true,
+      "en": {
+        "title": "Krafton Recruits Fifth Cohort of 'AI Fellowship' for Undergraduates",
+        "points": [
+          "Krafton recruits fifth AI Fellowship cohort",
+          "Undergraduates may apply regardless of nationality or major",
+          "10 million won scholarship offered"
+        ],
+        "body": [
+          "Krafton said on the 2nd that it is recruiting participants for the fifth cohort of the 'Krafton AI Fellowship' for undergraduates at universities in Korea and abroad. According to Digital Today, applicants can apply regardless of nationality or major, and applications are accepted on the official website until the 27th. Inven reported that applications are accepted from Dec. 2 until the morning of the 27th.",
+          "Chosun Biz and iNews24 explained that the program is a scholarship program Krafton has run since 2022 to nurture AI talent. Chosun Biz reported that it supports undergraduates in carrying out real research projects and developing the results into papers. According to Inven, selected participants will join Krafton's AI research internship from June to August 2027 and receive a 10 million won scholarship and a salary.",
+          "As a recent development, there is Krafton's expanding AI investment. Digital Today reported that at its board meeting on the 1st, Krafton decided to invest a total of 527 billion won in setting up an AI data center subsidiary and securing GPUs, and Digital Daily reported that on Nov. 25 it released the official version of its self-developed LLM 'Raon-1 Mini.' Digital Daily described this recruitment as a move that steps up efforts to nurture next-generation AI talent alongside expanding research infrastructure.",
+          "Glossary: A fellowship is a program in which participants take part in research or practical projects for a set period while receiving support such as scholarships."
+        ]
+      }
     },
     {
       "id": "s20261202-f0c78d18dd11",
@@ -816,7 +925,21 @@
           "link": "https://www.datanet.co.kr/news/articleView.html?idxno=300773"
         }
       ],
-      "auto": true
+      "auto": true,
+      "en": {
+        "title": "AWS and OpenAI Expand Cooperation on Cybersecurity and Enterprise AI Agents",
+        "points": [
+          "AWS and OpenAI expand cybersecurity cooperation",
+          "AI models offered from vulnerability detection to response",
+          "Engineers from both companies to jointly support customers' AI adoption"
+        ],
+        "body": [
+          "Amazon Web Services (AWS) and OpenAI are widening their cooperation to cybersecurity and enterprise AI. According to iNews24 and Digital Today, the two companies announced on the 2nd, at 'AWS re:Invent 2026' in Las Vegas, an expanded partnership to help companies build and scale AI more safely.",
+          "The content can be summarized in two strands. iNews24 reported that they will provide AI models that find security vulnerabilities and suggest countermeasures. Datanet wrote that OpenAI's security-specialized model will be combined with AWS security technology to support everything from vulnerability detection to response, and that engineers from both companies will jointly support customers' adoption of AI technology. AI Newspaper (인공지능신문) explained that the companies will draw on their capabilities from detecting and fixing security vulnerabilities in enterprise software to developing AI applications and building real production environments.",
+          "Byline Network reported that the strategy is to combine OpenAI's latest AI models, AWS's cloud infrastructure and knowledge of enterprise operating environments to raise cybersecurity to 'machine speed.' iNews24 wrote in its headline that up to $25 million will be provided for vulnerability response. The recipients and method of support cannot be confirmed because that summary is cut off midway. Digital Today described the partnership in its headline as an expansion of enterprise AX cooperation.",
+          "Glossary: A vulnerability is a security weakness in software or a system that an attacker can exploit."
+        ]
+      }
     },
     {
       "id": "s20261202-d0e5d697a2df",
@@ -878,7 +1001,21 @@
           "link": "https://www.ddaily.co.kr/page/view/2026120116320454565"
         }
       ],
-      "auto": true
+      "auto": true,
+      "en": {
+        "title": "National AI Strategy Committee Launches 'Global AI Strategic Cooperation TF'",
+        "points": [
+          "National AI Strategy Committee launches global AI cooperation TF",
+          "Bringing scattered AI external cooperation capabilities together",
+          "Pursuing country-tailored cooperation projects"
+        ],
+        "body": [
+          "The National AI Strategy Committee launched the 'Global AI Strategic Cooperation TF' at Seoul Square on the 2nd and held a kickoff meeting. iNews24 reported that the committee, chaired by President Lee Jae-myung, created the TF to bring together the national AI external cooperation capabilities that had been scattered across ministries and agencies amid intensifying AI hegemony competition and technology blocs.",
+          "Outlets stressed different points about the goals and approach. AI Times reported that the TF is being pursued, as a policy control tower, to turn the scattered external cooperation capabilities into an execution system focused on tangible results, and put 'pursuing discovery of AI signature projects' in its headline. Digital Daily explained that the plan is to analyze each country's AI technological competitiveness and needs, select priority partner countries and develop flagship global AI cooperation projects led by Korea. Techworld News used the phrase 'discovering K-AI cooperation models' in its headline.",
+          "As a recent development, there is the committee's field activity. According to Techworld News, Vice Chair Ha Jung-woo visited the Cheongju area of North Chungcheong Province on Nov. 30 and checked the progress of AI transformation at manufacturing sites, including Simmtech's AX flagship factory. Digital Daily reported that on Dec. 1, Vice Chair Ha said AX should be extended to regional key industries and opportunities to work should be created for young people.",
+          "Glossary: A TF (task force) is a temporary organization formed by bringing together personnel from several agencies or departments to solve a specific task."
+        ]
+      }
     },
     {
       "id": "s20261202-3a1376fe4cc4",
@@ -940,7 +1077,21 @@
           "link": "https://byline.network/2026/11/1127-9"
         }
       ],
-      "auto": true
+      "auto": true,
+      "en": {
+        "title": "Autec Carrier Supplies 100 Billion Won Worth of Chillers to Gumi AI Data Center",
+        "points": [
+          "Chiller contract for a 200MW AI data center in Gumi",
+          "160 units of air-cooled chiller 30XFZ to be supplied",
+          "Largest ever for a single project"
+        ],
+        "body": [
+          "Autec Carrier will supply 100 billion won worth of chillers to an AI data center being built in Gumi, North Gyeongsang Province. According to iNews24 and Electric Times, Autec Carrier signed a main contract on the 30th of last month to supply 160 units of its high-efficiency air-cooled chiller '30XFZ' to a 200-megawatt (MW) AI data center being built in Gumi.",
+          "Assessments of the contract's size also followed. Digital Daily and EBN reported that the contract is the largest ever for a single project. Digital Daily explained that Autec Carrier, after Bupyeong in Incheon, has secured a large-scale contract in Gumi and is increasing its orders for cooling equipment at large AI data centers. Techworld News reported that Autec Carrier, an affiliate of Autec Group, is expanding its data center cooling business.",
+          "Data center cooling is a field where other companies have also been moving recently. Byline Network reported on Nov. 30 that Naver Cloud will apply direct liquid cooling (DLC) by default to the server rooms of all data centers it builds from next year. Digital Daily reported on Dec. 1 that GS Neotek and LG Electronics are cooperating in the new business of liquid cooling for AI data centers.",
+          "Glossary: An air-cooled chiller is a cooling device that uses air to release the heat generated by equipment to the outside."
+        ]
+      }
     },
     {
       "id": "s20261202-d6c7326fbe8d",
@@ -1003,7 +1154,22 @@
           "link": "https://www.dailypharm.com/user/news/345127"
         }
       ],
-      "auto": true
+      "auto": true,
+      "en": {
+        "title": "Ministry of Food and Drug Safety Starts Operating 'Simbi,' an AI-Assisted Drug Review System",
+        "points": [
+          "Ministry of Food and Drug Safety starts operating AI drug review system Simbi",
+          "Supports summarizing application materials and searching past materials",
+          "Plan to expand to all areas by 2028"
+        ],
+        "body": [
+          "The Ministry of Food and Drug Safety held an opening ceremony on the 2nd for 'Simbi,' an AI-assisted drug review system, and began full-scale operation. According to Dailypharm, a total of 22.3 billion won will be invested in the project from 2026 to 2028.",
+          "Chosun Biz reported that the AI summarizes marketing application materials and searches previously approved materials to help reviewers write their review reports. Drug companies can also use AI to check their submissions for errors and gaps before applying. HitNews and EBN explained that the plan is to raise review efficiency by reducing reviewers' repetitive work and supporting drug companies in preparing their application materials. Chosun Biz and EBN said in their headlines that the system will be expanded to all areas by 2028.",
+          "Medical Newspaper (의학신문) reported that attention is focused on how much the AI-assisted review will shorten the approval review period, a long-standing complaint of the pharmaceutical industry.",
+          "As a recent development, the ministry's AI-related moves have continued. Dailypharm reported on Nov. 27 that Simbi would officially launch on Dec. 2, adding that it had originally been expected to take shape at an industry briefing in early November but that internal verification was strengthened. The same day, Dailypharm reported that the National Institute of Food and Drug Safety Evaluation will begin a pilot run on Dec. 4 of 'K-PREDICT,' an integrated data platform that supports research on predicting drug side effects.",
+          "Glossary: Drug approval review is the procedure in which, before a drug company sells a drug, the government examines data on its efficacy and safety and decides whether to permit its sale."
+        ]
+      }
     },
     {
       "id": "h20261201-f766af20b250",
