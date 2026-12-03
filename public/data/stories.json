@@ -5,6 +5,1017 @@
   ],
   "stories": [
     {
+      "id": "h20261203-73ad1dc8ef82",
+      "title": "SK그룹 2027년 조직개편, 계열사마다 AI 전환 조직 신설",
+      "category": "기업",
+      "published": "2026-12-03T09:10:12.963Z",
+      "points": [
+        "신규 임원 112명, AI 인프라와 반도체 강화",
+        "SKT 사업총괄 신설, SK AX는 FDE 조직",
+        "SKB와 SK바이오팜도 AX 전담 체계"
+      ],
+      "body": [
+        "SK그룹이 3일 2027년 조직개편과 임원 인사를 단행했다. EBN과 아이뉴스24에 따르면 SK그룹은 이날 수펙스추구협의회를 열고 각 계열사에서 결정한 조직개편과 임원 인사 내용을 공유하고 협의했다. 인공지능신문은 SK그룹이 반도체, AI 인프라, 에너지 솔루션을 미래 성장의 주요 축으로 삼고 기존 사업의 조직 구조를 단순화하는 한편 차세대 리더를 전진 배치했다고 전했다. 디지털데일리는 유사 사업부를 통폐합해 의사결정을 간소화한 점을 짚었다.",
+        "신규 임원 규모는 매체별로 표현이 다르다. 아이뉴스24는 신규 임원이 112명으로 지난해보다 27명 늘었고 이 가운데 약 30%가 1980년대생이라고 적었다. 블로터는 신규 선임 임원이 110명을 웃돌아 지난해보다 30% 넘게 늘었고 이 중 30% 가까이를 1980년대생으로 채웠다고 전했다. 디지털데일리는 제목에서 신규 임원 112명 선임과 1980년대생 32명 발탁을 함께 적었다.",
+        "SK하이닉스는 R&D, 고객, 글로벌, 경영 시스템 혁신을 4대 핵심 과제로 제시했다. 아이뉴스24에 따르면 미국, 일본, 대만에 AI 연구개발 센터를 세우고 미국에는 주요 빅테크 고객을 전담하는 조직을 별도로 둔다. 아이뉴스24는 제목에서 김종환 CTO 승진을 전했다. 신규 임원은 1980년대생 5명을 포함해 32명이다. EBN은 차세대 메모리 원천기술 확보와 글로벌 빅테크 고객사와의 공동 개발을 양대 축으로 조직을 재편해 AI 메모리 시장 주도권을 굳히려 한다고 설명했다. 조선비즈는 해외 주요 거점에 현지 사업 총괄 조직과 AI R&D 센터를 신설한다고 적었다.",
+        "SK텔레콤은 통신(MNO)과 AI 두 개의 사내회사(CIC) 체제를 사업총괄 체제로 재편했다. 블로터는 CIC 체제를 1년 만에 폐지하고 하나로 묶는다고 전했다. 인더스트리뉴스는 한명진 MNO CIC장이 사업총괄 책임자로 선임됐다고 적었다. EBN은 신규 임원 9명 중 6명을 40대로 발탁했다고 적었다. AI 데이터센터(DC) 조직에 대한 설명은 매체마다 다르다. 조선비즈는 AI DC 사업이 별도 전문 조직을 중심으로 독립적인 사업 추진 체계를 갖춘다고 전했고, 테크M은 AI DC를 대표 직속으로 남기고 SK하이퍼와 연계한다고 적었다. 블로터는 AI DC 조직이 SK하이퍼와의 의사결정 체계를 효율화하고 AX 추진 조직은 대폭 확대된다고 썼다.",
+        "SK AX는 고객사의 AX를 지원하기 위해 제조 AI 전문조직과 AX FDE(Forward Deployed Engineer)를 신설했다. 아이뉴스24와 디지털투데이는 디지털 트윈, RX(Robot Transformation), 피지컬 AI 역량을 결집한 전담 체계라고 전했다. 블로터는 그동안 사내 AX를 주도한 차지원 최고AI혁신책임자(CAIO)의 역할이 고객사의 AX까지 넓어졌다고 적었고, 디지털투데이는 AI FDE 조직이 CAIO 산하에 놓인다고 전했다. 조선비즈는 AI FDE와 함께 스칼라 전담 조직이 신설된다고 보도했다. 디일렉과 EBN은 신규 임원이 3명이라고 전했다.",
+        "SK브로드밴드는 전사 AX 전략과 로드맵 수립을 총괄하는 AX추진실과 중장기 성장전략을 맡는 사업개발실을 신설했다. 블로터에 따르면 SK브로드밴드는 이날 AI 네이티브 서비스 컴퍼니로의 전환을 내세웠다. 조선비즈는 유선과 미디어 사업의 관리와 지원 기능을 손질하고 성과를 낸 팀장을 임원으로 발탁했다고 전했다. 디지털투데이는 제목에서 신임 임원이 8명이라고 적었다.",
+        "SK바이오팜은 전사 성장전략과 AX 추진 체계를 하나로 묶었다. 조선비즈에 따르면 최태원 SK그룹 회장의 장녀인 최윤정 전략본부장(부사장)이 전략/AX부문장으로 승진했고, 그룹 최고 협의기구인 수펙스추구협의회에도 합류했다. 지난해 신설된 전략본부장에 선임된 지 1년 만이다. 디지털데일리는 방사성의약품 치료제 연구개발(R&D) 경쟁력 강화도 이번 개편의 목표로 소개했다. SK스퀘어는 SK하이닉스와 핵심 인력을 교류하고 미국 투자법인을 샌프란시스코로 옮기는 등 글로벌 AI와 반도체 투자 실행력을 높이는 방향으로 조직을 재편했다고 아이뉴스24와 EBN이 전했다.",
+        "용어 풀이: FDE(Forward Deployed Engineer)는 일반적으로 고객 현장에 투입돼 제품과 AI 기술을 고객 업무에 맞게 구현하고 운영하는 엔지니어를 가리킨다. CIC(Company In Company)는 한 회사 안에 독립적인 경영 단위를 두는 조직 방식이다."
+      ],
+      "sources": [
+        {
+          "id": "73ad1dc8ef82",
+          "name": "디지털데일리",
+          "title": "SK그룹, 2027년 조직 개편·임원 인사 단행… 반도체·AI 인프라·에너지 전진 배치",
+          "link": "https://www.ddaily.co.kr/page/view/2026120313351908674"
+        },
+        {
+          "id": "c888a89e221b",
+          "name": "EBN",
+          "title": "SK그룹, 반도체·AI·에너지 중심 조직 재편…미래 성장 가속",
+          "link": "https://www.ebn.co.kr/news/articleView.html?idxno=1733836"
+        },
+        {
+          "id": "47e94a3ab860",
+          "name": "인공지능신문",
+          "title": "SK그룹, 반도체·AI 데이터센터·에너지 솔루션에 역량 집중…2027년 조직 개편 및 임원 인사 단행",
+          "link": "https://www.aitimes.kr/news/articleView.html?idxno=43020"
+        },
+        {
+          "id": "02f4921bfb54",
+          "name": "아이뉴스24",
+          "title": "SK, 신규 임원 112명 선임…SK하이닉스 AI 연구센터 신설",
+          "link": "https://www.inews24.com/view/2033446"
+        },
+        {
+          "id": "b827615fbeb7",
+          "name": "EBN",
+          "title": "SK하이닉스, 글로벌 AI 연구거점 구축…신규 임원 32명 발탁",
+          "link": "https://www.ebn.co.kr/news/articleView.html?idxno=1733843"
+        },
+        {
+          "id": "96e9717372e1",
+          "name": "IT조선",
+          "title": "SK하이닉스, 임원 32명 발탁…해외 AI 연구거점 신설",
+          "link": "https://it.chosun.com/news/articleView.html?idxno=3000000002513"
+        },
+        {
+          "id": "3156ad7d2f51",
+          "name": "아이뉴스24",
+          "title": "SK하이닉스, 美·日·대만 AI 연구센터 신설…김종환 CTO 승진",
+          "link": "https://www.inews24.com/view/2033449"
+        },
+        {
+          "id": "156fb5d2323c",
+          "name": "조선비즈",
+          "title": "SK하이닉스, 글로벌 AI 사업 조직 신설… 80년대생 5명 등 신규 임원 32명 선임",
+          "link": "https://biz.chosun.com/it-science/ict/2026/12/03/3BNYXYDPFFANLFBAADWYXOJVUA"
+        },
+        {
+          "id": "fd92d917c8fc",
+          "name": "테크M",
+          "title": "SK하이닉스, '고객·AI' 대응 강화...조직개편·임원인사 단행",
+          "link": "https://www.techm.kr/news/articleView.html?idxno=158032"
+        },
+        {
+          "id": "d676e8023da2",
+          "name": "인더스트리뉴스",
+          "title": "SK텔레콤, 통신·AI 아우르는 ‘사업총괄’ 신설…한명진 MNO CIC장 발탁",
+          "link": "https://www.industrynews.co.kr/news/articleView.html?idxno=90763"
+        },
+        {
+          "id": "d425a923d1a7",
+          "name": "EBN",
+          "title": "SKT, 사업총괄 신설해 통신·AI 동반성장 가속…40대 임원 6명 발탁",
+          "link": "https://www.ebn.co.kr/news/articleView.html?idxno=1733868"
+        },
+        {
+          "id": "e8bf66fa66bd",
+          "name": "테크M",
+          "title": "SKT, 'CIC→사업총괄' 전환...한명진 사업총괄 선임",
+          "link": "https://www.techm.kr/news/articleView.html?idxno=158035"
+        },
+        {
+          "id": "93279ca1b1c8",
+          "name": "블로터",
+          "title": "SKT, 통신·AI 조직 하나로 묶는다… 초대 사업총괄에 한명진 사장",
+          "link": "https://www.bloter.net/news/articleView.html?idxno=680361"
+        },
+        {
+          "id": "217b7e646677",
+          "name": "조선비즈",
+          "title": "SK텔레콤, CIC 체제 폐지하고 통신·AI 묶는다… 사업총괄에 한명진",
+          "link": "https://biz.chosun.com/it-science/ict/2026/12/03/NTDPNWNSKBGIDAQHBI7CJZL5QI"
+        },
+        {
+          "id": "ef9bd1f6144e",
+          "name": "인공지능신문",
+          "title": "SK텔레콤, 통신·AI 사업 역량 결집…2027년 조직개편 및 임원 인사 단행",
+          "link": "https://www.aitimes.kr/news/articleView.html?idxno=43025"
+        },
+        {
+          "id": "3ba1b6268f38",
+          "name": "아이뉴스24",
+          "title": "SK AX, 제조 피지컬 AI 전담조직·AX FDE 신설",
+          "link": "https://www.inews24.com/view/2033698"
+        },
+        {
+          "id": "14e7ca0c3b14",
+          "name": "블로터",
+          "title": "SK AX, CAIO 역할 고객사로 확대…FDE·피지컬AI 조직 신설",
+          "link": "https://www.bloter.net/news/articleView.html?idxno=680378"
+        },
+        {
+          "id": "3bc9c3116d65",
+          "name": "디일렉",
+          "title": "SK AX, 제조 AI·FDE 전문조직 신설…신임 임원 3명 선임",
+          "link": "https://www.thelec.kr/news/articleView.html?idxno=66319"
+        },
+        {
+          "id": "586bb15364c9",
+          "name": "EBN",
+          "title": "SK AX, 피지컬 AI 사업 강화…신규 임원 3명 선임",
+          "link": "https://www.ebn.co.kr/news/articleView.html?idxno=1733844"
+        },
+        {
+          "id": "6637dcb4a796",
+          "name": "디지털투데이",
+          "title": "SK AX, 2027년 조직개편... CAIO 산하 ‘AI FDE' 신설",
+          "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=720338"
+        },
+        {
+          "id": "70eef25a7b08",
+          "name": "조선비즈",
+          "title": "SK AX, 2027년 조직개편·임원인사 단행…AI FDE·스칼라 전담 조직 신설",
+          "link": "https://biz.chosun.com/it-science/ict/2026/12/03/LDTJ346ZD5F4DJASA3NA2WTV4M"
+        },
+        {
+          "id": "03da9a6f2e99",
+          "name": "디지털투데이",
+          "title": "SK브로드밴드, AX추진실·사업개발실 신설…신임 임원 8명",
+          "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=720405"
+        },
+        {
+          "id": "2daab9fa9dd7",
+          "name": "블로터",
+          "title": "SKB, 'AX추진실·사업개발실' 신설…AI 전환·신사업 발굴 가속",
+          "link": "https://www.bloter.net/news/articleView.html?idxno=680366"
+        },
+        {
+          "id": "b11d67867dab",
+          "name": "조선비즈",
+          "title": "SK브로드밴드, AX추진실·사업개발실 신설… AI 전환·신사업 발굴 속도",
+          "link": "https://biz.chosun.com/it-science/ict/2026/12/03/NTJWQ4SP7VBNBET6PER3CVIV6Y"
+        },
+        {
+          "id": "1eb7f035406a",
+          "name": "조선비즈",
+          "title": "최태원 장녀 최윤정, SK바이오팜 전략·AX부문장 승진…수펙스 합류",
+          "link": "https://biz.chosun.com/science-chosun/bio/2026/12/03/55E2TZ5UQRFO7GUACD4CKUPXCA"
+        },
+        {
+          "id": "2231f75b7697",
+          "name": "디지털데일리",
+          "title": "최태원 장녀 최윤정, SK바이오팜 전략·AX부문장 승진…AI 신사업 총괄",
+          "link": "https://www.ddaily.co.kr/page/view/2026120314151737037"
+        },
+        {
+          "id": "adf120035520",
+          "name": "아이뉴스24",
+          "title": "SK스퀘어, AI·반도체 투자 중심 개편⋯\"SK하이닉스와 핵심인력 교류\"",
+          "link": "https://www.inews24.com/view/2033511"
+        },
+        {
+          "id": "1162b36f2799",
+          "name": "EBN",
+          "title": "SK스퀘어, AI·반도체 투자 조직 재편…SK하이닉스와 시너지 강화",
+          "link": "https://www.ebn.co.kr/news/articleView.html?idxno=1733850"
+        }
+      ],
+      "author": "Haley Yun"
+    },
+    {
+      "id": "h20261203-b4c887c9f1fd",
+      "title": "과기정통부 내년 예산 29.7조원 확정, AI 대전환에 9.4조원",
+      "category": "정책",
+      "published": "2026-12-03T09:10:12.963Z",
+      "points": [
+        "과기정통부 예산 29조7290억원 확정",
+        "AI 대전환에 9조4000억원 투입",
+        "정부 R&D 39조4000억원, AI에 4조원"
+      ],
+      "body": [
+        "과학기술정보통신부의 2027년도 예산이 29조7290억원으로 확정됐다. 아이뉴스24와 EBN에 따르면 과기정통부는 예산과 기금운용계획안이 2일 국회 본회의 의결을 거쳐 최종 확정됐다고 3일 밝혔다. 역대 최대 규모이며 올해 추가경정예산보다 24.8% 늘었다. IT조선은 정부가 AI 대전환과 첨단 과학기술 확보, 과학기술과 AI 인재 육성 등에 투자를 집중한다고 전했다.",
+        "증가 폭은 매체마다 기준이 다르게 적혔다. 조선비즈는 올해 추가경정예산 23조8204억원보다 늘었다고 전했고 국회 심의 과정에서 당초 정부안보다 815억원이 늘었다고 적었다. 디지털데일리는 정부안 29조6476억원보다 늘었다고 설명했다. 아이뉴스24는 올해 추경보다 5조9086억원(24.8%) 늘어난 액수라고 적었다. AI타임스는 새로 만든 미래대응기금이 증액을 이끌었다고 전했고, 디지털데일리는 8조원 규모 미래대응기금을 신설해 차세대 성장동력 확보에 나선다고 설명했다.",
+        "AI에 쓰이는 규모를 표현하는 방식도 다르다. IT조선, 디지털데일리, 아이뉴스24는 AI 대전환에 9조4000억원을 투입한다고 전했다. EBN은 예산의 30% 이상을 AI 대전환에 투입한다고 적었고, 디지털투데이는 전체 예산의 약 3분의 1을 AI 분야에 투입한다고 표현했다. 아이뉴스24는 이와 별도로 양자와 핵융합 등 차세대 첨단기술 확보에 12조4000억원을 쓴다고 전했다. 디지털투데이는 글로벌 최상위급 AI 모델 개발, AI 데이터센터, 피지컬 AI, 차세대 반도체 같은 핵심 기술 확보에 속도를 낸다고 소개했다.",
+        "정부 전체 연구개발(R&D) 예산은 39조4000억원으로 확정됐다. EBN은 이 중 AI 분야에 4조원을 투입한다고 전했고, 조선비즈는 정부 전체 R&D 예산이 40조원에 육박했다고 적었다. AI 대전환 9조4000억원과 R&D 속 AI 4조원은 각각 다른 범위의 금액으로 보도됐다. 두 숫자가 어떤 관계인지는 이번 보도 요약만으로는 알 수 없다.",
+        "용어 풀이: 추가경정예산(추경)은 이미 확정된 예산을 집행하는 도중 사정 변화로 예산을 더하거나 바꿀 때 다시 편성하는 예산이다. 피지컬 AI는 로봇, 자율주행차처럼 실제 기계에 AI를 결합해 현실 세계에서 인식하고 판단하고 움직이게 하는 기술이다."
+      ],
+      "sources": [
+        {
+          "id": "b4c887c9f1fd",
+          "name": "IT조선",
+          "title": "과기정통부 내년 예산 29.7조원 확정…AI에 9.4조원 투입",
+          "link": "https://it.chosun.com/news/articleView.html?idxno=3000000002539"
+        },
+        {
+          "id": "30399cf4e33b",
+          "name": "EBN",
+          "title": "내년 과기정통부 예산 29.7조 '역대 최대'…AI 대전환에 9.4조 투입",
+          "link": "https://www.ebn.co.kr/news/articleView.html?idxno=1733830"
+        },
+        {
+          "id": "65e1e09c2adf",
+          "name": "AI타임스",
+          "title": "과기정통부, 2027년 예산 29.7조 확정...AI 대전환 등 집중 투입",
+          "link": "https://www.aitimes.com/news/articleView.html?idxno=218055"
+        },
+        {
+          "id": "09a5dc7efecd",
+          "name": "EBN",
+          "title": "내년 정부 R&D 예산 39.4조 '역대 최대'…AI에 4조 투자",
+          "link": "https://www.ebn.co.kr/news/articleView.html?idxno=1733825"
+        },
+        {
+          "id": "ee90b907c0a5",
+          "name": "디지털데일리",
+          "title": "과기정통부 내년 예산 29.7조원 확정…AI 대전환에 9.4조원 투입",
+          "link": "https://www.ddaily.co.kr/page/view/2026120310554272584"
+        },
+        {
+          "id": "5e989820ff1e",
+          "name": "조선비즈",
+          "title": "AI 투자 힘준 과기부, 내년 예산 30조 역대 최대…정부 R&D 예산도 40조",
+          "link": "https://biz.chosun.com/science-chosun/science/2026/12/03/HA4GEOLCMIYGKMRVME3DKMBWME"
+        },
+        {
+          "id": "a1423f3d2cd2",
+          "name": "조선비즈",
+          "title": "과기정통부 내년 예산 29.7조원… AI·첨단기술 투자 확대",
+          "link": "https://biz.chosun.com/science-chosun/science/2026/12/03/LKIZI7MRB5C33OTOCO5BCCHDFQ"
+        },
+        {
+          "id": "ece9fd8ae82c",
+          "name": "디지털투데이",
+          "title": "과기정통부 내년 예산 29.7兆 '역대 최대'…AI·첨단기술 집중 투자",
+          "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=720226"
+        },
+        {
+          "id": "95c3d887d941",
+          "name": "아이뉴스24",
+          "title": "과기정통부, 내년 예산 29.7조 확정⋯AI 대전환에 9.4조 투입",
+          "link": "https://www.inews24.com/view/2033272"
+        }
+      ],
+      "author": "Ethan Chen"
+    },
+    {
+      "id": "h20261203-eedf0136433d",
+      "title": "AMD와 HPE, 서버에서 랙 스케일 AI 시스템으로 협력 확대",
+      "category": "반도체",
+      "published": "2026-12-03T09:10:12.963Z",
+      "points": [
+        "AMD와 HPE, 랙 스케일 AI 협력 확대",
+        "헬리오스 기능 강화와 에이전틱 AI 랙 개발",
+        "서버부터 랙까지 엔터프라이즈 AI 인프라"
+      ],
+      "body": [
+        "AMD와 휴렛팩커드엔터프라이즈(HPE)가 인공지능(AI) 인프라 협력을 서버에서 랙 스케일 시스템까지 넓힌다. 헬로티와 테크월드뉴스에 따르면 양사는 2일(현지시간) 이 같은 협력 확대를 밝혔고, 테크월드뉴스는 발표 장소가 미국 캘리포니아주 산타클라라라고 전했다. 디일렉은 양사가 AMD의 AI 랙 시스템 헬리오스(Helios)의 기능을 강화하고 에이전틱 AI용 랙 시스템도 개발한다고 적었다.",
+        "협력의 목표는 매체마다 약간 다르게 정리됐다. 헬로티와 베타뉴스는 클라우드 서비스 제공업체와 기업이 대규모 AI 인프라를 구축하고 기존 애플리케이션을 현대화하도록 돕는다고 전했다. 베타뉴스는 새로운 소프트웨어, 스토리지, 네트워킹 기능으로 HPE의 AMD 헬리오스 AI 랙을 강화한다고 설명했다. 조선비즈는 헬리오스에 HPE의 네트워크와 스토리지 기술을 결합하고 AI 에이전트의 작업을 처리하는 별도 서버 랙을 개발한다고 전했다.",
+        "서버 쪽 내용도 있다. 디지털데일리는 기업용 서버부터 대규모 랙 스케일 AI 시스템, 예측형 메모리 확장 소프트웨어에 이르기까지 엔터프라이즈 AI 인프라 전반의 협력을 넓힌다고 전했고 제목에서 차세대 에픽(EPYC) 서버를 함께 언급했다. 조선비즈는 6세대 에픽을 쓰는 서버와 함께 D램 부담을 줄이는 기술을 도입한다고 보도했다. 이 요약에서 6세대 에픽 이후의 세부 내용은 확인되지 않는다.",
+        "인공지능신문은 시장 흐름도 짚었다. 글로벌 AI 인프라 경쟁이 GPU 중심의 연산 성능 확보를 넘어 CPU, 메모리, 네트워크, 스토리지, 소프트웨어를 통합하고 AI 작업의 특성에 따라 컴퓨팅 자원을 최적화하는 방향으로 진화하고 있다는 설명이다. 에이전틱 AI의 확산을 이 흐름의 배경으로 꼽았다. 제목에서는 초대형 모델 학습부터 에이전틱 AI 실행까지 분리 최적화한다고 적었다.",
+        "최근 흐름도 있다. 11월 26일 디지털투데이는 AMD의 서버용 CPU 에픽이 출시 약 9년 5개월 만에 AI 처리 성능을 최대 133배 수준으로 끌어올렸다고 전했다. 11월 27일 로봇신문은 AMD와 중국 카스봇이 휴머노이드 로봇용 엣지 AI를 테스트한다는 중국 언론 보도를 전했다.",
+        "용어 풀이: 랙 스케일은 서버 한 대 단위가 아니라 서버, 네트워크, 스토리지가 들어가는 랙 전체를 하나의 시스템으로 설계해 공급하는 방식을 말한다. 에이전틱 AI는 사람이 목표를 주면 스스로 계획을 세우고 도구를 써서 여러 단계의 작업을 수행하는 AI를 가리킨다."
+      ],
+      "sources": [
+        {
+          "id": "eedf0136433d",
+          "name": "디일렉",
+          "title": "AMD, HPE와 랙 스케일 AI 협력 확대",
+          "link": "https://www.thelec.kr/news/articleView.html?idxno=66297"
+        },
+        {
+          "id": "96906863f6fb",
+          "name": "인공지능신문",
+          "title": "HPE·AMD, 개방형 AI 인프라 협력 확대…초대형 모델 학습부터 에이전틱 AI 실행까지 분리 최적화",
+          "link": "https://www.aitimes.kr/news/articleView.html?idxno=43017"
+        },
+        {
+          "id": "f40dda98ef72",
+          "name": "베타뉴스",
+          "title": "AMD·HPE, 랙 스케일 협력 확대…기업 AI 도입·엔터프라이즈 현대화 가속",
+          "link": "https://www.betanews.net/article/view/beta202612030071"
+        },
+        {
+          "id": "3447630bb0f4",
+          "name": "조선비즈",
+          "title": "AMD·HPE, AI 서버 ‘헬리오스’ 협력 확대… D램 부담 줄이는 기술 도입",
+          "link": "https://biz.chosun.com/it-science/ict/2026/12/03/BP6KTDD46FHTHOOH7MHNJJJDAQ"
+        },
+        {
+          "id": "744cde971623",
+          "name": "헬로티",
+          "title": "AMD·HPE, AI 인프라 협력 확대…서버부터 랙 스케일까지",
+          "link": "https://www.hellot.net/news/article.html?no=116896"
+        },
+        {
+          "id": "9a0144d1ed94",
+          "name": "테크월드뉴스",
+          "title": "AMD, HPE와 AI 인프라 동맹 확대…서버 넘어 랙 스케일 시장 공략",
+          "link": "https://www.epnc.co.kr/news/articleView.html?idxno=410673"
+        },
+        {
+          "id": "e996348ff4ea",
+          "name": "디지털데일리",
+          "title": "AMD·HPE, 랙 스케일 AI 인프라 및 차세대 에픽 서버 협력 확대",
+          "link": "https://www.ddaily.co.kr/page/view/2026120310213679424"
+        },
+        {
+          "id": "81f26e2b9f8b",
+          "name": "디지털투데이",
+          "title": "AMD 에픽의 9년간 진화…AI 처리 성능 무려 133배 향상",
+          "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=718609"
+        },
+        {
+          "id": "5d8c275e6318",
+          "name": "로봇신문",
+          "title": "AMD-카스봇, 휴머노이드 로봇용 '엣지 AI' 테스트",
+          "link": "https://www.irobotnews.com/news/articleView.html?idxno=49825"
+        }
+      ],
+      "author": "Chloe Park"
+    },
+    {
+      "id": "h20261203-5fb1c302f9c7",
+      "title": "안랩 드로퍼팀, 2026 AI 해킹방어대회 종합 우승",
+      "category": "보안",
+      "published": "2026-12-03T09:10:12.963Z",
+      "points": [
+        "안랩 드로퍼팀 종합 우승, 장관상 수상",
+        "260개 팀 1040명 참가, 40개 팀 본선",
+        "국내 AI 모델로 에이전트 설계 미션 도입"
+      ],
+      "body": [
+        "안랩 임직원으로 구성된 드로퍼(Dropper)팀이 과학기술정보통신부 주최 2026 인공지능(AI) 해킹방어대회(ACDC)에서 종합 우승을 차지했다. 조선비즈와 아이뉴스24에 따르면 안랩은 3일 이 사실을 밝혔고, 조선비즈는 드로퍼팀이 과기정통부 장관상을 수상했다고 전했다. 과기정통부는 한국인터넷진흥원(KISA), 한국정보보호산업협회(KISIA)와 함께 2일 시상식을 열었다고 아이뉴스24와 디지털투데이가 보도했다.",
+        "대회 규모는 디지털투데이와 디지털데일리가 자세히 전했다. 올해 대회에는 총 260개 팀 1040명이 참가했고, 이 가운데 40개 팀 160명이 본선에 올랐다. 디지털데일리는 안랩 단일팀이 최종 우승했다고 적었다. 보안뉴스는 이 대회를 한국 최고의 AI 보안 인재를 가리는 자리라고 소개했다.",
+        "대회 방식에서 눈에 띄는 점도 있다. IT조선에 따르면 올해 대회에서는 국내 독자 AI 모델을 활용해 참가자가 직접 AI 에이전트를 설계하고 구현하는 미션이 처음 도입됐다. EBN은 안랩이 침해사고 대응 경험과 AI 에이전트 활용 역량을 결합해 실전형 보안 과제에서 성과를 거뒀다고 전했다.",
+        "최근 흐름도 있다. 안랩은 12월 1일 AI 기반 보안 플랫폼 제품군 안랩 AI 플러스(AhnLab AI PLUS)를 출시하고 AI 중심 보안 사업을 본격화한다고 밝혔다. 아이뉴스24와 AI타임스에 따르면 제품군은 AI 기반 보안 운영 플랫폼 섹옵스(SecOps)와 통합 엔드포인트 보안 플랫폼 엔드포인트로 구성된다. 테크월드뉴스는 안랩이 지난 9월 AI 네이티브 플랫폼으로의 전환을 선언한 뒤 나온 구체적인 제품이라고 설명했다. 보안뉴스는 안랩이 3년간 AI 분야에 1000억원을 투자한다는 내용을 제목에 담았고, 디일렉은 보안 경보 1만9천건이 17건으로 압축된다는 내용을 제목에 담았다. 두 숫자가 무엇을 기준으로 한 것인지는 이 요약만으로는 확인되지 않는다.",
+        "용어 풀이: 침해사고 대응은 사이버 공격으로 시스템이 뚫린 뒤 원인을 분석하고 피해 확산을 막고 복구하는 활동을 가리킨다. AI 에이전트는 사람이 맡긴 목표를 위해 스스로 여러 단계를 판단하고 도구를 사용해 작업하는 AI 프로그램이다."
+      ],
+      "sources": [
+        {
+          "id": "5fb1c302f9c7",
+          "name": "아이뉴스24",
+          "title": "안랩, '2026 AI 해킹방어대회' 종합 우승",
+          "link": "https://www.inews24.com/view/2033558"
+        },
+        {
+          "id": "9bb201086939",
+          "name": "조선비즈",
+          "title": "안랩, ‘2026 AI 해킹방어대회’ 종합 우승…과기정통부 장관상 수상",
+          "link": "https://biz.chosun.com/it-science/ict/2026/12/03/PTV4OHFJ7BGHVOLOPXBDENRTF4"
+        },
+        {
+          "id": "76cb417b7d97",
+          "name": "EBN",
+          "title": "안랩, 260개 팀 경쟁 뚫고 AI 해킹방어대회 우승",
+          "link": "https://www.ebn.co.kr/news/articleView.html?idxno=1733775"
+        },
+        {
+          "id": "52444e38f5b3",
+          "name": "IT조선",
+          "title": "정부 AI 해킹방어대회서 안랩 ‘Dropper’팀 종합 우승",
+          "link": "https://it.chosun.com/news/articleView.html?idxno=3000000002440"
+        },
+        {
+          "id": "32e477369a1e",
+          "name": "보안뉴스",
+          "title": "한국 최고의 AI 보안 인재는? 2026 AI 해킹방어대회(ACDC) 안랩 ‘Dropper’ 우승",
+          "link": "https://www.boannews.com/news/articleView.html?idxno=147708"
+        },
+        {
+          "id": "a825bbd03766",
+          "name": "아이뉴스24",
+          "title": "과기정통부, 2026 AI 해킹방어대회 시상식 개최",
+          "link": "https://www.inews24.com/view/2032818"
+        },
+        {
+          "id": "9df11a4cd41d",
+          "name": "디지털투데이",
+          "title": "과기정통부, AI 해킹방어대회 개최…안랩팀 종합우승",
+          "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=719884"
+        },
+        {
+          "id": "447edf7d0f2a",
+          "name": "디지털데일리",
+          "title": "1040명 몰린 AI 해킹방어대회…종합 우승팀은 '안랩 드로퍼'",
+          "link": "https://www.ddaily.co.kr/page/view/2026120210063451865"
+        },
+        {
+          "id": "f766af20b250",
+          "name": "아이뉴스24",
+          "title": "안랩, AI 기반 보안 플랫폼 '안랩 AI 플러스' 출시",
+          "link": "https://www.inews24.com/view/2032372"
+        },
+        {
+          "id": "cff715d6cf08",
+          "name": "AI타임스",
+          "title": "AI 보안 솔루션 '안랩 AI 플러스' 출시...AI가 위협 분석·대응",
+          "link": "https://www.aitimes.com/news/articleView.html?idxno=217967"
+        },
+        {
+          "id": "40fc2e65f465",
+          "name": "테크월드뉴스",
+          "title": "안랩, AI 보안 플랫폼 2종 출시…AI 에이전트 보안 운영 본격화",
+          "link": "https://www.epnc.co.kr/news/articleView.html?idxno=410541"
+        },
+        {
+          "id": "d9e1b21060dc",
+          "name": "보안뉴스",
+          "title": "안랩, AI 간판제품 ‘안랩 AI 플러스’ 출시... “3년간 AI 분야 1000억원 투자",
+          "link": "https://www.boannews.com/news/articleView.html?idxno=147661"
+        },
+        {
+          "id": "9720f0bb602f",
+          "name": "디일렉",
+          "title": "보안 경보 1만9천건→17건 압축...안랩, AI 보안 플랫폼 2종 출시",
+          "link": "https://www.thelec.kr/news/articleView.html?idxno=66104"
+        }
+      ],
+      "author": "Kevin Wong"
+    },
+    {
+      "id": "h20261203-3bc9100c356e",
+      "title": "채널톡 채널코퍼레이션, 크래프톤 등에서 300억원 투자 유치",
+      "category": "기업",
+      "published": "2026-12-03T09:10:12.963Z",
+      "points": [
+        "에이티넘, 크래프톤, 키움서 300억원",
+        "누적 투자 유치액 약 810억원",
+        "AI 에이전트 알프로 ARR 500억원 돌파"
+      ],
+      "body": [
+        "고객 AI 플랫폼 채널톡을 운영하는 채널코퍼레이션이 에이티넘인베스트먼트, 크래프톤, 키움인베스트먼트로부터 300억원의 투자를 유치했다. 데이터넷, 디지털투데이, 베타뉴스에 따르면 이로써 누적 투자 유치 금액은 약 810억원이 됐다. 데이터넷은 대표가 최시원이라고 전했다.",
+        "채널톡의 사업 범위는 데이터넷과 베타뉴스가 정리했다. 채널톡은 채팅 상담, CRM 마케팅, 영상 통화, 팀 메신저뿐 아니라 AI 에이전트 알프, 음성 AI 보이스 알프 등을 갖췄다. 벤처스퀘어는 제목에서 상담 AI에서 비즈니스 AI로 넓힌다는 방향을 제시했고, 데이터넷은 능동형 AI 에이전트 고도화에 힘을 싣는다고 전했다.",
+        "성과 지표도 보도됐다. 벤처스퀘어는 AI 에이전트 알프를 도입하는 고객사가 늘어 연간반복매출(ARR) 500억원을 돌파했다고 제목에서 밝혔다. 디지털데일리는 알프 매출을 기반으로 300억원을 투자받았다고 전했고, 제목에서 마케팅과 세일즈 영역으로 넓혀 미국에 진출한다는 계획을 소개했다. 플래텀은 제목에서 알프를 앞세워 글로벌 시장을 공략한다고 적었다.",
+        "다만 이 요약만으로는 ARR 500억원의 산정 기준이나 미국 진출 시기와 규모는 확인되지 않는다. 투자 3곳의 지분이나 기업가치도 보도 요약에는 나오지 않는다.",
+        "용어 풀이: ARR(연간반복매출)은 구독형 사업에서 반복해서 발생하는 매출을 연 단위로 환산한 지표다. CRM은 고객 정보와 접점 기록을 관리해 마케팅과 상담에 활용하는 방식이다."
+      ],
+      "sources": [
+        {
+          "id": "3bc9100c356e",
+          "name": "데이터넷",
+          "title": "채널코퍼레이션, 300억 투자 유치 ··· 능동형 AI 에이전트 고도화",
+          "link": "https://www.datanet.co.kr/news/articleView.html?idxno=300848"
+        },
+        {
+          "id": "470722b03a5e",
+          "name": "벤처스퀘어",
+          "title": "채널코퍼레이션, ARR 500억원 돌파에 300억원 투자 유치…상담 AI에서 비즈니스 AI로",
+          "link": "https://www.venturesquare.net/1133781"
+        },
+        {
+          "id": "fd5680d485bb",
+          "name": "베타뉴스",
+          "title": "채널코퍼레이션 300억원 투자 유치, 능동형 AI 에이전트 고도화 주력",
+          "link": "https://www.betanews.net/article/view/beta202612030074"
+        },
+        {
+          "id": "cbaa2b3cd308",
+          "name": "디지털투데이",
+          "title": "채널코퍼레이션, 에이티넘·크래프톤·키움서 300억원 투자 유치",
+          "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=720291"
+        },
+        {
+          "id": "3bf309807fe0",
+          "name": "디지털데일리",
+          "title": "채널코퍼레이션, 300억 투자 유치… \"마케팅·세일즈 영역 넓혀 美 진출\"",
+          "link": "https://www.ddaily.co.kr/page/view/2026120309484618939"
+        },
+        {
+          "id": "ca3e505906b6",
+          "name": "플래텀",
+          "title": "채널코퍼레이션, 300억 투자 유치…AI 에이전트 ‘알프’로 글로벌 시장 공략",
+          "link": "https://platum.kr/archives/300058"
+        }
+      ],
+      "author": "Ashley Yang"
+    },
+    {
+      "id": "b20261203",
+      "type": "briefing",
+      "title": "12월 3일 AI 브리핑: SK그룹 AI 조직 재편과 내년 AI 예산",
+      "category": "일반",
+      "published": "2026-12-03T09:10:12.963Z",
+      "points": [
+        "SK그룹 계열사마다 AI 전담 조직 신설",
+        "과기정통부와 산업부 내년 예산 확정",
+        "빅테크 8개사, 양자내성암호 전환 촉구"
+      ],
+      "body": [
+        "SK그룹이 3일 2027년 조직개편과 임원 인사를 단행했다. 아이뉴스24는 신규 임원이 112명으로 지난해보다 27명 늘었다고 전했다. SK텔레콤은 통신과 AI 두 사내회사 체제를 사업총괄 체제로 바꿨고, SK AX는 제조 AI 전문조직과 AX FDE를 신설했다. SK하이닉스는 미국, 일본, 대만에 AI 연구개발 센터를 세운다고 아이뉴스24가 보도했다.",
+        "과학기술정보통신부의 2027년 예산이 29조7290억원으로 확정됐다. 아이뉴스24는 AI 대전환에 9조4000억원을 투입한다고 전했다. 산업통상부 예산도 13조4281억원으로 확정됐고, 인더스트리뉴스는 제조 AI 전환에 3조7090억원이 들어간다고 제목에서 밝혔다.",
+        "오픈AI는 챗GPT의 AI 에이전트 닷츠를 국내 8개 쇼핑과 생활 플랫폼과 연동하고 챗GPT 플러스 요금제로 이용 범위를 넓힌다고 3일 밝혔다. 베타뉴스에 따르면 협력사에는 올리브영, 무신사, NOL, G마켓, 컬리, 요기요 등이 포함된다.",
+        "AMD와 HPE는 AI 인프라 협력을 서버에서 랙 스케일 시스템까지 확대한다고 2일(현지시간) 밝혔다. 디일렉은 AMD의 AI 랙 시스템 헬리오스 기능을 강화하고 에이전틱 AI용 랙 시스템도 개발한다고 전했다.",
+        "아마존, 앤트로픽, 애플, 구글, 마이크로소프트, 오픈AI 등 8개 기업이 양자내성암호 전환 가속을 촉구하는 공동성명을 냈다. 디지털데일리와 GeekNews가 전한 내용이다. AI타임스에 따르면 미국 정부는 최신 AI 모델의 암호학 연구 성과가 즉각적이고 광범위한 위협은 아니라고 평가했지만 NSA는 전환을 서두르라고 권고했다.",
+        "안랩 드로퍼팀이 과기정통부 주최 2026 AI 해킹방어대회에서 종합 우승했다. 디지털투데이는 총 260개 팀 1040명이 참가했다고 전했다. IT조선에 따르면 올해는 국내 독자 AI 모델로 AI 에이전트를 설계하고 구현하는 미션이 처음 도입됐다.",
+        "고객 AI 플랫폼 채널톡 운영사 채널코퍼레이션이 에이티넘인베스트먼트, 크래프톤, 키움인베스트먼트로부터 300억원 투자를 유치했다. 데이터넷과 베타뉴스에 따르면 누적 투자 유치 금액은 약 810억원이다.",
+        "베스핀글로벌은 AI x 소프트웨이브 2026에서 헬프나우 에이전틱 AI 플랫폼 v4.0을 선보인다. 행사는 4일까지 코엑스에서 열린다고 인더스트리뉴스가 전했다. 퀄컴은 도쿄에서 한국, 일본, 싱가포르 스타트업 15곳의 엣지 AI 기술을 공개하는 데모 데이를 열었다고 디지털투데이와 IT조선이 보도했다."
+      ],
+      "sources": [
+        {
+          "id": "73ad1dc8ef82",
+          "name": "디지털데일리",
+          "title": "SK그룹, 2027년 조직 개편·임원 인사 단행… 반도체·AI 인프라·에너지 전진 배치",
+          "link": "https://www.ddaily.co.kr/page/view/2026120313351908674"
+        },
+        {
+          "id": "02f4921bfb54",
+          "name": "아이뉴스24",
+          "title": "SK, 신규 임원 112명 선임…SK하이닉스 AI 연구센터 신설",
+          "link": "https://www.inews24.com/view/2033446"
+        },
+        {
+          "id": "d425a923d1a7",
+          "name": "EBN",
+          "title": "SKT, 사업총괄 신설해 통신·AI 동반성장 가속…40대 임원 6명 발탁",
+          "link": "https://www.ebn.co.kr/news/articleView.html?idxno=1733868"
+        },
+        {
+          "id": "3ba1b6268f38",
+          "name": "아이뉴스24",
+          "title": "SK AX, 제조 피지컬 AI 전담조직·AX FDE 신설",
+          "link": "https://www.inews24.com/view/2033698"
+        },
+        {
+          "id": "3156ad7d2f51",
+          "name": "아이뉴스24",
+          "title": "SK하이닉스, 美·日·대만 AI 연구센터 신설…김종환 CTO 승진",
+          "link": "https://www.inews24.com/view/2033449"
+        },
+        {
+          "id": "b4c887c9f1fd",
+          "name": "IT조선",
+          "title": "과기정통부 내년 예산 29.7조원 확정…AI에 9.4조원 투입",
+          "link": "https://it.chosun.com/news/articleView.html?idxno=3000000002539"
+        },
+        {
+          "id": "95c3d887d941",
+          "name": "아이뉴스24",
+          "title": "과기정통부, 내년 예산 29.7조 확정⋯AI 대전환에 9.4조 투입",
+          "link": "https://www.inews24.com/view/2033272"
+        },
+        {
+          "id": "f8795dc3a7ac",
+          "name": "인더스트리뉴스",
+          "title": "산업부, 2027년 예산 13조4281억원 확정… 제조AI 전환에 3조7090억원 투입",
+          "link": "https://www.industrynews.co.kr/news/articleView.html?idxno=90764"
+        },
+        {
+          "id": "2d7172d68818",
+          "name": "디지털데일리",
+          "title": "산업부 내년 예산 13조4281억원 역대 최대…제조AI·자원안보 집중 투자",
+          "link": "https://www.ddaily.co.kr/page/view/2026120314470705537"
+        },
+        {
+          "id": "bf603eeb19cb",
+          "name": "베타뉴스",
+          "title": "챗GPT로 올리브영·무신사 장보기…오픈AI '닷츠' 플러스로 확대",
+          "link": "https://www.betanews.net/article/view/beta202612030017"
+        },
+        {
+          "id": "2a582bd2f900",
+          "name": "AI타임스",
+          "title": "오픈AI '닷츠', 올리브영·무신사 등 국내 8개사 연동...플러스 요금제 확대",
+          "link": "https://www.aitimes.com/news/articleView.html?idxno=218051"
+        },
+        {
+          "id": "cc1c68cafbde",
+          "name": "디지털데일리",
+          "title": "무신사, 오픈AI ‘닷츠’ 협력사 합류…AI 기반 쇼핑 접점 넓힌다",
+          "link": "https://www.ddaily.co.kr/page/view/2026120310100882638"
+        },
+        {
+          "id": "eedf0136433d",
+          "name": "디일렉",
+          "title": "AMD, HPE와 랙 스케일 AI 협력 확대",
+          "link": "https://www.thelec.kr/news/articleView.html?idxno=66297"
+        },
+        {
+          "id": "744cde971623",
+          "name": "헬로티",
+          "title": "AMD·HPE, AI 인프라 협력 확대…서버부터 랙 스케일까지",
+          "link": "https://www.hellot.net/news/article.html?no=116896"
+        },
+        {
+          "id": "483fe3145aeb",
+          "name": "인공지능신문",
+          "title": "\"AI발 암호체계 위협에 양자내성암호 전환 가속 촉구\"...구글·앤트로픽·오픈AI 등 글로벌 빅테크 8개사 공동성명",
+          "link": "https://www.aitimes.kr/news/articleView.html?idxno=43024"
+        },
+        {
+          "id": "c154a2788ab0",
+          "name": "GeekNews",
+          "title": "양자내성암호 전환에 관한 공동 성명",
+          "link": "https://news.hada.io/topic?id=38297"
+        },
+        {
+          "id": "c9ed2c79b00b",
+          "name": "AI타임스",
+          "title": "미국 정부 \"AI 암호학 연구, 당장 위협 없어\"...양자내성암호 전환 가속",
+          "link": "https://www.aitimes.com/news/articleView.html?idxno=218066"
+        },
+        {
+          "id": "9461f0f6408a",
+          "name": "디지털데일리",
+          "title": "\"양자내성암호 전환 서두르자\"…구글·MS·애플·오픈AI 등 공동성명",
+          "link": "https://www.ddaily.co.kr/page/view/2026120314505183013"
+        },
+        {
+          "id": "5fb1c302f9c7",
+          "name": "아이뉴스24",
+          "title": "안랩, '2026 AI 해킹방어대회' 종합 우승",
+          "link": "https://www.inews24.com/view/2033558"
+        },
+        {
+          "id": "52444e38f5b3",
+          "name": "IT조선",
+          "title": "정부 AI 해킹방어대회서 안랩 ‘Dropper’팀 종합 우승",
+          "link": "https://it.chosun.com/news/articleView.html?idxno=3000000002440"
+        },
+        {
+          "id": "9df11a4cd41d",
+          "name": "디지털투데이",
+          "title": "과기정통부, AI 해킹방어대회 개최…안랩팀 종합우승",
+          "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=719884"
+        },
+        {
+          "id": "3bc9100c356e",
+          "name": "데이터넷",
+          "title": "채널코퍼레이션, 300억 투자 유치 ··· 능동형 AI 에이전트 고도화",
+          "link": "https://www.datanet.co.kr/news/articleView.html?idxno=300848"
+        },
+        {
+          "id": "fd5680d485bb",
+          "name": "베타뉴스",
+          "title": "채널코퍼레이션 300억원 투자 유치, 능동형 AI 에이전트 고도화 주력",
+          "link": "https://www.betanews.net/article/view/beta202612030074"
+        },
+        {
+          "id": "cbaa2b3cd308",
+          "name": "디지털투데이",
+          "title": "채널코퍼레이션, 에이티넘·크래프톤·키움서 300억원 투자 유치",
+          "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=720291"
+        },
+        {
+          "id": "69c215672b90",
+          "name": "테크월드뉴스",
+          "title": "베스핀글로벌, 소프트웨이브서 ‘헬프나우 에이전틱 AI’ 선봬",
+          "link": "https://www.epnc.co.kr/news/articleView.html?idxno=410665"
+        },
+        {
+          "id": "95ad8d0756d1",
+          "name": "인더스트리뉴스",
+          "title": "베스핀글로벌, ’헬프나우 에이전틱 AI 플랫폼’ 선봬… 한수원 등 공공 적용사례 공개",
+          "link": "https://www.industrynews.co.kr/news/articleView.html?idxno=90699"
+        },
+        {
+          "id": "2cc819397a29",
+          "name": "디지털투데이",
+          "title": "퀄컴, APAC 데모 데이 개최…韓 스타트업 5곳 엣지 AI 시연",
+          "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=720349"
+        },
+        {
+          "id": "b5434d324930",
+          "name": "IT조선",
+          "title": "퀄컴, 日서 ‘APAC 데모 데이’…15개 스타트업 엣지 AI 시연",
+          "link": "https://it.chosun.com/news/articleView.html?idxno=3000000002503"
+        }
+      ],
+      "auto": true
+    },
+    {
+      "id": "s20261203-483fe3145aeb",
+      "title": "구글 앤트로픽 오픈AI 등 8개사, 양자내성암호 전환 촉구 공동성명",
+      "category": "보안",
+      "published": "2026-12-03T07:47:19.000Z",
+      "points": [
+        "빅테크 8개사, 양자내성암호 전환 공동성명",
+        "NIST 표준으로 가능한 한 빨리 전환",
+        "앤트로픽 PQC 연구 발표 직후 나와"
+      ],
+      "body": [
+        "아마존, 앤트로픽, 애플, 클라우드플레어, 구글, 마이크로소프트, 오픈AI, 오라클 등 8개 기업이 양자내성암호(PQC) 전환에 관한 공동성명을 발표했다. GeekNews에 따르면 8개사는 조직들이 미국 국립표준기술연구소(NIST)의 양자내성암호 표준으로 가능한 한 빨리 전환해야 한다는 입장을 냈다. 디지털데일리는 이들 기업이 PQC 전환을 가속해야 한다고 발표했다고 전했다.",
+        "배경에 대한 설명은 매체마다 달랐다. 인공지능신문은 프런티어 AI의 수학적 추론 능력이 빠르게 발전하면서 차세대 암호체계 전환에도 속도가 붙고 있다고 적었다. AI타임스는 미국 정부가 최신 AI 모델의 암호학 연구 성과가 현행 암호 체계에 즉각적이고 광범위한 위협이 되지는 않는다고 평가했다고 전했다. 같은 기사에 따르면 국가안보국(NSA)은 AI의 발전이 민감한 정보를 보호하는 암호 체계에 상당한 위협이 될 수 있다며 PQC 전환을 서두르라고 권고했다.",
+        "최근 흐름도 있다. 보안뉴스는 앤트로픽이 11월 30일(현지시간) 격자 기반 암호 기술을 빠르게 풀 수 있는 알고리즘을 발견했다고 밝혔다고 12월 1일 보도했다. AI타임스는 11월 30일 전문가들이 당장은 위협이 없다고 평가했다고 전했다. IT조선은 암호학계가 대안을 다양화해야 한다고 말했다고 적었다.",
+        "용어 풀이: 양자내성암호는 양자컴퓨터로도 풀기 어렵도록 설계한 암호를 가리킨다. NIST는 미국의 국립표준기술연구소로 암호 표준을 정하는 기관이다."
+      ],
+      "sources": [
+        {
+          "id": "483fe3145aeb",
+          "name": "인공지능신문",
+          "title": "\"AI발 암호체계 위협에 양자내성암호 전환 가속 촉구\"...구글·앤트로픽·오픈AI 등 글로벌 빅테크 8개사 공동성명",
+          "link": "https://www.aitimes.kr/news/articleView.html?idxno=43024"
+        },
+        {
+          "id": "c154a2788ab0",
+          "name": "GeekNews",
+          "title": "양자내성암호 전환에 관한 공동 성명",
+          "link": "https://news.hada.io/topic?id=38297"
+        },
+        {
+          "id": "c9ed2c79b00b",
+          "name": "AI타임스",
+          "title": "미국 정부 \"AI 암호학 연구, 당장 위협 없어\"...양자내성암호 전환 가속",
+          "link": "https://www.aitimes.com/news/articleView.html?idxno=218066"
+        },
+        {
+          "id": "9461f0f6408a",
+          "name": "디지털데일리",
+          "title": "\"양자내성암호 전환 서두르자\"…구글·MS·애플·오픈AI 등 공동성명",
+          "link": "https://www.ddaily.co.kr/page/view/2026120314505183013"
+        },
+        {
+          "id": "2d98d2b5b9c7",
+          "name": "보안뉴스",
+          "title": "양자내성암호 위험해졌나? 앤트로픽, AI로 PQC 표준 기술 약점 찾아",
+          "link": "https://www.boannews.com/news/articleView.html?idxno=147668"
+        },
+        {
+          "id": "a69174c51259",
+          "name": "AI타임스",
+          "title": "앤트로픽, 양자내성암호 취약점 발견...전문가 \"당장 위협은 없어\"",
+          "link": "https://www.aitimes.com/news/articleView.html?idxno=217961"
+        },
+        {
+          "id": "d191c9cfc8ca",
+          "name": "IT조선",
+          "title": "양자내성암호, AI가 약점 제시…암호학계 “대안 다양화해야”",
+          "link": "https://it.chosun.com/news/articleView.html?idxno=3000000002239"
+        }
+      ],
+      "auto": true
+    },
+    {
+      "id": "s20261203-f8795dc3a7ac",
+      "title": "산업부 내년 예산 13조4281억원 확정, 제조 AI에 3조7090억원",
+      "category": "정책",
+      "published": "2026-12-03T06:29:35.000Z",
+      "points": [
+        "산업부 예산 13조4281억원 확정",
+        "제조 AI 전환에 3조7090억원",
+        "반도체특별회계와 자원안보기금 신설"
+      ],
+      "body": [
+        "산업통상부의 2027년 예산이 역대 최대인 13조4281억원으로 확정됐다. 인더스트리뉴스에 따르면 산업부는 12월 2일 국회 본회의를 거쳐 예산과 기금운용계획이 확정됐다고 3일 밝혔다. 국회 심의 과정에서 정부안 13조2573억원보다 1708억원이 늘었다.",
+        "증가 폭은 올해 본예산 대비로도 전해졌다. 뉴시스는 올해 본예산 9조4342억원보다 3조9939억원(42.3%) 늘었다고 적었고, 전기신문도 올해 본예산보다 42.3% 늘었다고 전했다. 인더스트리뉴스는 제목에서 제조 AI 전환에 3조7090억원이 투입된다고 밝혔다.",
+        "투자 방향에 대해 디지털데일리는 제조업의 AI 전환, 첨단산업 육성, 지역주도 성장, 자원안보 강화를 꼽았다. EBN과 전기신문은 반도체산업경쟁력강화특별회계와 자원안보기금을 신설해 핵심 산업에 대한 중장기 지원 기반을 마련한다고 전했다. 뉴시스는 미래대응기금도 언급했지만 요약이 끊겨 구체적인 내용은 확인되지 않는다.",
+        "최근 흐름도 있다. 11월 30일 인더스트리뉴스는 더불어민주당 임문영 의원이 2027년도 예산안에 중소기업 제조AI 첫걸음 지원사업 예산 525억원을 신규 반영할 것을 촉구했다고 전했다. 이 사업이 최종 예산에 반영됐는지는 이번 산업부 예산 보도 요약에서 확인되지 않는다.",
+        "용어 풀이: 특별회계는 국가가 특정 사업을 위해 일반회계와 구분해 따로 관리하는 회계다. 기금은 정부가 특정 목적을 위해 별도로 조성해 운용하는 자금이다."
+      ],
+      "sources": [
+        {
+          "id": "f8795dc3a7ac",
+          "name": "인더스트리뉴스",
+          "title": "산업부, 2027년 예산 13조4281억원 확정… 제조AI 전환에 3조7090억원 투입",
+          "link": "https://www.industrynews.co.kr/news/articleView.html?idxno=90764"
+        },
+        {
+          "id": "2d7172d68818",
+          "name": "디지털데일리",
+          "title": "산업부 내년 예산 13조4281억원 역대 최대…제조AI·자원안보 집중 투자",
+          "link": "https://www.ddaily.co.kr/page/view/2026120314470705537"
+        },
+        {
+          "id": "1ddf58be9fe6",
+          "name": "EBN",
+          "title": "산업부, 내년 예산 13조4281억원 '역대 최대'…반도체·AI 집중 투자",
+          "link": "https://www.ebn.co.kr/news/articleView.html?idxno=1733768"
+        },
+        {
+          "id": "59d902001142",
+          "name": "전기신문",
+          "title": "산업부 내년 예산 13.4조 '역대 최대'…제조 AI·반도체·지역성장에 집중 투자",
+          "link": "https://www.electimes.com/news/articleView.html?idxno=375618"
+        },
+        {
+          "id": "347c6ad7aaf9",
+          "name": "뉴시스",
+          "title": "산업부 내년 예산 42% 늘어 13.4조 '역대 최대'…제조 AI·자원안보 집중",
+          "link": "https://www.newsis.com/view/NISX20261203_0003893417"
+        },
+        {
+          "id": "a275e9990b83",
+          "name": "인더스트리뉴스",
+          "title": "임문영 의원, ‘중소기업 제조AI 첫걸음’ 예산 525억원 신규 반영 촉구",
+          "link": "https://www.industrynews.co.kr/news/articleView.html?idxno=90447"
+        }
+      ],
+      "auto": true
+    },
+    {
+      "id": "s20261203-bf603eeb19cb",
+      "title": "오픈AI 닷츠, 올리브영 무신사 등 국내 8개사 연동하고 플러스 확대",
+      "category": "생성형AI",
+      "published": "2026-12-03T05:57:00.000Z",
+      "points": [
+        "닷츠, 국내 쇼핑 생활 플랫폼 8곳과 연동",
+        "챗GPT 플러스 이용자까지 사용 확대",
+        "한국, 닷츠 이용자 세계 3위"
+      ],
+      "body": [
+        "오픈AI가 챗GPT의 AI 에이전트 닷츠(dots)를 국내 8개 쇼핑과 생활 플랫폼과 연동하고, 이용 범위를 챗GPT 플러스 요금제까지 넓힌다. 베타뉴스에 따르면 오픈AI는 3일 이 같은 내용을 밝혔고, 그동안 닷츠는 챗GPT 프로 등 일부 요금제에서만 쓸 수 있었다. AI타임스는 닷츠가 지난 9월 출시된 뒤 일부 요금제에서만 쓸 수 있었다고 전했다.",
+        "협력사로는 올리브영, 무신사, NOL, G마켓, 컬리, 요기요, 교보문고 등이 소개됐다. 디지털투데이는 닷츠가 이들 플랫폼의 상품 검색과 비교, 장바구니 담기를 지원한다고 전했다. 디지털데일리는 챗GPT에 자기 전 피부를 촉촉하게 할 제품을 물으면 수면팩을 골라 올리브영 장바구니에 담아주는 사용 예를 소개했다. 이 매체는 협력 분야를 쇼핑과 여행 플랫폼이라고 썼고, 베타뉴스는 쇼핑과 생활 플랫폼이라고 적었다.",
+        "무신사 측 입장은 디지털데일리가 전했다. 무신사는 자체 AI 쇼핑 서비스 개발과 함께 글로벌 AI 플랫폼과의 협업에 속도를 내고 있으며, 자사 앱과 홈페이지 외에 상품을 탐색할 경로를 마련해 고객 접점을 넓힌다는 전략이다.",
+        "최근 흐름도 있다. 11월 30일 오픈AI는 챗GPT 공개 4주년을 맞아 챗GPT 2026 리뷰를 내놨다. AI타임스와 조선비즈에 따르면 한국은 닷츠 주간 활성 이용자 수 세계 3위, 챗GPT 프로 유료 구독자 수 5위권이다. IT조선과 디지털데일리는 국내 챗GPT 주간 활성 이용자가 전년 대비 40% 이상 늘었다고 전했다.",
+        "용어 풀이: AI 에이전트는 사용자가 맡긴 일을 스스로 여러 단계로 나눠 처리하는 AI다. 요금제 확대는 같은 기능을 쓸 수 있는 구독 등급이 넓어진다는 뜻이다."
+      ],
+      "sources": [
+        {
+          "id": "bf603eeb19cb",
+          "name": "베타뉴스",
+          "title": "챗GPT로 올리브영·무신사 장보기…오픈AI '닷츠' 플러스로 확대",
+          "link": "https://www.betanews.net/article/view/beta202612030017"
+        },
+        {
+          "id": "2a582bd2f900",
+          "name": "AI타임스",
+          "title": "오픈AI '닷츠', 올리브영·무신사 등 국내 8개사 연동...플러스 요금제 확대",
+          "link": "https://www.aitimes.com/news/articleView.html?idxno=218051"
+        },
+        {
+          "id": "cc1c68cafbde",
+          "name": "디지털데일리",
+          "title": "무신사, 오픈AI ‘닷츠’ 협력사 합류…AI 기반 쇼핑 접점 넓힌다",
+          "link": "https://www.ddaily.co.kr/page/view/2026120310100882638"
+        },
+        {
+          "id": "38530b986822",
+          "name": "디지털데일리",
+          "title": "챗GPT ‘닷츠’에 장보기 맡긴다… 올리브영·무신사 등 국내 8개사와 협력",
+          "link": "https://www.ddaily.co.kr/page/view/2026120309361079887"
+        },
+        {
+          "id": "aa1d808d6a5f",
+          "name": "디지털투데이",
+          "title": "오픈AI '닷츠'로 올리브영·무신사 쇼핑한다",
+          "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=720183"
+        },
+        {
+          "id": "add0a68f1e2c",
+          "name": "AI타임스",
+          "title": "챗GPT 출시 4주년...한국 '닷츠' 이용 세계 3위·'프로 요금제' 5위",
+          "link": "https://www.aitimes.com/news/articleView.html?idxno=217955"
+        },
+        {
+          "id": "65c17744d347",
+          "name": "조선비즈",
+          "title": "韓, 오픈AI ‘닷츠’ 이용자 세계 3위…챗GPT 프로 구독자 5위권",
+          "link": "https://biz.chosun.com/it-science/ict/2026/11/30/4HXLXKVZ5RGI7PA7M2HDSXTFJA"
+        },
+        {
+          "id": "52f7e145bf02",
+          "name": "IT조선",
+          "title": "챗GPT 4주년…韓, AI 에이전트 ‘닷츠’ 이용자 세계 3위",
+          "link": "https://it.chosun.com/news/articleView.html?idxno=3000000002152"
+        },
+        {
+          "id": "69bd52656ec9",
+          "name": "디지털데일리",
+          "title": "韓, AI 에이전트 ‘닷츠’ 이용자 세계 3위… 프로 구독 5위",
+          "link": "https://www.ddaily.co.kr/page/view/2026113017391075260"
+        }
+      ],
+      "auto": true
+    },
+    {
+      "id": "s20261203-2cc819397a29",
+      "title": "퀄컴, 도쿄서 아태 스타트업 15곳 엣지 AI 데모 데이 개최",
+      "category": "기업",
+      "published": "2026-12-03T05:24:41.000Z",
+      "points": [
+        "퀄컴 APAC 데모 데이, 도쿄에서 개최",
+        "한국 일본 싱가포르 스타트업 15곳 시연",
+        "올해로 2회째, 엣지 AI 사업화 지원"
+      ],
+      "body": [
+        "퀄컴이 일본 도쿄에서 퀄컴 AI 이노베이터 프로그램(QAIPI) 2026 APAC 데모 데이를 열고 엣지 AI 기술을 공개했다. 디지털투데이와 IT조선에 따르면 퀄컴은 3일 이 사실을 밝혔고, 한국, 일본, 싱가포르 스타트업 15곳이 참여했다. 디지털투데이는 제목에서 이 가운데 한국 스타트업이 5곳이라고 전했다.",
+        "프로그램의 성격은 디일렉과 IT조선이 설명했다. 디일렉은 퀄컴이 15곳을 대상으로 엣지 AI 기술 개발과 상용화를 지원했다고 적었고, 올해로 2회째라고 전했다. IT조선은 100개가 넘는 지원 기업이 있었다고 전했다.",
+        "시연 사례는 인더스트리뉴스가 소개했다. 참여 스타트업들은 건설 현장용 자율 로봇과 산업 검사용 AI 등 자체 개발 기술을 선보였고, 기기나 현장 장비에서 데이터를 처리하는 엣지 AI를 각 산업에 적용한 사례라고 전했다.",
+        "용어 풀이: 엣지 AI는 데이터를 클라우드로 보내지 않고 스마트폰, 로봇, 현장 장비 같은 기기 자체에서 AI 연산을 처리하는 방식이다."
+      ],
+      "sources": [
+        {
+          "id": "2cc819397a29",
+          "name": "디지털투데이",
+          "title": "퀄컴, APAC 데모 데이 개최…韓 스타트업 5곳 엣지 AI 시연",
+          "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=720349"
+        },
+        {
+          "id": "bd6163a51292",
+          "name": "디일렉",
+          "title": "퀄컴, 아태 스타트업 15곳 엣지 AI 개발 지원",
+          "link": "https://www.thelec.kr/news/articleView.html?idxno=66301"
+        },
+        {
+          "id": "b5434d324930",
+          "name": "IT조선",
+          "title": "퀄컴, 日서 ‘APAC 데모 데이’…15개 스타트업 엣지 AI 시연",
+          "link": "https://it.chosun.com/news/articleView.html?idxno=3000000002503"
+        },
+        {
+          "id": "b2892c53f0c6",
+          "name": "베타뉴스",
+          "title": "퀄컴, '퀄컴 AI 이노베이터 프로그램 2026–APAC 데모 데이'서 엣지 AI 혁신 선보여",
+          "link": "https://www.betanews.net/article/view/beta202612030073"
+        },
+        {
+          "id": "1c0d18e88546",
+          "name": "인더스트리뉴스",
+          "title": "퀄컴, 도쿄서 엣지 AI 데모데이…한국 등 3개국 스타트업 15곳 기술 시연",
+          "link": "https://www.industrynews.co.kr/news/articleView.html?idxno=90744"
+        }
+      ],
+      "auto": true
+    },
+    {
+      "id": "s20261203-69c215672b90",
+      "title": "베스핀글로벌, 소프트웨이브서 헬프나우 에이전틱 AI 4.0 선보여",
+      "category": "기업",
+      "published": "2026-12-03T02:10:00.000Z",
+      "points": [
+        "헬프나우 에이전틱 AI v4.0 공개",
+        "소프트웨이브 2026, 4일까지 코엑스",
+        "포티투마루도 공공 국방 특화 플랫폼"
+      ],
+      "body": [
+        "베스핀글로벌이 AI x 소프트웨이브 2026에서 헬프나우 에이전틱 AI 플랫폼 v4.0을 선보인다. 테크월드뉴스에 따르면 이 플랫폼은 업무를 이해하고 실행한 뒤 결과까지 검증한다. 아이뉴스24는 헬프나우를 기업용 AI 에이전트를 구축, 배포, 운영하는 통합 AX 플랫폼이라고 소개했다. 인더스트리뉴스는 행사가 제11회 대한민국 소프트웨어대전이며 4일까지 코엑스 A홀에서 열린다고 전했다.",
+        "신뢰성 확보 방식은 벤처스퀘어가 정리했다. 에이전틱 RAG, MCP 브로커, 격리 실행 환경으로 AI 답변의 신뢰성을 확보한다는 설명이다. 인더스트리뉴스는 제목에서 한수원 등 공공 적용 사례도 공개한다고 적었다.",
+        "같은 행사에서 포티투마루(42Maru)도 2일부터 4일까지 공공, 국방 특화 에이전틱 AI 플랫폼을 공개한다. 테크월드뉴스에 따르면 포티투마루는 한국인공지능소프트웨어산업협회(KOSA) 공동관에서 공공 AX를 하나의 AI 플랫폼으로라는 주제를 내세웠고, 헬로티는 공공, 국방, 산업 현장을 아우르는 특화 플랫폼이라고 전했다.",
+        "최근 흐름도 있다. 12월 1일 베스핀글로벌은 2027 AI 시장 전망 리포트를 발간했다. 테크월드뉴스와 IT조선에 따르면 이 리포트는 2027년 기업의 AI 경쟁력이 투자 규모보다 재무 성과로 평가될 것이라고 전망했다. 벤처스퀘어는 재무적 성과 증명, 핵심 워크플로우 중심의 AI 통합, AI의 자율적 업무 수행, 기업 운영 방식 전환을 4대 변화로 꼽았다고 전했다.",
+        "용어 풀이: RAG(검색 증강 생성)는 AI가 답을 만들기 전에 외부 문서를 검색해 참고하게 하는 방식이다. MCP(Model Context Protocol)는 AI 모델이 외부 도구와 데이터에 연결되는 방식을 정한 개방형 규약이다."
+      ],
+      "sources": [
+        {
+          "id": "69c215672b90",
+          "name": "테크월드뉴스",
+          "title": "베스핀글로벌, 소프트웨이브서 ‘헬프나우 에이전틱 AI’ 선봬",
+          "link": "https://www.epnc.co.kr/news/articleView.html?idxno=410665"
+        },
+        {
+          "id": "ba82fae09db9",
+          "name": "아이뉴스24",
+          "title": "베스핀글로벌, 에이전틱 AI 플랫폼 '헬프나우 v4.0' 선보여",
+          "link": "https://www.inews24.com/view/2033361"
+        },
+        {
+          "id": "93abce5186a3",
+          "name": "벤처스퀘어",
+          "title": "베스핀글로벌, AI 에이전트의 실행과 통제 기술 공개…‘소프트웨이브 2026’ 참가",
+          "link": "https://www.venturesquare.net/1133694"
+        },
+        {
+          "id": "95ad8d0756d1",
+          "name": "인더스트리뉴스",
+          "title": "베스핀글로벌, ’헬프나우 에이전틱 AI 플랫폼’ 선봬… 한수원 등 공공 적용사례 공개",
+          "link": "https://www.industrynews.co.kr/news/articleView.html?idxno=90699"
+        },
+        {
+          "id": "6514abceb96c",
+          "name": "헬로티",
+          "title": "포티투마루, 소프트웨이브 2026서 공공·국방 특화 에이전틱 AI 플랫폼 공개",
+          "link": "https://www.hellot.net/news/article.html?no=116860"
+        },
+        {
+          "id": "91bfa580d65e",
+          "name": "테크월드뉴스",
+          "title": "포티투마루, 소프트웨이브서 공공·국방 특화 에이전틱 AI 플랫폼 공개한다",
+          "link": "https://www.epnc.co.kr/news/articleView.html?idxno=410620"
+        },
+        {
+          "id": "a98e95de4a37",
+          "name": "테크월드뉴스",
+          "title": "베스핀글로벌 “2027년 AI, 투자 규모보다 재무 성과가 평가 기준”",
+          "link": "https://www.epnc.co.kr/news/articleView.html?idxno=410558"
+        },
+        {
+          "id": "2065d8e2ef18",
+          "name": "벤처스퀘어",
+          "title": "베스핀글로벌, 2027년 AI 시장 전망…“투자 규모보다 재무 성과가 기업 경쟁력 가른다”",
+          "link": "https://www.venturesquare.net/1132771"
+        },
+        {
+          "id": "932f7eab88b2",
+          "name": "IT조선",
+          "title": "베스핀글로벌 “2027년 AI 투자, 재무 성과 증명이 핵심”",
+          "link": "https://it.chosun.com/news/articleView.html?idxno=3000000002266"
+        }
+      ],
+      "auto": true
+    },
+    {
       "id": "b20261202",
       "type": "briefing",
       "title": "12월 2일 AI 브리핑: 모두의 AI 15일 출시와 AWS 오픈AI 보안 협력",
