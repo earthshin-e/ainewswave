@@ -83,7 +83,23 @@
           "title": "AI 매출 비중 30% 넘긴 한컴, 343억 주주환원 나선 배경",
           "link": "https://www.bloter.net/news/articleView.html?idxno=680094"
         }
-      ]
+      ],
+      "en": {
+        "title": "Hancom Launches Nomadian, an AI Employee Platform for U.S. Small Businesses, in Beta on the 15th",
+        "points": [
+          "Nomadian U.S. beta launches on the 15th",
+          "Videos of 5 AI employees released from the 10th to the 14th",
+          "Role-specific AI agents collaborate as a team"
+        ],
+        "body": [
+          "Hancom will launch in beta in the United States on the 15th Nomadian, an AI workforce platform where users build a team of role-specific AI employees and hand work to it. Hancom announced this on the 4th and said that ahead of the launch it will release one short-form video a day introducing the AI employees from the 10th to the 14th. Digital Today (디지털투데이) reported that the videos will be posted on YouTube channels and elsewhere.",
+          "There are five AI employees in the videos. iNews24 introduced Noa the designer, Miro the marketer and Sol the researcher, and Digital Today reported that the release order runs Noa (Noa) on the 10th, followed by Miro (Miro) on the 11th. Digital Daily (디지털데일리) explained that these employees handle design, marketing, research, customer service and more.",
+          "The platform's structure is confirmed in Chosun Biz's report. According to Chosun Biz, Nomadian is a platform where users can hire role-specific AI employees to form a team and hand work to it, and an AI team leader distributes tasks and reviews the results. AI Newspaper (인공지능신문) described it as a platform that goes beyond individual AI assistants, with role-specific AI agents collaborating as one organization.",
+          "The targeted customers are small businesses in the United States. Digital Daily reported that it is aimed at U.S. small businesses and founders, and EBN wrote that the strategy is to win local founders and small business customers.",
+          "There are also recent developments. According to Digital Today, on the 3rd Hancom received the Prime Minister's Award at the 26th Korea Digital AI Management Innovation Awards, hosted by the Ministry of Science and ICT and organized by the Korea Society of Big Data, and this year it made AX its top management priority and fully redesigned how it works. iNews24 put in the headline of its award story wording to the effect that the company is taking an AI platform it verified in-house overseas. Blotter (블로터) reported on the 1st that Hancom, whose AI share of revenue topped 30%, is moving on shareholder returns worth 34.3 billion won, including buying back 20 billion won of its own shares and retiring all of them and raising the per-share dividend 50% from a year earlier.",
+          "Glossary: An AI agent is an AI program that, when a user gives it a goal, decides the necessary steps on its own and uses several tools to carry out the work. A beta service is a trial service released first to a limited set of users ahead of the official launch to check usability and errors."
+        ]
+      }
     },
     {
       "id": "h20261204-5dfb834c47f8",
@@ -181,7 +197,22 @@
           "title": "다시 강세장 오나 했더니…오픈AI 매출 쇼크에 亞 증시·美 선물 급락",
           "link": "https://www.newsis.com/view/NISX20261204_0003896347"
         }
-      ]
+      ],
+      "en": {
+        "title": "KOSPI Plunges 5% on Report of OpenAI Revenue Slowdown, Sidecars Triggered in Both Markets",
+        "points": [
+          "Report says OpenAI annualized revenue stalled at $50 billion",
+          "KOSPI closes down 5.01% at 5,241.55",
+          "Sell-side sidecars triggered on KOSPI and KOSDAQ"
+        ],
+        "body": [
+          "On the 4th, the KOSPI plunged more than 5% on a report of slowing revenue growth at OpenAI. According to Chosun Biz, the KOSPI closed at 5,241.55, down 276.72 points (5.01%) from the previous trading day, and sell-side sidecars (a suspension of the effect of program-trading sell orders) were triggered in both the KOSPI and KOSDAQ markets. The trigger was a report on OpenAI's revenue that the Wall Street Journal (WSJ) published on the 3rd (local time), citing people familiar with the matter.",
+          "Here is how the outlets summarized the report. Newsis (뉴시스) reported that OpenAI's annualized revenue at the end of November was $50 billion and is 20% below its internal target, and AI Times wrote that the figure has effectively stayed in place for a second month. iNews24 reported that growth has stalled over the past two months and is falling short of the fourth-quarter internal target. As the cause, Chosun Biz and Newsis pointed to the weak performance of the latest model, GPT-6.2, while AI Times reported that market reaction to GPT-6.2 fell short of expectations and that the recent funding target was also reduced. Chosun Biz added that OpenAI, which is pursuing an initial public offering (IPO) next year, faces a growing financial burden amid intensifying competition with rival Anthropic.",
+          "The market's course reversed sharply during the session. IT Chosun reported that the KOSPI rose 3% early in the session to top the 5,600 level before turning sharply lower, and Digital Daily (디지털데일리) explained that at one point in the morning it topped the 5,680 level, on the verge of breaking 5,700. Reports differed on the number of consecutive gaining days. Chosun Biz and EBN wrote that a six-session winning streak ended, while IT Chosun and Sisa Journal e (시사저널e) reported that it was the first down close in seven sessions.",
+          "Flows and background were also reported. Sisa Journal e summarized that foreign investors turned to net selling of 957.9 billion won, and EBN wrote that individuals and foreigners sold together. Industry News (인더스트리뉴스) and IT Chosun saw profit-taking after the recent run-up as deepening the drop. Digital Daily reported that uncertainty over the Nvidia chief executive's future added to the pressure, and Newsis reported that controversy surrounding Nvidia CEO Jensen Huang weighed on investor sentiment and that U.S. stock index futures and major Asian markets were also weak. Sisa Journal e reported panic selling in semiconductor and robotics stocks.",
+          "Glossary: A sidecar is a device that suspends the effect of program-trading orders for a set time when futures prices swing sharply, to reduce the shock to the market. Annualized revenue is the revenue of a given period converted to a one-year basis."
+        ]
+      }
     },
     {
       "id": "h20261204-aaec130d5500",
@@ -273,7 +304,22 @@
           "title": "SKT, 사업총괄 신설해 통신·AI 동반성장 가속…40대 임원 6명 발탁",
           "link": "https://www.ebn.co.kr/news/articleView.html?idxno=1733868"
         }
-      ]
+      ],
+      "en": {
+        "title": "KT Cuts Management Executives and Junior Executives by 25%, Expands AX Business Units",
+        "points": [
+          "Management executives and junior executives cut 25%",
+          "AX business units expanded, next-generation IT unit created",
+          "No new junior executive promotions, performance-based picks"
+        ],
+        "body": [
+          "KT carried out its 2027 reorganization and executive reshuffle on the 4th. According to Korea NGO News (한국NGO신문) and Digital Daily (디지털데일리), KT made 2027 a year of rebound and leap, putting forward a generational change centered on young leaders and execution-focused organizational innovation. The core point several outlets reported in common is that the number of management executives and junior executives (sangmu-bo) was cut by about 25% from the previous year.",
+          "Changes in how people are promoted were also reported. IT Chosun reported that KT eliminated new promotions to junior executive and instead expanded promotions of existing junior executives to executive, with a policy of picking talent on performance and expertise rather than a promotion system based on rank and years of service. iNews24 wrote that KT has begun a phased overhaul of the junior executive rank system. EBN explained that a shake-up was carried out across the organization ahead of the second year under CEO Park Yoon-young.",
+          "Artificial intelligence transformation (AX) is at the center of the reorganization. Chosun Biz reported that KT is splitting the AX business into platform and solution units and creating dedicated next-generation IT and network units, and Blotter (블로터) reported that KT is expanding the AX business units while creating a dedicated next-generation IT unit. iNews24 explained that expanding the AX business units will speed up its push into the business-to-business (B2B) market, and that support departments such as strategy, finance, talent and public relations will be merged to raise efficiency. Industry News (인더스트리뉴스) reported that management planning and management support divisions will be created, so the outlets' accounts of the changes to support organizations differ.",
+          "Personnel moves are also continuing across the telecom industry. According to EBN, SK Telecom unveiled a 2027 reorganization that abolishes its existing two in-house company (CIC) structure and reorganizes it into a business headquarters structure, and it promoted six of its nine new executives from their 40s.",
+          "Glossary: AX means AI transformation, the work of a company adopting AI across its operations and business to change how it works and its business structure."
+        ]
+      }
     },
     {
       "id": "h20261204-9cb88623968c",
@@ -328,7 +374,21 @@
           "title": "와이즈넛, 숙련자 노하우 담은 '철강 AI 에이전트' 현장 실증",
           "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=720528"
         }
-      ]
+      ],
+      "en": {
+        "title": "Wisenut Demonstrates Steel AI Agent at 5 Processes of Dongkuk Steel",
+        "points": [
+          "Steel-process AI agent demonstrated on site",
+          "97.1% classification accuracy in national accredited test",
+          "Answers based on veterans' know-how and equipment data"
+        ],
+        "body": [
+          "Wisenut developed an AI agent specialized for steel manufacturing processes and demonstrated it at a Dongkuk Steel plant. Wisenut announced this on the 4th and said it recorded 97.1% accuracy in a nationally accredited test. Datanet (데이터넷) and iNews24 reported that the result comes from a project supported by the Ministry of Trade, Industry and Resources and the Korea Evaluation Institute of Industrial Technology (KEIT).",
+          "Several outlets described how the agent works in similar terms. When a plant worker asks a question, it finds veterans' know-how and equipment data and guides the work method with supporting evidence. VentureSquare (벤처스퀘어) reported that real-time equipment data is used for this, and Digital Today (디지털투데이) introduced Wisenut as a company specializing in domain-specific AI agents.",
+          "The scope of the demonstration and the wording of the figure differed slightly by outlet. iNews24 and VentureSquare reported that it was demonstrated at five Dongkuk Steel processes. On the 97.1% figure, Datanet wrote that it is the accuracy in classifying question intent, data type and related process, IT Chosun wrote that it is query classification accuracy, and Digital Daily (디지털데일리) wrote that it is accuracy in identifying question intent. VentureSquare said the test is a KOLAS nationally accredited test.",
+          "Glossary: Domain-specific AI means AI built around the data and terminology of a particular industry. An AI agent is an AI program that understands a user's request and finds the necessary information to carry out a task or provide guidance."
+        ]
+      }
     },
     {
       "id": "h20261204-4118b946bbaf",
@@ -377,7 +437,21 @@
           "title": "딥엑스, 국내 NPU 기업 최초 '200만불 수출의 탑'",
           "link": "https://www.thelec.kr/news/articleView.html?idxno=66371"
         }
-      ]
+      ],
+      "en": {
+        "title": "DEEPX Becomes First Korean NPU Company to Win $2 Million Export Tower",
+        "points": [
+          "First domestic NPU specialist to win $2 million Export Tower",
+          "Exports of about $2.33 million, roughly 6 times the previous year",
+          "Honored at the 63rd Trade Day ceremony"
+        ],
+        "body": [
+          "AI chip design company DEEPX received the $2 million Export Tower award, the first among Korean neural processing unit (NPU) specialists. According to Helloti (헬로티) and iNews24, DEEPX said it received the award on the 4th at the 63rd Trade Day ceremony held at COEX in Seoul.",
+          "Export results were tallied from July last year to June this year. Chosun Biz and VentureSquare (벤처스퀘어) reported that exports in this period were about $2.33 million. Reports differ on the size of the increase. Chosun Biz wrote in its headline that exports grew sixfold, and VentureSquare reported that the figure is close to six times the previous tally period. The Elec (디일렉) reported that exports rose 500% just over a year after mass production began.",
+          "The company was also described differently by outlet. Helloti introduced DEEPX as an ultra-low-power AI chip company, and iNews24 described it as a fabless company that only designs chips. VentureSquare mentioned AI chips based on Samsung Electronics' foundry 5-nanometer process and put in its headline the move from mass production to exports.",
+          "Glossary: An NPU (neural processing unit) is a chip designed to process AI neural network computations quickly and with little power. A fabless company is one that specializes only in chip design, without a factory."
+        ]
+      }
     },
     {
       "id": "b20261204",
@@ -544,7 +618,23 @@
           "link": "https://biz.chosun.com/it-science/ict/2026/12/04/CXGKOFCFJ5ACVGQQEWYVSKK7SI"
         }
       ],
-      "auto": true
+      "auto": true,
+      "en": {
+        "title": "Dec. 4 AI Briefing: KOSPI Plunges 5% on Report of OpenAI Revenue Slowdown",
+        "points": [
+          "A day when the OpenAI revenue stall report shook the market",
+          "KT and Hancom both focus on AI transformation, in organization and platform",
+          "DEEPX and Wisenut show on-site results for homegrown AI technology"
+        ],
+        "body": [
+          "A report of slowing revenue growth at OpenAI shook the Korean stock market on the 4th. According to Chosun Biz, the KOSPI closed down 5.01% at 5,241.55, and sell-side sidecars were triggered on the KOSPI and KOSDAQ. Newsis (뉴시스) cited the WSJ report in saying OpenAI's annualized revenue at the end of November was $50 billion, 20% below its internal target.",
+          "KT announced its 2027 reorganization and executive reshuffle. According to several outlets, it cut the number of management executives and junior executives by about 25% from the previous year and expanded its AX business units. Chosun Biz reported that KT is splitting the AX business into platform and solution units and creating dedicated next-generation IT and network units.",
+          "Hancom said it will launch in beta in the United States on the 15th Nomadian, a platform that builds a team from role-specific AI employees. It will release one short-form video a day from the 10th to the 14th introducing five AI employees. Digital Daily (디지털데일리) reported that it targets U.S. small businesses and founders.",
+          "Wisenut said it demonstrated an AI agent specialized for steel manufacturing processes at a Dongkuk Steel plant. It was reported to have recorded 97.1% accuracy in a nationally accredited test, and iNews24 and VentureSquare (벤처스퀘어) reported that it was demonstrated at five processes.",
+          "DEEPX received the $2 million Export Tower on the 4th at the 63rd Trade Day ceremony, the first among Korean NPU specialists. Chosun Biz and VentureSquare reported that exports were about $2.33 million.",
+          "Boryung said it will adopt the platform of U.S. AI company Cheiron across the company and also make an equity investment. Kakao released two Kanana-2 audio encoders for Korean speech recognition as open source on Hugging Face."
+        ]
+      }
     },
     {
       "id": "s20261204-1e2f4a2ecdb3",
@@ -601,7 +691,22 @@
           "link": "https://www.ddaily.co.kr/page/view/2026120114071824056"
         }
       ],
-      "auto": true
+      "auto": true,
+      "en": {
+        "title": "KISA Drill: AI Agents Find 2.1 Times More Vulnerabilities Per Company",
+        "points": [
+          "AI agent penetration test piloted",
+          "2.1 times the vulnerabilities per company of manual checks",
+          "KISA and Ministry of Science and ICT second-half drill"
+        ],
+        "body": [
+          "In the second-half 2026 cyber crisis response drill that the Korea Internet & Security Agency (KISA) ran with the Ministry of Science and ICT, penetration testing using AI agents found more vulnerabilities than conventional manual checks. Techworld News and Chosun Biz reported that KISA announced the result on the 3rd.",
+          "The figure is 2.1 times per company on average. Techworld News reported that the pilot found on average 2.1 times more vulnerabilities per company than conventional manual checks by white-hat hackers, and Chosun Biz also explained that it is the result of a comparison with white hackers' conventional manual checks. Digital Daily (디지털데일리) said the number of vulnerabilities found per company increased.",
+          "Datanet (데이터넷) saw the result as going beyond a simple speedup in checking. Because the agents generated attack scenarios for each company at scale and carried out actual intrusions, it explained, AI agents are changing how security checks and attack verification are done.",
+          "KISA also made AI security remarks the same week. According to Tech M (테크M), at an event on the 1st KISA said it has expanded the scope of its zero trust policy so that security policy also applies when AI agents call external tools or delegate authority among agents. Digital Daily reported that Ryu Jae-cheol, acting head of KISA, cited AI control as the direction of next-generation security the same day.",
+          "Glossary: Penetration testing is a check in which an authorized security expert attacks a system like a real attacker to find vulnerabilities. Zero trust is a security principle of trusting nothing, not even the internal network, and verifying every access."
+        ]
+      }
     },
     {
       "id": "h20261203-73ad1dc8ef82",
