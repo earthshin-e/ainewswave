@@ -119,13 +119,13 @@ ${digestOf.has(st.id) ? '<meta name="robots" content="noindex,follow">\n' : ''}$
 }
 
 // 얇은 정리 기사 합치기(2026-10-26): 정리 기사 본문이 중앙값 256자라 구글이 "발견됨, 색인 안 됨"으로 미룹니다.
-// 본문 THIN_MAX 자 미만인 자동 정리 기사는 같은 날 글끼리 날짜별 모음 페이지(/recap/d<날짜>.html)로 묶어 색인 대상으로 삼고,
+// 본문 THIN_MAX 자 미만인 정리 기사는(2026-12-04부터 기자 기사도 같은 기준, 영문판 개별 페이지도 함께 noindex) 같은 날 글끼리 날짜별 모음 페이지(/recap/d<날짜>.html)로 묶어 색인 대상으로 삼고,
 // 개별 페이지는 noindex,follow 로 두며 사이트맵과 피드에서 뺍니다(모음 페이지가 내용을 모두 담고 개별 페이지로 링크합니다).
 const THIN_MAX = 500;
 const bodyLen = (s) => s.body.join('').replace(/\s/g, '').length;
 const ymd = (iso) => { const d = new Date(new Date(iso).getTime() + 9 * 3600000); return `${d.getUTCFullYear()}${String(d.getUTCMonth() + 1).padStart(2, '0')}${String(d.getUTCDate()).padStart(2, '0')}`; };
 const ymdLabel = (k) => `${Number(k.slice(4, 6))}월 ${Number(k.slice(6, 8))}일`;
-const isThin = (s) => s.type !== 'briefing' && !s.author && bodyLen(s) < THIN_MAX;
+const isThin = (s) => s.type !== 'briefing' && bodyLen(s) < THIN_MAX;
 const digestGroups = new Map();
 for (const s of stories) if (isThin(s)) { const k = ymd(s.published); if (!digestGroups.has(k)) digestGroups.set(k, []); digestGroups.get(k).push(s); }
 for (const [k, l] of [...digestGroups]) if (l.length < 2) digestGroups.delete(k);
@@ -418,7 +418,7 @@ for (const st of enStories) {
   const e = st.en, url = `${SITE}/en/recap/${st.id}.html`;
   const ld = { '@context': 'https://schema.org', '@type': 'NewsArticle', headline: e.title, inLanguage: 'en', datePublished: st.published, description: (e.points || []).join('. ').slice(0, 150), mainEntityOfPage: url,
     author: { '@type': 'Organization', name: 'AI NewsWave', url: SITE }, publisher: { '@type': 'Organization', name: 'AI NewsWave', logo: { '@type': 'ImageObject', url: `${SITE}/icon512.png` } } };
-  await writeFile(path.join(erdir, `${st.id}.html`), enHead(`${e.title} | AI NewsWave`, (e.points || []).join('. ').slice(0, 150), url, `${SITE}/recap/${st.id}.html`, `<script type="application/ld+json">${JSON.stringify(ld).replace(/</g, '\\u003c')}</script>`) + `<main class="wrap">
+  await writeFile(path.join(erdir, `${st.id}.html`), enHead(`${e.title} | AI NewsWave`, (e.points || []).join('. ').slice(0, 150), url, `${SITE}/recap/${st.id}.html`, `${digestOf.has(st.id) ? '<meta name="robots" content="noindex,follow">\n' : ''}<script type="application/ld+json">${JSON.stringify(ld).replace(/</g, '\\u003c')}</script>`) + `<main class="wrap">
   <article>
     <p class="meta">${st.type === 'briefing' ? 'AI Briefing' : 'Korea AI News'}</p>
     <h1>${esc(e.title)}</h1>
@@ -456,7 +456,7 @@ await writeFile(path.join(edir, 'feed.xml'), `<?xml version="1.0" encoding="UTF-
   <link>${SITE}/en/</link>
   <description>Daily briefings and news recaps on the Korean AI industry, compiled from Korean media reports.</description>
   <language>en</language>
-${enStories.slice(0, 500).map((s) => `  <item>
+${enStories.filter((s) => !digestOf.has(s.id)).slice(0, 500).map((s) => `  <item>
     <title>${acdata(s.en.title)}</title>
     <link>${SITE}/en/recap/${s.id}.html</link>
     <guid isPermaLink="true">${SITE}/en/recap/${s.id}.html</guid>
@@ -530,7 +530,7 @@ const urls = [
   ...kwSorted.map(([k]) => ({ loc: `${SITE}/recap/kw/${encodeURI(kwFile(k))}`, lastmod: now, freq: 'daily', pri: '0.7' })),
   ...['about', 'privacy', 'contact'].map((p) => ({ loc: `${SITE}/${p}.html`, freq: 'monthly', pri: '0.3' })),
   { loc: `${SITE}/en/`, lastmod: now, freq: 'daily', pri: '0.8' },
-  ...enStories.map((s) => ({ loc: `${SITE}/en/recap/${s.id}.html`, lastmod: s.published, freq: 'never', pri: '0.7' })),
+  ...enStories.filter((s) => !digestOf.has(s.id)).map((s) => ({ loc: `${SITE}/en/recap/${s.id}.html`, lastmod: s.published, freq: 'never', pri: '0.7' })),
   ...digestKeys.map((k) => ({ loc: `${SITE}/recap/${digestFile(k)}`, lastmod: digestGroups.get(k).map((s) => s.published).sort().pop(), freq: 'daily', pri: '0.8' })),
   ...stories.filter((s) => !digestOf.has(s.id)).map((s) => ({ loc: `${SITE}/recap/${s.id}.html`, lastmod: s.published, freq: 'never', pri: s.type === 'briefing' ? '0.8' : '0.7' })),
 ];
