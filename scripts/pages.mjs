@@ -53,7 +53,7 @@ function page(st, others, nav) {
     dateModified: st.published,
     description: desc,
     mainEntityOfPage: url,
-    author: st.author ? { '@type': 'Person', name: st.author, url: `${SITE}/recap/author/${authorFile(st.author)}` } : { '@type': 'Organization', name: 'AI 뉴스웨이브', url: SITE },
+    author: { '@type': 'Organization', name: 'AI 뉴스웨이브', url: SITE },
     publisher: { '@type': 'Organization', name: 'AI 뉴스웨이브', logo: { '@type': 'ImageObject', url: `${SITE}/icon512.png` } },
     image: `${SITE}/og.png`,
   };
@@ -94,13 +94,13 @@ ${digestOf.has(st.id) ? '<meta name="robots" content="noindex,follow">\n' : ''}$
     <p class="meta">${st.type === 'briefing' ? 'AI 브리핑' : `<a href="${topicFile(st.category)}">${esc(st.category)}</a>`}</p>
     <h1>${esc(st.title)}</h1>
     ${digestOf.has(st.id) ? `<p class="meta">이 글은 <a href="${digestFile(digestOf.get(st.id))}">${ymdLabel(digestOf.get(st.id))} AI 정리 모음</a>에도 실려 있습니다.</p>` : ''}
-    <p class="meta">${st.author ? `글 <a href="author/${authorFile(st.author)}">${esc(st.author)}</a>` : 'AI 뉴스웨이브'} | ${kstDate(st.published)} | ${st.sources.length}개 매체 보도 종합</p>
+    <p class="meta">AI 뉴스웨이브 | AI 작성 | ${kstDate(st.published)} | ${st.sources.length}개 매체 보도 종합</p>
     ${st.points && st.points.length ? `<h2>핵심 요약</h2>\n    <ul>${st.points.map((p) => `<li>${esc(p)}</li>`).join('')}</ul>` : ''}
     <h2>본문</h2>
     ${st.body.map(bodyP).join('\n    ')}
     <h2>출처</h2>
     <details class="srcs"${st.sources.length <= 3 ? ' open' : ''}><summary>출처 ${st.sources.length}곳${st.sources.length <= 3 ? '' : ' 펼치기'}</summary><ul>${st.sources.map((x) => `<li><strong>${esc(x.name)}</strong> <a href="${esc(x.link)}" rel="noopener nofollow" target="_blank">${esc(x.title)}</a></li>`).join('')}</ul></details>
-    <p class="meta">이 글은 위 매체들의 보도에서 확인된 사실을 AI 뉴스웨이브가 새로 정리한 것입니다. 자세한 내용은 각 언론사 원문을 확인하세요.</p>
+    <p class="meta">이 글은 위 매체들의 보도에서 확인된 사실을 바탕으로 AI가 작성했고, 발행 뒤에도 검토와 근거 점검을 거칩니다. 자세한 내용은 각 언론사 원문을 확인하세요.</p>
   </article>
   <p class="share"><button type="button" class="sharebtn" data-t="${esc(st.title)}">공유하기</button><a href="/recap/feed.xml">RSS로 구독</a></p>
   ${(storyKw.get(st.id) || []).filter((k) => kwStories.has(k)).length ? `<h2>관련 키워드</h2>
@@ -247,7 +247,7 @@ for (const [k, list] of kwSorted) {
     canon: `kw/${encodeURI(kwFile(k))}`,
     main: `  <h1>${esc(k)} AI 뉴스 총정리</h1>
   <p>${esc(k)} 관련 소식을 여러 매체 보도에서 확인된 사실만 모아 새로 쓴 정리 기사 ${l.length}건입니다(${first}부터 ${last}까지). 글마다 근거가 된 언론사 기사를 밝힙니다.</p>
-  <ul class="cards">${l.map((x) => `<li><a href="../${esc(x.id)}.html">${esc(x.title)}</a>${x.points && x.points[0] ? `<br><span class="sum">${esc(x.points.join(', '))}</span>` : ''}<br><span class="meta">${x.type === 'briefing' ? 'AI 브리핑 | ' : x.author ? `글 <a href="../author/${authorFile(x.author)}">${esc(x.author)}</a> | ` : ''}${kstDate(x.published)} | ${x.sources.length}개 매체</span></li>`).join('')}</ul>
+  <ul class="cards">${l.map((x) => `<li><a href="../${esc(x.id)}.html">${esc(x.title)}</a>${x.points && x.points[0] ? `<br><span class="sum">${esc(x.points.join(', '))}</span>` : ''}<br><span class="meta">${x.type === 'briefing' ? 'AI 브리핑 | ' : ''}${kstDate(x.published)} | ${x.sources.length}개 매체</span></li>`).join('')}</ul>
   <h2>다른 키워드</h2>
   ${kwNav(k).replaceAll('KWBASE', '')}
   <p><a href="../">정리 기사 전체 보기</a></p>`,
@@ -260,27 +260,9 @@ const authors = [...new Set(stories.filter((x) => x.author).map((x) => x.author)
 const auDir = path.join(dir, 'author');
 await mkdir(auDir, { recursive: true });
 for (const f of await readdir(auDir)) if (!authors.some((n) => authorFile(n) === f)) await unlink(path.join(auDir, f));
-for (const n of authors) {
-  const l = sorted.filter((x) => x.author === n);
-  const ld = { '@context': 'https://schema.org', '@type': 'ProfilePage', mainEntity: { '@type': 'Person', name: n, jobTitle: '기자', ...(AUTHORS[n] ? { description: AUTHORS[n].bio, knowsAbout: AUTHORS[n].beat } : {}), worksFor: { '@type': 'Organization', name: 'AI 뉴스웨이브', url: SITE } } };
-  const html = listPage({
-    title: `${n} 기자`,
-    desc: `AI 뉴스웨이브 ${n} 기자${AUTHORS[n] ? `(${AUTHORS[n].beat})` : ''}의 기사 ${l.length}건 모음입니다.`,
-    canon: `author/${authorFile(n)}`,
-    main: `  <script type="application/ld+json">${JSON.stringify(ld).replace(/</g, '\\u003c')}</script>
-  <p class="meta">AI 뉴스웨이브 기자${AUTHORS[n] ? ` | ${esc(AUTHORS[n].beat)}` : ''}</p>
-  <h1>${esc(n)}</h1>
-  ${AUTHORS[n] ? `<p>${esc(AUTHORS[n].bio)}</p>` : ''}
-  <p>${esc(n)} 기자가 담당한 기사 ${l.length}건입니다. 여러 매체 보도에서 확인된 사실을 바탕으로 AI 작성 도구가 쓰고 먼저 발행한 뒤 기자가 검토합니다. 글마다 근거가 된 언론사 기사를 밝힙니다.</p>
-  <ul class="cards">${l.map((x) => `<li><a href="../${esc(x.id)}.html">${esc(x.title)}</a>${x.points && x.points.length ? `<br><span class="sum">${esc(x.points.join(', '))}</span>` : ''}<br><span class="meta">${kstDate(x.published)} | ${x.sources.length}개 매체</span></li>`).join('')}</ul>
-  <h2>다른 기자</h2>
-  <p class="topics">${authors.filter((o) => o !== n).map((o) => `<a href="${authorFile(o)}">${esc(o)}</a>`).join('')}</p>
-  <p><a href="../">정리 기사 전체 보기</a></p>`,
-  }).replaceAll('href="../icon.svg"', 'href="/icon.svg"').replaceAll('src="../icon.svg"', 'src="/icon.svg"').replace('href="../page.css"', 'href="/page.css"')
-    .replace('<a class="brand" href="../">', '<a class="brand" href="/">').replace('<footer class="wrap foot"><a href="../">홈</a><a href="./">정리 기사</a><a href="../about.html">', '<footer class="wrap foot"><a href="/">홈</a><a href="/recap/">정리 기사</a><a href="/about.html">')
-    .replace('<a href="../privacy.html">', '<a href="/privacy.html">').replace('<a href="../contact.html">', '<a href="/contact.html">');
-  await writeFile(path.join(auDir, authorFile(n)), html);
-}
+// 2026-12-04: 가상 기자 표기를 없앴습니다. 예전 기자 페이지 주소는 색인 제외 이동 안내로 남겨 404 를 막습니다.
+const authorStub = (to, lang) => `<!doctype html><html lang="${lang}"><head><meta charset="utf-8"><title>AI ${lang === 'ko' ? '뉴스웨이브' : 'NewsWave'}</title><link rel="canonical" href="${to}"><meta http-equiv="refresh" content="0; url=${to}"><meta name="robots" content="noindex"></head><body><a href="${to}">${to}</a></body></html>\n`;
+for (const n of authors) await writeFile(path.join(auDir, authorFile(n)), authorStub(`${SITE}/recap/`, 'ko'));
 
 // 예전 주소(/s/)로 들어온 방문자와 검색엔진을 새 주소(/recap/)로 보냅니다.
 const old = path.join(pub, 's');
@@ -435,17 +417,17 @@ const enFoot = `<footer class="wrap foot"><a href="/en/">Home</a><a href="/en/ab
 for (const st of enStories) {
   const e = st.en, url = `${SITE}/en/recap/${st.id}.html`;
   const ld = { '@context': 'https://schema.org', '@type': 'NewsArticle', headline: e.title, inLanguage: 'en', datePublished: st.published, description: (e.points || []).join('. ').slice(0, 150), mainEntityOfPage: url,
-    author: st.author ? { '@type': 'Person', name: st.author, url: `${SITE}/en/author/${authorFile(st.author)}` } : { '@type': 'Organization', name: 'AI NewsWave', url: SITE }, publisher: { '@type': 'Organization', name: 'AI NewsWave', logo: { '@type': 'ImageObject', url: `${SITE}/icon512.png` } } };
+    author: { '@type': 'Organization', name: 'AI NewsWave', url: SITE }, publisher: { '@type': 'Organization', name: 'AI NewsWave', logo: { '@type': 'ImageObject', url: `${SITE}/icon512.png` } } };
   await writeFile(path.join(erdir, `${st.id}.html`), enHead(`${e.title} | AI NewsWave`, (e.points || []).join('. ').slice(0, 150), url, `${SITE}/recap/${st.id}.html`, `<script type="application/ld+json">${JSON.stringify(ld).replace(/</g, '\\u003c')}</script>`) + `<main class="wrap">
   <article>
     <p class="meta">${st.type === 'briefing' ? 'AI Briefing' : 'Korea AI News'}</p>
     <h1>${esc(e.title)}</h1>
-    <p class="meta">${st.author ? `By <a href="/en/author/${authorFile(st.author)}">${esc(st.author)}</a>` : 'AI NewsWave'} | ${enDate(st.published)} | Based on ${st.sources.length} Korean news reports</p>
+    <p class="meta">AI NewsWave | Written by AI | ${enDate(st.published)} | Based on ${st.sources.length} Korean news reports</p>
     ${e.points && e.points.length ? `<h2>Key points</h2>\n    <ul>${e.points.map((p) => `<li>${esc(p)}</li>`).join('')}</ul>` : ''}
     ${e.body.map(bodyP).join('\n    ')}
     <h2>Sources (in Korean)</h2>
     <ul>${st.sources.map((s) => `<li><a href="${esc(s.link)}" rel="noopener" target="_blank">${esc(s.name)}</a></li>`).join('')}</ul>
-    <p class="meta">${st.author ? `Drafted with AI writing tools and published first; ${esc(st.author)} reviews it after publication.` : 'Compiled by AI NewsWave from facts confirmed across the Korean reports above.'} Translated from the <a href="/recap/${esc(st.id)}.html">Korean version</a>.</p>
+    <p class="meta">Written by AI from facts confirmed across the Korean reports above, and checked and reviewed after publication. Translated from the <a href="/recap/${esc(st.id)}.html">Korean version</a>.</p>
   </article>
 </main>
 ` + enFoot);
@@ -455,7 +437,7 @@ const enBrief = enStories.find((s) => s.type === 'briefing');
 const enReporter = enStories.filter((s) => s.author).slice(0, 6);
 const enRecap = enStories.filter((s) => s.type !== 'briefing' && !s.author).slice(0, 12);
 const enDay = (iso) => new Date(iso).toLocaleDateString('en-US', { timeZone: 'Asia/Seoul', month: 'long', day: 'numeric', year: 'numeric' });
-const enItem = (s) => `<li><a href="recap/${esc(s.id)}.html">${esc(s.en.title)}</a>${s.en.points && s.en.points[0] ? `<br><span class="sum">${esc(s.en.points[0])}</span>` : ''}<br><span class="meta">${s.author ? `By <a href="author/${authorFile(s.author)}">${esc(s.author)}</a> | ` : ''}${enDate(s.published)}</span></li>`;
+const enItem = (s) => `<li><a href="recap/${esc(s.id)}.html">${esc(s.en.title)}</a>${s.en.points && s.en.points[0] ? `<br><span class="sum">${esc(s.en.points[0])}</span>` : ''}<br><span class="meta">${enDate(s.published)}</span></li>`;
 const enAll = (() => { const m = new Map(); for (const s of enStories) { const k = enDay(s.published); if (!m.has(k)) m.set(k, []); m.get(k).push(s); } return [...m.entries()]; })();
 await writeFile(path.join(edir, 'index.html'), enHead('AI NewsWave: Korea AI news in English', 'Daily briefings and news recaps on the Korean AI industry, compiled from Korean media reports.', `${SITE}/en/`, `${SITE}/`, '<link rel="alternate" type="application/rss+xml" title="AI NewsWave (English)" href="/en/feed.xml">') + `<main class="wrap">
   <h1>Korea AI news, in English</h1>
@@ -487,7 +469,7 @@ ${enStories.slice(0, 500).map((s) => `  <item>
 await writeFile(path.join(edir, 'about.html'), enHead('About | AI NewsWave', 'About AI NewsWave', `${SITE}/en/about.html`, `${SITE}/about.html`) + `<main class="wrap">
   <h1>About AI NewsWave</h1>
   <p>AI NewsWave is a Korean AI news service. We collect AI-related headlines from Korean media and publish our own recaps that combine facts confirmed across several outlets, with links to every original report.</p>
-  <p>Articles with a reporter's byline are drafted with AI writing tools, published first, and reviewed by that reporter after publication. Unsigned recaps and briefings are generated automatically and checked sentence by sentence against their sources every day.</p>
+  <p>All articles on AI NewsWave are written by AI from facts confirmed across the Korean reports linked in each article. They are reviewed after publication and checked sentence by sentence against their sources.</p>
   <p>We do not translate or republish Korean media articles. English pages contain only text we wrote ourselves.</p>
   <p>Contact: appealrequested@gmail.com</p>
 </main>
@@ -496,18 +478,7 @@ const enAuthors = [...new Set(enStories.filter((x) => x.author).map((x) => x.aut
 const eaDir = path.join(edir, 'author');
 await mkdir(eaDir, { recursive: true });
 for (const f of await readdir(eaDir)) if (!enAuthors.some((n) => authorFile(n) === f)) await unlink(path.join(eaDir, f));
-for (const n of enAuthors) {
-  const l = enStories.filter((x) => x.author === n);
-  const ld = { '@context': 'https://schema.org', '@type': 'ProfilePage', mainEntity: { '@type': 'Person', name: n, jobTitle: 'Reporter', ...(AUTHORS[n] ? { description: AUTHORS[n].bioEn, knowsAbout: AUTHORS[n].beatEn } : {}), worksFor: { '@type': 'Organization', name: 'AI NewsWave', url: SITE } } };
-  await writeFile(path.join(eaDir, authorFile(n)), enHead(`${n} | AI NewsWave`, `Articles by ${n}, reporter at AI NewsWave${AUTHORS[n] ? ` covering ${AUTHORS[n].beatEn.toLowerCase()}` : ''}.`, `${SITE}/en/author/${authorFile(n)}`, `${SITE}/recap/author/${authorFile(n)}`, `<script type="application/ld+json">${JSON.stringify(ld).replace(/</g, '\\u003c')}</script>`) + `<main class="wrap">
-  <p class="meta">Reporter, AI NewsWave${AUTHORS[n] ? ` | ${esc(AUTHORS[n].beatEn)}` : ''}</p>
-  <h1>${esc(n)}</h1>
-  ${AUTHORS[n] ? `<p>${esc(AUTHORS[n].bioEn)}</p>` : ''}
-  <p>${l.length} articles by ${esc(n)}. Drafted with AI writing tools from facts confirmed in Korean media reports, published first, and reviewed by the reporter after publication.</p>
-  <ul class="cards">${l.map((x) => `<li><a href="/en/recap/${esc(x.id)}.html">${esc(x.en.title)}</a>${x.en.points && x.en.points[0] ? `<br><span class="sum">${esc(x.en.points[0])}</span>` : ''}<br><span class="meta">${enDate(x.published)}</span></li>`).join('')}</ul>
-</main>
-` + enFoot);
-}
+for (const n of enAuthors) await writeFile(path.join(eaDir, authorFile(n)), authorStub(`${SITE}/en/`, 'en'));
 
 // 메인 화면 미리 그리기(2026-10-16): 기사 목록은 app.js 가 나중에 그려서 검색 로봇과 애드센스 심사에는 빈 화면처럼 보입니다.
 // 최신 브리핑과 정리 기사를 index.html 원본에 글자로 넣어 두고, 방문자에게도 같은 칸으로 보여 줍니다.
@@ -557,8 +528,6 @@ const urls = [
   { loc: `${SITE}/recap/`, lastmod: now, freq: 'daily', pri: '0.9' },
   ...plainCats.map((c) => ({ loc: `${SITE}/recap/${topicFile(c)}`, lastmod: now, freq: 'daily', pri: '0.6' })),
   ...kwSorted.map(([k]) => ({ loc: `${SITE}/recap/kw/${encodeURI(kwFile(k))}`, lastmod: now, freq: 'daily', pri: '0.7' })),
-  ...authors.map((n) => ({ loc: `${SITE}/recap/author/${authorFile(n)}`, lastmod: now, freq: 'daily', pri: '0.6' })),
-  ...enAuthors.map((n) => ({ loc: `${SITE}/en/author/${authorFile(n)}`, lastmod: now, freq: 'daily', pri: '0.5' })),
   ...['about', 'privacy', 'contact'].map((p) => ({ loc: `${SITE}/${p}.html`, freq: 'monthly', pri: '0.3' })),
   { loc: `${SITE}/en/`, lastmod: now, freq: 'daily', pri: '0.8' },
   ...enStories.map((s) => ({ loc: `${SITE}/en/recap/${s.id}.html`, lastmod: s.published, freq: 'never', pri: '0.7' })),
