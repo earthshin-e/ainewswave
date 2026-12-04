@@ -793,7 +793,25 @@
           "link": "https://www.ebn.co.kr/news/articleView.html?idxno=1733850"
         }
       ],
-      "author": "Haley Yun"
+      "author": "Haley Yun",
+      "en": {
+        "title": "SK Group's 2027 Reorganization Creates AI Transformation Units at Affiliates",
+        "points": [
+          "112 new executives, stronger AI infrastructure and semiconductors",
+          "SK Telecom creates business headquarters, SK AX forms FDE unit",
+          "SK Broadband and SK Biopharmaceuticals set up dedicated AX teams"
+        ],
+        "body": [
+          "SK Group carried out its 2027 reorganization and executive reshuffle on the 3rd. According to EBN and iNews24, SK Group held a meeting of the SUPEX Council that day to share and discuss the reorganizations and executive appointments decided at each affiliate. AI Newspaper (인공지능신문) reported that SK Group made semiconductors, AI infrastructure and energy solutions the main pillars of future growth, simplifying the organizational structure of existing businesses while putting next-generation leaders forward. Digital Daily (디지털데일리) pointed to the merger of similar business units to streamline decision-making.",
+          "Reports differ on how many new executives there are. iNews24 wrote that there are 112 new executives, 27 more than last year, and that about 30% of them were born in the 1980s. Blotter (블로터) reported that newly appointed executives topped 110, up more than 30% from last year, with nearly 30% of them born in the 1980s. Digital Daily noted in its headline both the appointment of 112 new executives and the promotion of 32 people born in the 1980s.",
+          "SK hynix set four key tasks: R&D, customers, global operations and management system innovation. According to iNews24, it will open AI R&D centers in the United States, Japan and Taiwan, and set up a separate organization in the U.S. dedicated to major big tech customers. iNews24 reported the promotion of CTO Kim Jong-hwan in its headline. The company has 32 new executives, including five born in the 1980s. EBN explained that SK hynix is reorganizing around two axes, securing next-generation memory core technology and joint development with global big tech customers, to solidify its lead in the AI memory market. Chosun Biz wrote that it will set up local business headquarters and AI R&D centers at major overseas bases.",
+          "SK Telecom reorganized its two in-house companies (CICs), mobile telecom (MNO) and AI, into a business headquarters structure. Blotter reported that the CIC system is being abolished after a year and merged into one. Industry News (인더스트리뉴스) wrote that Han Myung-jin, head of the MNO CIC, was appointed to lead the business headquarters. EBN wrote that six of the nine new executives were promoted from their 40s. Reports differ on the AI data center (DC) organization. Chosun Biz reported that the AI DC business will have an independent operating structure centered on a separate specialized unit, while Tech M (테크M) wrote that the AI DC unit will remain under the CEO and work with SK Hyper. Blotter wrote that the AI DC unit will streamline decision-making with SK Hyper and that the AX promotion unit will be greatly expanded.",
+          "SK AX created a manufacturing AI specialist unit and an AX FDE (Forward Deployed Engineer) team to support customers' AX. iNews24 and Digital Today (디지털투데이) reported that it is a dedicated structure bringing together capabilities in digital twins, RX (Robot Transformation) and physical AI. Blotter wrote that the role of Chief AI Innovation Officer (CAIO) Cha Ji-won, who had led in-house AX, has expanded to customers' AX, and Digital Today reported that the AI FDE unit will sit under the CAIO. Chosun Biz reported that a dedicated Scala team will be created alongside the AI FDE. The Elec (디일렉) and EBN reported that there are three new executives.",
+          "SK Broadband created an AX Promotion Office, which oversees companywide AX strategy and roadmap, and a Business Development Office in charge of mid- to long-term growth strategy. According to Blotter, SK Broadband put forward its transformation into an AI-native service company that day. Chosun Biz reported that it reworked management and support functions in its wired and media businesses and promoted team leaders who delivered results to executive posts. Digital Today wrote in its headline that there are eight newly appointed executives.",
+          "SK Biopharmaceuticals merged its companywide growth strategy and AX promotion structure. According to Chosun Biz, Choi Yoon-jung, head of the strategy division (executive vice president) and the eldest daughter of SK Group Chairman Chey Tae-won, was promoted to head of the Strategy/AX division and also joined the SUPEX Council, the group's top consultative body. It came one year after she was named head of the strategy division, which was created last year. Digital Daily described strengthening competitiveness in radiopharmaceutical therapeutic R&D as another goal of this reorganization. iNews24 and EBN reported that SK Square reorganized to improve its ability to execute global AI and semiconductor investments, including exchanging key personnel with SK hynix and moving its U.S. investment entity to San Francisco.",
+          "Glossary: An FDE (Forward Deployed Engineer) generally refers to an engineer sent to customer sites to implement and operate products and AI technology to fit the customer's work. A CIC (Company In Company) is an organizational approach that places an independent management unit inside one company."
+        ]
+      }
     },
     {
       "id": "h20261203-b4c887c9f1fd",
@@ -868,7 +886,22 @@
           "link": "https://www.inews24.com/view/2033272"
         }
       ],
-      "author": "Ethan Chen"
+      "author": "Ethan Chen",
+      "en": {
+        "title": "Ministry of Science and ICT's 2027 Budget Set at 29.7 Trillion Won, With 9.4 Trillion Won for AI Transformation",
+        "points": [
+          "Ministry of Science and ICT budget finalized at 29.729 trillion won",
+          "9.4 trillion won for AI transformation",
+          "Government R&D at 39.4 trillion won, 4 trillion won for AI"
+        ],
+        "body": [
+          "The Ministry of Science and ICT's 2027 budget was finalized at 29.729 trillion won. According to iNews24 and EBN, the ministry said on the 3rd that its budget and fund operation plan was finalized after passing the National Assembly plenary session on the 2nd. It is the largest ever, up 24.8% from this year's supplementary budget. IT Chosun reported that the government is focusing investment on AI transformation, securing advanced science and technology, and nurturing science, technology and AI talent.",
+          "Reports use different baselines for the increase. Chosun Biz reported that it is higher than this year's supplementary budget of 23.8204 trillion won, and wrote that it grew by 81.5 billion won from the original government proposal during the Assembly's review. Digital Daily (디지털데일리) explained that it is higher than the government proposal of 29.6476 trillion won. iNews24 wrote that the amount is 5.9086 trillion won (24.8%) more than this year's supplementary budget. AI Times said a newly created Future Response Fund drove the increase, and Digital Daily explained that the government is creating an 8 trillion won Future Response Fund to secure next-generation growth engines.",
+          "The amount spent on AI is also described in different ways. IT Chosun, Digital Daily and iNews24 reported that 9.4 trillion won will go to AI transformation. EBN wrote that more than 30% of the budget will go to AI transformation, and Digital Today (디지털투데이) described about one-third of the total budget as going to the AI field. iNews24 separately reported that 12.4 trillion won will be spent on securing next-generation advanced technologies such as quantum and nuclear fusion. Digital Today said the government is accelerating efforts to secure core technologies such as top-tier global AI models, AI data centers, physical AI and next-generation semiconductors.",
+          "The government's total research and development (R&D) budget was finalized at 39.4 trillion won. EBN reported that 4 trillion won of it will go to the AI field, and Chosun Biz wrote that the total government R&D budget came close to 40 trillion won. The 9.4 trillion won for AI transformation and the 4 trillion won for AI within R&D were reported as amounts covering different scopes. How the two figures relate cannot be determined from these report summaries alone.",
+          "Glossary: A supplementary budget is a budget drawn up again to add to or change an already finalized budget in the middle of its execution because circumstances have changed. Physical AI is technology that combines AI with real machines such as robots and self-driving cars so they can perceive, judge and move in the real world."
+        ]
+      }
     },
     {
       "id": "h20261203-eedf0136433d",
@@ -944,7 +977,23 @@
           "link": "https://www.irobotnews.com/news/articleView.html?idxno=49825"
         }
       ],
-      "author": "Chloe Park"
+      "author": "Chloe Park",
+      "en": {
+        "title": "AMD and HPE Expand Cooperation From Servers to Rack-Scale AI Systems",
+        "points": [
+          "AMD and HPE expand rack-scale AI cooperation",
+          "Stronger Helios features and a rack for agentic AI",
+          "Enterprise AI infrastructure from servers to racks"
+        ],
+        "body": [
+          "AMD and Hewlett Packard Enterprise (HPE) are widening their artificial intelligence (AI) infrastructure cooperation from servers to rack-scale systems. According to Helloti (헬로티) and Techworld News, the two companies announced the expansion on the 2nd (local time), and Techworld News reported that the announcement was made in Santa Clara, California. The Elec (디일렉) wrote that the two companies will strengthen the features of AMD's AI rack system Helios and also develop a rack system for agentic AI.",
+          "Reports summarize the goal of the cooperation slightly differently. Helloti and Betanews (베타뉴스) reported that it will help cloud service providers and enterprises build large-scale AI infrastructure and modernize existing applications. Betanews explained that it will strengthen HPE's AMD Helios AI rack with new software, storage and networking features. Chosun Biz reported that HPE's networking and storage technology will be combined with Helios and that a separate server rack will be developed to handle the work of AI agents.",
+          "There is also server-side content. Digital Daily (디지털데일리) reported that the two companies are widening cooperation across enterprise AI infrastructure, from enterprise servers to large-scale rack-scale AI systems and predictive memory expansion software, and also mentioned next-generation EPYC servers in its headline. Chosun Biz reported that servers using 6th-generation EPYC will be introduced along with technology that reduces the burden on DRAM. Details beyond the 6th-generation EPYC are not confirmed in this summary.",
+          "AI Newspaper (인공지능신문) also pointed to market trends. It explained that global AI infrastructure competition is evolving beyond securing GPU-centered computing performance toward integrating CPUs, memory, networking, storage and software, and optimizing computing resources to the characteristics of AI workloads. It cited the spread of agentic AI as the backdrop to this trend. Its headline said the companies will separately optimize everything from training very large models to running agentic AI.",
+          "There are also recent developments. On Nov. 26, Digital Today (디지털투데이) reported that AMD's server CPU EPYC has raised its AI processing performance by up to 133 times in about 9 years and 5 months since its launch. On Nov. 27, Robot Newspaper (로봇신문) carried a Chinese media report that AMD and China's Kazbot are testing edge AI for humanoid robots.",
+          "Glossary: Rack scale refers to designing and supplying the whole rack, which holds servers, networking and storage, as a single system, rather than a single server. Agentic AI refers to AI that, once a person gives it a goal, makes its own plan and uses tools to carry out multi-step tasks."
+        ]
+      }
     },
     {
       "id": "h20261203-5fb1c302f9c7",
@@ -1043,7 +1092,22 @@
           "link": "https://www.thelec.kr/news/articleView.html?idxno=66104"
         }
       ],
-      "author": "Kevin Wong"
+      "author": "Kevin Wong",
+      "en": {
+        "title": "AhnLab's Dropper Team Wins Overall Title at 2026 AI Cyber Defense Competition",
+        "points": [
+          "AhnLab's Dropper team wins overall title and minister's award",
+          "260 teams and 1,040 people entered, 40 teams in the finals",
+          "Mission to design agents with domestic AI models introduced"
+        ],
+        "body": [
+          "The Dropper team, made up of AhnLab employees, won the overall title at the 2026 Artificial Intelligence (AI) Cyber Defense Competition (ACDC) hosted by the Ministry of Science and ICT. According to Chosun Biz and iNews24, AhnLab announced this on the 3rd, and Chosun Biz reported that the Dropper team received the Minister of Science and ICT's award. iNews24 and Digital Today (디지털투데이) reported that the ministry held the awards ceremony on the 2nd together with the Korea Internet & Security Agency (KISA) and the Korea Information Security Industry Association (KISIA).",
+          "Digital Today and Digital Daily (디지털데일리) gave details on the scale of the competition. A total of 260 teams and 1,040 people entered this year, and 40 teams and 160 people of them reached the finals. Digital Daily wrote that a single AhnLab team won the final. Security News (보안뉴스) described the competition as a venue to pick Korea's best AI security talent.",
+          "There is also a notable point about the format. According to IT Chosun, this year's competition introduced for the first time a mission in which participants design and build their own AI agents using a domestic homegrown AI model. EBN reported that AhnLab achieved results in the practical security tasks by combining its incident response experience with its ability to use AI agents.",
+          "There are also recent developments. AhnLab said on Dec. 1 that it launched AhnLab AI PLUS, a product family of AI-based security platforms, and is moving into an AI-centered security business in earnest. According to iNews24 and AI Times, the family consists of SecOps, an AI-based security operations platform, and Endpoint, an integrated endpoint security platform. Techworld News explained that it is a concrete product that followed AhnLab's declaration in September of a shift to an AI-native platform. Security News put in its headline that AhnLab will invest 100 billion won in AI over three years, and The Elec (디일렉) put in its headline that 19,000 security alerts are narrowed down to 17. What these two figures are based on cannot be confirmed from this summary alone.",
+          "Glossary: Incident response refers to the activity of analyzing the cause, stopping the spread of damage and recovering after a system has been breached in a cyberattack. An AI agent is an AI program that makes its own multi-step judgments and uses tools to work toward a goal a person has given it."
+        ]
+      }
     },
     {
       "id": "h20261203-3bc9100c356e",
@@ -1100,7 +1164,22 @@
           "link": "https://platum.kr/archives/300058"
         }
       ],
-      "author": "Ashley Yang"
+      "author": "Ashley Yang",
+      "en": {
+        "title": "Channel Corporation, Maker of Channel Talk, Raises 30 Billion Won From Krafton and Others",
+        "points": [
+          "30 billion won from Atinum, Krafton and Kiwoom",
+          "Cumulative funding about 81 billion won",
+          "AI agent ALF tops 50 billion won in ARR"
+        ],
+        "body": [
+          "Channel Corporation, which runs the customer AI platform Channel Talk, raised 30 billion won in investment from Atinum Investment, Krafton and Kiwoom Investment. According to Datanet (데이터넷), Digital Today (디지털투데이) and Betanews (베타뉴스), this brings its cumulative funding to about 81 billion won. Datanet reported that the chief executive is Choi Si-won.",
+          "Datanet and Betanews summarized the scope of Channel Talk's business. Channel Talk offers chat support, CRM marketing, video calls and a team messenger, as well as the AI agent ALF and the voice AI Voice ALF. VentureSquare (벤처스퀘어) put forward in its headline a direction of expanding from support AI to business AI, and Datanet reported that the company is putting weight on advancing its proactive AI agent.",
+          "Performance figures were also reported. VentureSquare said in its headline that as more customers adopt the AI agent ALF, annual recurring revenue (ARR) has topped 50 billion won. Digital Daily (디지털데일리) reported that the company received the 30 billion won investment on the strength of ALF revenue, and in its headline described a plan to expand into marketing and sales and enter the United States. Platum (플래텀) wrote in its headline that the company will target the global market with ALF in front.",
+          "However, this summary alone does not confirm how the 50 billion won ARR is calculated or the timing and scale of the U.S. entry. The stakes and corporate valuation for the three investors also do not appear in the report summaries.",
+          "Glossary: ARR (annual recurring revenue) is a metric that converts revenue that recurs in a subscription business into an annual figure. CRM is a way of managing customer information and records of touchpoints to use in marketing and support."
+        ]
+      }
     },
     {
       "id": "b20261203",
@@ -1293,7 +1372,25 @@
           "link": "https://it.chosun.com/news/articleView.html?idxno=3000000002503"
         }
       ],
-      "auto": true
+      "auto": true,
+      "en": {
+        "title": "Dec. 3 AI Briefing: SK Group's AI Reorganization and Next Year's AI Budgets",
+        "points": [
+          "SK Group affiliates create dedicated AI units",
+          "Science and ICT and Industry ministries' budgets finalized",
+          "8 big tech firms urge shift to post-quantum cryptography"
+        ],
+        "body": [
+          "SK Group carried out its 2027 reorganization and executive reshuffle on the 3rd. iNews24 reported that there are 112 new executives, 27 more than last year. SK Telecom changed its two in-house company structure of telecom and AI into a business headquarters structure, and SK AX created a manufacturing AI specialist unit and an AX FDE team. iNews24 reported that SK hynix will open AI R&D centers in the United States, Japan and Taiwan.",
+          "The Ministry of Science and ICT's 2027 budget was finalized at 29.729 trillion won. iNews24 reported that 9.4 trillion won will go to AI transformation. The Ministry of Trade, Industry and Resources budget was also finalized at 13.4281 trillion won, and Industry News (인더스트리뉴스) said in its headline that 3.709 trillion won will go to manufacturing AI transformation.",
+          "OpenAI said on the 3rd that it is linking ChatGPT's AI agent dots with eight domestic shopping and lifestyle platforms and widening access to ChatGPT Plus plans. According to Betanews (베타뉴스), the partners include Olive Young, Musinsa, NOL, Gmarket, Kurly and Yogiyo.",
+          "AMD and HPE said on the 2nd (local time) that they are expanding AI infrastructure cooperation from servers to rack-scale systems. The Elec (디일렉) reported that they will strengthen the features of AMD's AI rack system Helios and also develop a rack system for agentic AI.",
+          "Eight companies including Amazon, Anthropic, Apple, Google, Microsoft and OpenAI issued a joint statement urging faster adoption of post-quantum cryptography. Digital Daily (디지털데일리) and GeekNews reported the news. According to AI Times, the U.S. government assessed that the cryptography research results of the latest AI models are not an immediate and widespread threat, but the NSA recommended speeding up the transition.",
+          "AhnLab's Dropper team won the overall title at the 2026 AI Cyber Defense Competition hosted by the Ministry of Science and ICT. Digital Today (디지털투데이) reported that a total of 260 teams and 1,040 people entered. According to IT Chosun, this year introduced for the first time a mission to design and build AI agents with a domestic homegrown AI model.",
+          "Channel Corporation, operator of the customer AI platform Channel Talk, raised 30 billion won from Atinum Investment, Krafton and Kiwoom Investment. According to Datanet (데이터넷) and Betanews, cumulative funding is about 81 billion won.",
+          "Bespin Global will show its HelpNow agentic AI platform v4.0 at AI x Softwave 2026. Industry News reported that the event runs at COEX through the 4th. Qualcomm held a demo day in Tokyo showing edge AI technology from 15 startups in Korea, Japan and Singapore, Digital Today and IT Chosun reported."
+        ]
+      }
     },
     {
       "id": "s20261203-483fe3145aeb",
@@ -1355,7 +1452,21 @@
           "link": "https://it.chosun.com/news/articleView.html?idxno=3000000002239"
         }
       ],
-      "auto": true
+      "auto": true,
+      "en": {
+        "title": "Eight Firms Including Google, Anthropic and OpenAI Issue Joint Statement Urging Shift to Post-Quantum Cryptography",
+        "points": [
+          "8 big tech firms issue joint statement on post-quantum cryptography",
+          "Shift to NIST standards as soon as possible",
+          "Came right after Anthropic's PQC research announcement"
+        ],
+        "body": [
+          "Eight companies, including Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI and Oracle, issued a joint statement on the shift to post-quantum cryptography (PQC). According to GeekNews, the eight firms said organizations should move to the post-quantum cryptography standards of the U.S. National Institute of Standards and Technology (NIST) as soon as possible. Digital Daily (디지털데일리) reported that the companies announced that the PQC transition should be accelerated.",
+          "Reports explained the background differently. AI Newspaper (인공지능신문) wrote that as the mathematical reasoning ability of frontier AI advances rapidly, the shift to next-generation cryptography is also gaining speed. AI Times reported that the U.S. government assessed that the cryptography research results of the latest AI models are not an immediate and widespread threat to current cryptographic systems. According to the same article, the National Security Agency (NSA) said advances in AI could pose a significant threat to the cryptography that protects sensitive information and recommended speeding up the PQC transition.",
+          "There are also recent developments. Security News (보안뉴스) reported on Dec. 1 that Anthropic said on Nov. 30 (local time) that it had discovered an algorithm that can quickly break lattice-based cryptography. AI Times reported on Nov. 30 that experts assessed there is no threat for now. IT Chosun wrote that the cryptography community said alternatives should be diversified.",
+          "Glossary: Post-quantum cryptography refers to cryptography designed to be hard to break even with quantum computers. NIST is the U.S. National Institute of Standards and Technology, the body that sets cryptography standards."
+        ]
+      }
     },
     {
       "id": "s20261203-f8795dc3a7ac",
@@ -1412,7 +1523,22 @@
           "link": "https://www.industrynews.co.kr/news/articleView.html?idxno=90447"
         }
       ],
-      "auto": true
+      "auto": true,
+      "en": {
+        "title": "Industry Ministry's 2027 Budget Set at 13.4281 Trillion Won, With 3.709 Trillion Won for Manufacturing AI",
+        "points": [
+          "Industry ministry budget finalized at 13.4281 trillion won",
+          "3.709 trillion won for manufacturing AI transformation",
+          "Semiconductor special account and resource security fund created"
+        ],
+        "body": [
+          "The Ministry of Trade, Industry and Resources' 2027 budget was finalized at a record 13.4281 trillion won. According to Industry News (인더스트리뉴스), the ministry said on the 3rd that its budget and fund operation plan was finalized after passing the National Assembly plenary session on Dec. 2. It grew by 170.8 billion won from the government proposal of 13.2573 trillion won during the Assembly's review.",
+          "The increase was also reported relative to this year's original budget. Newsis (뉴시스) wrote that it is 3.9939 trillion won (42.3%) more than this year's original budget of 9.4342 trillion won, and Electric Times (전기신문) also reported a 42.3% increase over this year's original budget. Industry News said in its headline that 3.709 trillion won will go to manufacturing AI transformation.",
+          "On investment direction, Digital Daily (디지털데일리) cited AI transformation of manufacturing, fostering advanced industries, regionally led growth and strengthening resource security. EBN and Electric Times reported that the ministry is creating a special account for strengthening semiconductor industry competitiveness and a resource security fund to build a mid- to long-term support base for key industries. Newsis also mentioned a Future Response Fund, but its summary is cut off, so specific details are not confirmed.",
+          "There are also recent developments. On Nov. 30, Industry News reported that Rep. Lim Moon-young of the Democratic Party of Korea urged that 52.5 billion won be newly included in the 2027 budget bill for a support program for first steps in manufacturing AI for small and midsize businesses. Whether this program was included in the final budget is not confirmed in the summaries of this industry ministry budget coverage.",
+          "Glossary: A special account is an account the state manages separately from the general account for a specific project. A fund is money the government sets up and operates separately for a specific purpose."
+        ]
+      }
     },
     {
       "id": "s20261203-bf603eeb19cb",
@@ -1487,7 +1613,22 @@
           "link": "https://www.ddaily.co.kr/page/view/2026113017391075260"
         }
       ],
-      "auto": true
+      "auto": true,
+      "en": {
+        "title": "OpenAI's dots Links With 8 Korean Firms Including Olive Young and Musinsa, Expands to Plus",
+        "points": [
+          "dots links with 8 Korean shopping and lifestyle platforms",
+          "Use widened to ChatGPT Plus users",
+          "Korea is No. 3 in the world for dots users"
+        ],
+        "body": [
+          "OpenAI is linking ChatGPT's AI agent dots with eight domestic shopping and lifestyle platforms and widening access to ChatGPT Plus plans. According to Betanews (베타뉴스), OpenAI announced this on the 3rd, and until now dots could be used only on some plans such as ChatGPT Pro. AI Times reported that dots has been available only on some plans since its launch in September.",
+          "Olive Young, Musinsa, NOL, Gmarket, Kurly, Yogiyo and Kyobo Book Centre were introduced as partners. Digital Today (디지털투데이) reported that dots supports product search, comparison and adding items to carts on these platforms. Digital Daily (디지털데일리) gave a usage example in which a user asks ChatGPT for a product to moisturize skin before bed, and it picks a sleeping pack and adds it to an Olive Young cart. That outlet described the partnership areas as shopping and travel platforms, while Betanews wrote shopping and lifestyle platforms.",
+          "Digital Daily reported on Musinsa's position. Musinsa is speeding up collaboration with global AI platforms alongside developing its own AI shopping service, and its strategy is to widen customer touchpoints by creating routes to browse products beyond its own app and website.",
+          "There are also recent developments. On Nov. 30, marking the fourth anniversary of ChatGPT's public release, OpenAI released its ChatGPT 2026 review. According to AI Times and Chosun Biz, Korea ranks No. 3 in the world in weekly active dots users and in the top five for paid ChatGPT Pro subscribers. IT Chosun and Digital Daily reported that weekly active ChatGPT users in Korea grew by more than 40% from a year earlier.",
+          "Glossary: An AI agent is an AI that splits a task a user gives it into several steps and handles it on its own. A plan expansion means the range of subscription tiers that can use the same feature gets wider."
+        ]
+      }
     },
     {
       "id": "s20261203-2cc819397a29",
@@ -1537,7 +1678,21 @@
           "link": "https://www.industrynews.co.kr/news/articleView.html?idxno=90744"
         }
       ],
-      "auto": true
+      "auto": true,
+      "en": {
+        "title": "Qualcomm Holds Edge AI Demo Day in Tokyo for 15 Asia-Pacific Startups",
+        "points": [
+          "Qualcomm APAC demo day held in Tokyo",
+          "15 startups from Korea, Japan and Singapore demonstrate",
+          "Second year, supporting edge AI commercialization"
+        ],
+        "body": [
+          "Qualcomm held the Qualcomm AI Innovator Program (QAIPI) 2026 APAC Demo Day in Tokyo, Japan, and unveiled edge AI technology. According to Digital Today (디지털투데이) and IT Chosun, Qualcomm announced this on the 3rd, and 15 startups from Korea, Japan and Singapore took part. Digital Today reported in its headline that five of them are Korean startups.",
+          "The Elec (디일렉) and IT Chosun described the nature of the program. The Elec wrote that Qualcomm supported edge AI technology development and commercialization for the 15 companies and reported that this is the second year. IT Chosun reported that there were more than 100 applicant companies.",
+          "Industry News (인더스트리뉴스) introduced the demonstrations. The participating startups showed technologies they developed themselves, such as autonomous robots for construction sites and AI for industrial inspection, and it described them as cases of applying edge AI, which processes data on devices or field equipment, to each industry.",
+          "Glossary: Edge AI is an approach in which AI computation is handled on the device itself, such as a smartphone, robot or field equipment, instead of sending data to the cloud."
+        ]
+      }
     },
     {
       "id": "s20261203-69c215672b90",
@@ -1612,7 +1767,22 @@
           "link": "https://it.chosun.com/news/articleView.html?idxno=3000000002266"
         }
       ],
-      "auto": true
+      "auto": true,
+      "en": {
+        "title": "Bespin Global Shows HelpNow Agentic AI 4.0 at Softwave",
+        "points": [
+          "HelpNow agentic AI v4.0 unveiled",
+          "Softwave 2026 runs through the 4th at COEX",
+          "42Maru also shows public and defense platform"
+        ],
+        "body": [
+          "Bespin Global will show its HelpNow agentic AI platform v4.0 at AI x Softwave 2026. According to Techworld News, the platform understands tasks, carries them out and then verifies the results. iNews24 described HelpNow as an integrated AX platform for building, deploying and operating enterprise AI agents. Industry News (인더스트리뉴스) reported that the event is the 11th Korea Software Fair and runs through the 4th in Hall A at COEX.",
+          "VentureSquare (벤처스퀘어) summarized how it secures reliability. It said the platform ensures the reliability of AI answers through agentic RAG, an MCP broker and an isolated execution environment. Industry News wrote in its headline that public-sector cases such as Korea Hydro & Nuclear Power will also be shown.",
+          "At the same event, 42Maru will also show an agentic AI platform specialized for the public sector and defense from the 2nd to the 4th. According to Techworld News, 42Maru is presenting the theme of public-sector AX as a single AI platform at the joint pavilion of the Korea Artificial Intelligence Software Industry Association (KOSA), and Helloti (헬로티) reported that it is a specialized platform spanning the public sector, defense and industrial sites.",
+          "There are also recent developments. On Dec. 1, Bespin Global published its 2027 AI market outlook report. According to Techworld News and IT Chosun, the report forecast that in 2027 companies' AI competitiveness will be judged by financial results rather than the size of investment. VentureSquare reported that it cited four changes: proving financial results, AI integration centered on core workflows, autonomous task execution by AI, and a shift in how companies operate.",
+          "Glossary: RAG (retrieval-augmented generation) is an approach in which AI searches external documents and refers to them before generating an answer. MCP (Model Context Protocol) is an open protocol that defines how AI models connect to external tools and data."
+        ]
+      }
     },
     {
       "id": "b20261202",
