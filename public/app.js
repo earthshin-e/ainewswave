@@ -292,7 +292,7 @@
       ${st.points && st.points.length ? `<section class="points"><h2>핵심 요약</h2><ul>${st.points.map((x) => `<li>${esc(x)}</li>`).join('')}</ul></section>` : ''}
       <div class="story-body">${st.body.map(bodyP).join('')}</div>
       <section class="rel src"><h2>출처 <span>${st.sources.length}</span></h2><ul>${srcs}</ul></section>
-      <p class="note">이 글은 위 매체들의 보도에서 확인된 사실을 바탕으로 AI가 작성했고, 발행 뒤에도 검토와 근거 점검을 거칩니다. 자세한 내용은 각 언론사 원문을 확인하세요.</p>
+      <p class="note">이 글은 위 매체들의 보도에서 확인된 사실을 바탕으로 AI가 작성했고, 발행 뒤에도 검토와 근거 점검을 거칩니다. 자세한 내용은 각 언론사 원문을 확인하세요. 오류를 발견하셨다면 <a href="/contact.html">정정 요청</a>으로 알려 주세요.</p>
     </article>`;
   }
 

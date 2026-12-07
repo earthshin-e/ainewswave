@@ -100,7 +100,7 @@ ${digestOf.has(st.id) ? '<meta name="robots" content="noindex,follow">\n' : ''}$
     ${st.body.map(bodyP).join('\n    ')}
     <h2>출처</h2>
     <details class="srcs"${st.sources.length <= 3 ? ' open' : ''}><summary>출처 ${st.sources.length}곳${st.sources.length <= 3 ? '' : ' 펼치기'}</summary><ul>${st.sources.map((x) => `<li><strong>${esc(x.name)}</strong> <a href="${esc(x.link)}" rel="noopener nofollow" target="_blank">${esc(x.title)}</a></li>`).join('')}</ul></details>
-    <p class="meta">이 글은 위 매체들의 보도에서 확인된 사실을 바탕으로 AI가 작성했고, 발행 뒤에도 검토와 근거 점검을 거칩니다. 자세한 내용은 각 언론사 원문을 확인하세요.</p>
+    <p class="meta">이 글은 위 매체들의 보도에서 확인된 사실을 바탕으로 AI가 작성했고, 발행 뒤에도 검토와 근거 점검을 거칩니다. 자세한 내용은 각 언론사 원문을 확인하세요. 오류를 발견하셨다면 <a href="../contact.html">정정 요청</a>으로 알려 주세요.</p>
   </article>
   <p class="share"><button type="button" class="sharebtn" data-t="${esc(st.title)}">공유하기</button><a href="/recap/feed.xml">RSS로 구독</a></p>
   ${(storyKw.get(st.id) || []).filter((k) => kwStories.has(k)).length ? `<h2>관련 키워드</h2>
@@ -121,7 +121,8 @@ ${digestOf.has(st.id) ? '<meta name="robots" content="noindex,follow">\n' : ''}$
 // 얇은 정리 기사 합치기(2026-10-26): 정리 기사 본문이 중앙값 256자라 구글이 "발견됨, 색인 안 됨"으로 미룹니다.
 // 본문 THIN_MAX 자 미만인 정리 기사는(2026-12-04부터 기자 기사도 같은 기준, 영문판 개별 페이지도 함께 noindex) 같은 날 글끼리 날짜별 모음 페이지(/recap/d<날짜>.html)로 묶어 색인 대상으로 삼고,
 // 개별 페이지는 noindex,follow 로 두며 사이트맵과 피드에서 뺍니다(모음 페이지가 내용을 모두 담고 개별 페이지로 링크합니다).
-const THIN_MAX = 500;
+// 2026-12-06 500에서 700으로 올림(색인 대상은 본문 700자 이상만, 시험 중이며 사이트맵 변화를 지켜봅니다).
+const THIN_MAX = 700;
 const bodyLen = (s) => s.body.join('').replace(/\s/g, '').length;
 const ymd = (iso) => { const d = new Date(new Date(iso).getTime() + 9 * 3600000); return `${d.getUTCFullYear()}${String(d.getUTCMonth() + 1).padStart(2, '0')}${String(d.getUTCDate()).padStart(2, '0')}`; };
 const ymdLabel = (k) => `${Number(k.slice(4, 6))}월 ${Number(k.slice(6, 8))}일`;
@@ -427,7 +428,7 @@ for (const st of enStories) {
     ${e.body.map(bodyP).join('\n    ')}
     <h2>Sources (in Korean)</h2>
     <ul>${st.sources.map((s) => `<li><a href="${esc(s.link)}" rel="noopener" target="_blank">${esc(s.name)}</a></li>`).join('')}</ul>
-    <p class="meta">Written by AI from facts confirmed across the Korean reports above, and checked and reviewed after publication. Translated from the <a href="/recap/${esc(st.id)}.html">Korean version</a>.</p>
+    <p class="meta">Written by AI from facts confirmed across the Korean reports above, and checked and reviewed after publication. Translated from the <a href="/recap/${esc(st.id)}.html">Korean version</a>. Found an error? <a href="/contact.html">Report a correction</a>.</p>
   </article>
 </main>
 ` + enFoot);

@@ -1,4 +1,4 @@
-const CACHE = 'ainewswave-v53';
+const CACHE = 'ainewswave-v54';
 const SHELL = ['./', 'index.html', 'style.css', 'app.js', 'manifest.webmanifest', 'icon.svg', 'consent.js', 'feedback.js'];
 
 self.addEventListener('install', (e) => {
