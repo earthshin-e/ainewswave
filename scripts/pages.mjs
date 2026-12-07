@@ -25,6 +25,8 @@ const topicFile = (c) => `topic-${TOPICS[c] || 'general'}.html`;
 // 키워드 모음 페이지(/recap/kw/<키워드>.html, 2026-10-17): 상단 탭 키워드 후보(scripts/keywords.mjs)마다 그 키워드가 제목이나 핵심 요약에 나온 정리 기사를 모읍니다.
 // 정리 기사 하나는 짧아도 모음 페이지는 내용이 많고 날마다 늘어 검색어와 잘 맞습니다. 정리 기사가 3건 이상인 키워드만 만듭니다.
 const KW_MIN = 3;
+// 키워드 모음 색인 기준(2026-12-06): 정리 기사 8건 이상인 키워드만 색인하고 나머지는 noindex,follow 로 두며 사이트맵에서 뺍니다.
+const KW_INDEX_MIN = 8;
 const kwFile = (k) => `${k.replace(/\s+/g, '-')}.html`;
 // 기자 페이지(/recap/author/<이름>.html, 2026-10-17): 바이라인을 누르면 그 기자의 기사 목록으로 갑니다.
 const authorFile = (n) => `${n.toLowerCase().replace(/[^a-z0-9]+/g, '-')}.html`;
@@ -65,7 +67,7 @@ function page(st, others, nav) {
 <title>${esc(st.title)} | AI 뉴스웨이브</title>
 <meta name="description" content="${esc(desc)}">
 <link rel="canonical" href="${url}">
-${digestOf.has(st.id) ? '<meta name="robots" content="noindex,follow">\n' : ''}${st.en && st.en.title ? `<link rel="alternate" hreflang="ko" href="${url}">\n<link rel="alternate" hreflang="en" href="${SITE}/en/recap/${st.id}.html">` : ''}
+${digestOf.has(st.id) ? '<meta name="robots" content="noindex,follow">\n' : ''}${st.en && st.en.title && enIndexable(st) ? `<link rel="alternate" hreflang="ko" href="${url}">\n<link rel="alternate" hreflang="en" href="${SITE}/en/recap/${st.id}.html">` : ''}
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="AI 뉴스웨이브">
 <meta property="og:title" content="${esc(st.title)}">
@@ -132,6 +134,9 @@ for (const s of stories) if (isThin(s)) { const k = ymd(s.published); if (!diges
 for (const [k, l] of [...digestGroups]) if (l.length < 2) digestGroups.delete(k);
 const digestOf = new Map();
 for (const [k, l] of digestGroups) for (const s of l) digestOf.set(s.id, k);
+// 영문 개별 페이지 색인 범위(2026-12-06): 브리핑과 본문 1000자 이상 기사만 색인합니다. 나머지는 noindex,follow, 사이트맵과 영문 피드에서 뺍니다.
+const EN_MIN = 1000;
+const enIndexable = (s) => !digestOf.has(s.id) && (s.type === 'briefing' || bodyLen(s) >= EN_MIN);
 const digestFile = (k) => `d${k}.html`;
 const digestKeys = [...digestGroups.keys()].sort().reverse();
 
@@ -176,7 +181,7 @@ const group = (list) => {
 };
 const briefs = sorted.filter((x) => x.type === 'briefing');
 const plain = sorted.filter((x) => x.type !== 'briefing');
-const listPage = ({ title, desc, canon, main }) => `<!doctype html>
+const listPage = ({ title, desc, canon, main, robots = '' }) => `<!doctype html>
 <html lang="ko">
 <head>
 <meta charset="utf-8">
@@ -184,6 +189,7 @@ const listPage = ({ title, desc, canon, main }) => `<!doctype html>
 <title>${esc(title)} | AI 뉴스웨이브</title>
 <meta name="description" content="${esc(desc)}">
 <link rel="canonical" href="${SITE}/recap/${canon}">
+${robots}
 <link rel="icon" href="../icon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="../page.css">
 <link rel="alternate" type="application/rss+xml" title="AI 뉴스웨이브 정리 기사" href="/recap/feed.xml">
@@ -242,12 +248,24 @@ for (const f of await readdir(kwDir)) if (!kwSorted.some(([k]) => kwFile(k) === 
 for (const [k, list] of kwSorted) {
   const l = [...list].sort((x, y) => new Date(y.published) - new Date(x.published));
   const first = dayKey(l[l.length - 1].published), last = dayKey(l[0].published);
+  // 우리 수집 데이터에서 계산한 키워드 흐름(보도량 변화, 함께 나온 키워드, 근거 매체 수). 사실 진술은 모두 집계값입니다.
+  const DAY = 86400000, nowMs = Date.now();
+  const inRange = (x, a, b) => { const age = nowMs - new Date(x.published).getTime(); return age >= a * DAY && age < b * DAY; };
+  const recent7 = l.filter((x) => inRange(x, 0, 7)).length, prev7 = l.filter((x) => inRange(x, 7, 14)).length;
+  const trend = recent7 > prev7 ? '늘었습니다' : recent7 < prev7 ? '줄었습니다' : '비슷했습니다';
+  const co = new Map(); for (const x of l) for (const c of storyKw.get(x.id) || []) if (c !== k && kwStories.has(c)) co.set(c, (co.get(c) || 0) + 1);
+  const coTop = [...co.entries()].sort((a, b) => b[1] - a[1]).slice(0, 4);
+  const srcNames = new Set(); for (const x of l) for (const s of x.sources || []) srcNames.add(s.name);
+  const flow = `<h2>${esc(k)} 키워드 흐름</h2>
+  <p>최근 7일에 ${recent7}건, 그 앞 7일에 ${prev7}건이 나와 보도량이 ${trend}. 지금까지 이 키워드 정리 기사 ${l.length}건의 근거가 된 기사는 ${srcNames.size}개 매체에서 나왔습니다.${coTop.length ? ` 이 키워드와 함께 가장 자주 나온 키워드는 ${coTop.map(([c, n]) => `${esc(c)}(${n}건)`).join(', ')}입니다.` : ''} 위 수치는 AI 뉴스웨이브가 수집한 기사에서 직접 센 값입니다.</p>`;
   const html = listPage({
     title: `${k} AI 뉴스 총정리, 최신 ${l.length}건 한눈에`,
     desc: `${k} 관련 AI 뉴스를 매일 업데이트합니다. 최신 글: ${l[0].title.slice(0, 48)}. 여러 매체 보도에서 확인된 사실만 모은 정리 기사 ${l.length}건, ${last}까지.`,
     canon: `kw/${encodeURI(kwFile(k))}`,
+    robots: l.length < KW_INDEX_MIN ? '<meta name="robots" content="noindex,follow">' : '',
     main: `  <h1>${esc(k)} AI 뉴스 총정리</h1>
   <p>${esc(k)} 관련 소식을 여러 매체 보도에서 확인된 사실만 모아 새로 쓴 정리 기사 ${l.length}건입니다(${first}부터 ${last}까지). 글마다 근거가 된 언론사 기사를 밝힙니다.</p>
+  ${flow}
   <ul class="cards">${l.map((x) => `<li><a href="../${esc(x.id)}.html">${esc(x.title)}</a>${x.points && x.points[0] ? `<br><span class="sum">${esc(x.points.join(', '))}</span>` : ''}<br><span class="meta">${x.type === 'briefing' ? 'AI 브리핑 | ' : ''}${kstDate(x.published)} | ${x.sources.length}개 매체</span></li>`).join('')}</ul>
   <h2>다른 키워드</h2>
   ${kwNav(k).replaceAll('KWBASE', '')}
@@ -419,7 +437,7 @@ for (const st of enStories) {
   const e = st.en, url = `${SITE}/en/recap/${st.id}.html`;
   const ld = { '@context': 'https://schema.org', '@type': 'NewsArticle', headline: e.title, inLanguage: 'en', datePublished: st.published, description: (e.points || []).join('. ').slice(0, 150), mainEntityOfPage: url,
     author: { '@type': 'Organization', name: 'AI NewsWave', url: SITE }, publisher: { '@type': 'Organization', name: 'AI NewsWave', logo: { '@type': 'ImageObject', url: `${SITE}/icon512.png` } } };
-  await writeFile(path.join(erdir, `${st.id}.html`), enHead(`${e.title} | AI NewsWave`, (e.points || []).join('. ').slice(0, 150), url, `${SITE}/recap/${st.id}.html`, `${digestOf.has(st.id) ? '<meta name="robots" content="noindex,follow">\n' : ''}<script type="application/ld+json">${JSON.stringify(ld).replace(/</g, '\\u003c')}</script>`) + `<main class="wrap">
+  await writeFile(path.join(erdir, `${st.id}.html`), enHead(`${e.title} | AI NewsWave`, (e.points || []).join('. ').slice(0, 150), url, `${SITE}/recap/${st.id}.html`, `${!enIndexable(st) ? '<meta name="robots" content="noindex,follow">\n' : ''}<script type="application/ld+json">${JSON.stringify(ld).replace(/</g, '\\u003c')}</script>`) + `<main class="wrap">
   <article>
     <p class="meta">${st.type === 'briefing' ? 'AI Briefing' : 'Korea AI News'}</p>
     <h1>${esc(e.title)}</h1>
@@ -457,7 +475,7 @@ await writeFile(path.join(edir, 'feed.xml'), `<?xml version="1.0" encoding="UTF-
   <link>${SITE}/en/</link>
   <description>Daily briefings and news recaps on the Korean AI industry, compiled from Korean media reports.</description>
   <language>en</language>
-${enStories.filter((s) => !digestOf.has(s.id)).slice(0, 500).map((s) => `  <item>
+${enStories.filter(enIndexable).slice(0, 500).map((s) => `  <item>
     <title>${acdata(s.en.title)}</title>
     <link>${SITE}/en/recap/${s.id}.html</link>
     <guid isPermaLink="true">${SITE}/en/recap/${s.id}.html</guid>
@@ -528,10 +546,10 @@ const urls = [
   { loc: `${SITE}/`, lastmod: now, freq: 'hourly', pri: '1.0' },
   { loc: `${SITE}/recap/`, lastmod: now, freq: 'daily', pri: '0.9' },
   ...plainCats.map((c) => ({ loc: `${SITE}/recap/${topicFile(c)}`, lastmod: now, freq: 'daily', pri: '0.6' })),
-  ...kwSorted.map(([k]) => ({ loc: `${SITE}/recap/kw/${encodeURI(kwFile(k))}`, lastmod: now, freq: 'daily', pri: '0.7' })),
+  ...kwSorted.filter(([, kl]) => kl.length >= KW_INDEX_MIN).map(([k]) => ({ loc: `${SITE}/recap/kw/${encodeURI(kwFile(k))}`, lastmod: now, freq: 'daily', pri: '0.7' })),
   ...['about', 'privacy', 'contact'].map((p) => ({ loc: `${SITE}/${p}.html`, freq: 'monthly', pri: '0.3' })),
   { loc: `${SITE}/en/`, lastmod: now, freq: 'daily', pri: '0.8' },
-  ...enStories.filter((s) => !digestOf.has(s.id)).map((s) => ({ loc: `${SITE}/en/recap/${s.id}.html`, lastmod: s.published, freq: 'never', pri: '0.7' })),
+  ...enStories.filter(enIndexable).map((s) => ({ loc: `${SITE}/en/recap/${s.id}.html`, lastmod: s.published, freq: 'never', pri: '0.7' })),
   ...digestKeys.map((k) => ({ loc: `${SITE}/recap/${digestFile(k)}`, lastmod: digestGroups.get(k).map((s) => s.published).sort().pop(), freq: 'daily', pri: '0.8' })),
   ...stories.filter((s) => !digestOf.has(s.id)).map((s) => ({ loc: `${SITE}/recap/${s.id}.html`, lastmod: s.published, freq: 'never', pri: s.type === 'briefing' ? '0.8' : '0.7' })),
 ];
