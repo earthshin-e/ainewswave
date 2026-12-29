@@ -20,16 +20,16 @@ else {
   if (now - newest > 12 * 3600000) problems.push(`가장 최근 기사가 ${Math.round((now - newest) / 3600000)}시간 전입니다. 수집이 멈췄을 수 있습니다.`);
 }
 
-// 매일 18:30(한국 시간) 정리 기사 작성 예약 작업이 돌았는지 봅니다(2026-12-22). 한국 시간 22시 이후에 오늘 날짜로 공개된 정리 기사나 브리핑이 하나도 없으면 알립니다.
+// 매일 22시(한국 시간) 일일 루틴 예약 작업이 정리 기사를 썼는지 봅니다(2026-12-22, 12/29 일일 루틴 22시 통일에 맞춰 기준을 22시에서 23시로 변경). 한국 시간 23시 이후에 오늘 날짜로 공개된 정리 기사나 브리핑이 하나도 없으면 알립니다.
 // 같은 날 알림이 반복되지 않도록 보낸 날짜를 public/data/nowrite-alert.json 에 남기고, 워크플로가 다음 실행 때 직전 배포본에서 이어 받습니다.
 const st = await read('public/data/stories.json');
-if (st && kstHour >= 22) {
+if (st && kstHour >= 23) {
   const kstDay = (t) => new Date(new Date(t).getTime() + 9 * 3600000).toISOString().slice(0, 10);
   const today = kstDay(now);
   const wroteToday = (st.stories || []).some((s) => s.published && kstDay(s.published) === today);
   const sent = await read('public/data/nowrite-alert.json');
   if (!wroteToday && sent?.date !== today) {
-    problems.push(`오늘(${today}) 공개된 정리 기사나 브리핑이 아직 없습니다. 18:30 예약 작업(ainewswave-write-daily)이 돌지 않았을 수 있습니다. Mac 이 꺼져 있었는지 확인하세요.`);
+    problems.push(`오늘(${today}) 공개된 정리 기사나 브리핑이 아직 없습니다. 22시 예약 작업(daily-2200-ainewswave)이 돌지 않았을 수 있습니다. Mac 이 꺼져 있었는지 확인하세요.`);
     await writeFile(path.join(root, 'public/data/nowrite-alert.json'), JSON.stringify({ date: today }));
   }
 }
