@@ -49,36 +49,24 @@
 
   const STAR = '<svg viewBox="0 0 24 24" width="22" height="22"><path d="M12 3.5l2.6 5.4 5.9.8-4.3 4.1 1 5.9L12 16.9 6.8 19.7l1-5.9L3.5 9.7l5.9-.8z"/></svg>';
 
-  // 이미지가 없으면 넓은 화면에서는 주제 색상 블록을, 좁은 화면에서는 아무것도 보여주지 않습니다.
-  function card(a, i) {
+  // 첫 화면 개편(2027-01-01): 언론사 기사는 사진과 요약 발췌 없이 제목, 매체, 시각만 한 줄 목록으로 보여 줍니다.
+  // 요약과 원문 링크는 기사를 눌렀을 때 열리는 상세 화면(#a/기사id)에 그대로 있습니다.
+  function card(a) {
     const on = !!state.bookmarks[a.id];
-    const feature = i === 0 && !state.q && !state.saved;
-    // 언론사 이미지가 없으면 Unsplash 자료 사진(있을 때)을, 그것도 없으면 주제 색 블록을 씁니다.
-    const media = !a.image && a.photo
-      ? `<div class="media stock"><img src="${esc(a.photo.url)}" alt="" loading="lazy" onerror="this.parentNode.innerHTML='<div class=&quot;ph&quot; aria-hidden=&quot;true&quot;>${esc(a.category)}</div>'"><span class="credit">자료 사진</span></div>`
-      : a.image
-      ? `<div class="media"><img src="${esc(a.image)}" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.parentNode.innerHTML='<div class=&quot;ph&quot; aria-hidden=&quot;true&quot;>${esc(a.category)}</div>'"></div>`
-      : `<div class="media"><div class="ph" aria-hidden="true">${esc(a.category)}</div></div>`;
-    return `<article class="card${feature ? ' feature' : ''}" data-cat="${esc(a.category)}">
+    return `<article class="card" data-cat="${esc(a.category)}">
       <a class="body" href="#a/${esc(a.id)}">
-        ${media}
-        <div class="txt">
-          <span class="tag">${esc(a.category)}</span>
-          <h2>${esc(a.title)}</h2>
-          ${a.summary ? `<p>${esc(a.summary)}</p>` : ''}
-        </div>
+        <h3>${esc(a.title)}</h3>
+        <span class="cmeta"><span class="src">${esc(a.source)}</span>${a.newsroom ? '<span class="nr">기업 뉴스룸</span>' : ''}<time datetime="${esc(a.published)}">${ago(a.published)}</time><span class="tag">${esc(a.category)}</span></span>
       </a>
-      <div class="cfoot">
-        <span class="src">${esc(a.source)}</span>${a.newsroom ? '<span class="nr">기업 뉴스룸</span>' : ''}<span>|</span><time datetime="${esc(a.published)}">${ago(a.published)}</time>
-        <button class="bm" data-id="${esc(a.id)}" aria-pressed="${on}" aria-label="북마크">${STAR}</button>
-      </div>
+      <button class="bm" data-id="${esc(a.id)}" aria-pressed="${on}" aria-label="북마크">${STAR}</button>
     </article>`;
   }
 
   function render() {
     const list = filtered();
-    renderHot(list);
+    // 정리 기사 칸을 먼저 정해야 전광판이 그 칸과 겹치는 항목을 뺄 수 있습니다.
     renderBrief();
+    renderHot(list);
     const part = list.slice(0, state.shown);
     $('#list').innerHTML = part.length
       ? part.map(card).join('')
@@ -89,6 +77,8 @@
     const n = state.picked.size;
     $('#btnSource').textContent = n ? `매체 ${n}곳 선택` : '전체 매체';
     $('#btnSource').classList.toggle('on', n > 0);
+    const ph = $('#pressTitle');
+    if (ph) ph.firstChild.textContent = state.saved ? '북마크한 기사 ' : state.q ? '검색 결과 ' : '언론사 AI 기사 ';
   }
 
   // ---- 기사 상세 ----
@@ -139,7 +129,7 @@
       out.push(g);
     }
     out.sort((p, q) => q.outlets - p.outlets || new Date(q.lead.published) - new Date(p.lead.published));
-    return out.slice(0, 5);
+    return out.slice(0, 12);
   }
 
   // 제목 유사도로 갈라진 같은 사건 묶음을 한 번 더 합칩니다. 오탐을 피하려고 보수적으로 잡습니다:
@@ -196,9 +186,11 @@
     const box = $('#brief');
     const b = state.stories.filter((s) => s.type === 'briefing').sort((p, q) => new Date(q.published) - new Date(p.published))[0];
     // 배포 때 index.html 에 미리 그린 정리 기사 칸(#recaps)이 있으면 브리핑은 그 안에 있으므로 한 줄 브리핑은 숨깁니다.
+    // 검색, 북마크, 키워드, 매체 선택 중에는 걸러진 기사 목록이 바로 보이도록 이 칸을 숨깁니다.
     const recaps = $('#recaps');
-    if (recaps) recaps.hidden = !!(state.q || state.saved);
-    box.hidden = !b || state.q || state.saved || !!recaps;
+    const narrowed = !!(state.q || state.saved || state.kws.size || state.picked.size);
+    if (recaps) recaps.hidden = narrowed;
+    box.hidden = !b || narrowed || !!recaps;
     if (b) box.innerHTML = `<a href="#s/${esc(b.id)}"><b>AI 브리핑</b><span>${esc(b.title)}</span><i aria-hidden="true">→</i></a>`;
   }
 
@@ -210,9 +202,8 @@
 
   function renderHot(list) {
     const box = $('#hot');
-    const top = state.q || state.saved ? [] : hot(list);
+    const top = state.q || state.saved ? [] : dedupeHot(hot(list));
     box.hidden = !top.length;
-    dedupeRecaps(top);
     if (!top.length) return;
     box.innerHTML = `<h2>지금 많이 보도되는 소식 <span>최근 48시간, 보도한 매체 수 기준</span></h2><ol>${top.map((t, i) => {
       const st = t.story;
@@ -221,21 +212,22 @@
     }).join('')}</ol>`;
   }
 
-  // 첫 화면에서 같은 소식이 순위표와 정리 기사 목록에 겹쳐 나오지 않도록, 순위표에 오른 정리 기사는 아래 목록에서 숨깁니다.
-  // 전부 겹치는 경우에는 목록이 비지 않게 그대로 둡니다.
-  function dedupeRecaps(top) {
-    const ol = document.querySelector('#recaps ol');
-    if (!ol) return;
-    const used = new Set(top.filter((t) => t.story).map((t) => t.story.id));
-    const items = [...ol.children];
-    const dup = items.map((li) => {
-      const a = li.querySelector('a');
-      const m = a && /([^/]+)\.html$/.exec(a.getAttribute('href') || '');
-      return !!(m && used.has(m[1]));
-    });
-    const keep = dup.filter((x) => !x).length;
-    items.forEach((li, i) => { li.hidden = keep > 0 && dup[i]; });
+  // 첫 화면에서 같은 소식이 겹쳐 나오지 않도록, 위쪽 정리 기사 칸에 이미 실린 정리 기사로 이어지는 전광판 항목은 뺍니다(2027-01-01).
+  // 자체 작성 글을 맨 앞에 두기로 해서, 예전처럼 정리 기사 칸 쪽을 숨기지 않고 전광판 쪽을 줄입니다.
+  const narrowMq = matchMedia('(max-width: 639px)');
+  function dedupeHot(top) {
+    const box = $('#recaps');
+    if (!box || box.hidden) return top.slice(0, 5);
+    // 640px 미만에서는 style.css 가 정리 기사 5번째부터 숨기므로 앞 4건만 '이미 보인 것'으로 칩니다.
+    // 상세 화면을 보는 동안에는 목록 전체가 display:none 이라, 요소가 실제로 보이는지로는 셀 수 없습니다.
+    const links = [...box.querySelectorAll('ol a')];
+    const shown = new Set((narrowMq.matches ? links.slice(0, 4) : links).map((a) => (/([^/]+)\.html$/.exec(a.getAttribute('href') || '') || [])[1]).filter(Boolean));
+    return top.filter((t) => !(t.story && shown.has(t.story.id))).slice(0, 5);
   }
+  // 화면 폭이 640px 경계를 넘으면 보이는 정리 기사 수가 바뀌므로 전광판을 다시 고릅니다.
+  const onNarrowChange = () => { if (state.all.length) renderHot(filtered()); };
+  if (narrowMq.addEventListener) narrowMq.addEventListener('change', onNarrowChange);
+  else if (narrowMq.addListener) narrowMq.addListener(onNarrowChange);
 
   function related(a) {
     const g = gramsOf(a);
@@ -493,7 +485,7 @@
   if (!window.__DATA__) fetch('data/stories.json', { cache: 'no-cache' }).then((r) => (r.ok ? r.json() : null)).then(applyStories).catch(() => {});
 
   renderTabs();
-  $('#list').innerHTML = '<div class="skeleton"></div><div class="skeleton"></div><div class="skeleton"></div>';
+  $('#list').innerHTML = '<div class="skeleton"></div>'.repeat(6);
   if (window.__DATA__) apply(window.__DATA__);
   else {
     // 배포 직후처럼 일시적으로 실패하는 경우가 있어 2초 간격으로 두 번 더 시도합니다.

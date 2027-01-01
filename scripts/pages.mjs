@@ -504,14 +504,26 @@ for (const n of enAuthors) await writeFile(path.join(eaDir, authorFile(n)), auth
 {
   const ipath = path.join(pub, 'index.html');
   const ihtml = await readFile(ipath, 'utf8');
+  // 첫 화면 개편(2027-01-01): 자체 작성 글(브리핑, 정리 기사)을 첫 화면 맨 앞에 제목과 2-3줄 설명으로 둡니다.
+  // 설명은 본문 첫 문단(우리가 쓴 문장)에서 앞 문장을 가져오고, 길면 160자에서 자릅니다. 날짜는 배포 시각과 무관하게 발행일로 적습니다.
   const brief = sorted.find((s) => s.type === 'briefing');
   const recent = sorted.filter((s) => s.type !== 'briefing').slice(0, 8);
-  const item = (s) => `<li data-cat="${esc(s.category)}"><a href="recap/${esc(s.id)}.html"><span class="tag">${esc(s.category)}</span><strong>${esc(s.title)}</strong>${s.points && s.points[0] ? `<span class="rp">${esc(s.points[0])}</span>` : ''}</a></li>`;
-  const block = `<!--RECAPS--><section id="recaps" class="recaps" aria-labelledby="recapsTitle">
-    <h2 id="recapsTitle">AI 브리핑과 정리 기사 <span>여러 매체 보도를 뉴스웨이브가 새로 정리한 글</span></h2>
-    ${brief ? `<a class="rbrief" href="recap/${esc(brief.id)}.html"><b>AI 브리핑</b><strong>${esc(brief.title)}</strong>${(brief.points || []).length ? `<ul>${brief.points.map((p) => `<li>${esc(p)}</li>`).join('')}</ul>` : ''}</a>` : ''}
+  const mdLabel = (iso) => { const d = new Date(new Date(iso).getTime() + 9 * 3600000); return `${d.getUTCMonth() + 1}월 ${d.getUTCDate()}일`; };
+  const lead = (s, max = 160) => {
+    const p = String((s.body || [])[0] || (s.points || []).join('. ') || '').trim();
+    if (p.length <= max) return p;
+    const cut = p.slice(0, max);
+    const end = cut.lastIndexOf('다.');
+    return end >= 40 ? cut.slice(0, end + 2) : cut.replace(/\s+\S*$/, '') + '…';
+  };
+  // 바이라인은 정리 기사 페이지처럼 'AI 뉴스웨이브'로만 적습니다(2026-12-04 가상 기자 표기 제거). 예전 글에 author 값이 남아 있어도 쓰지 않습니다.
+  const item = (s) => `<li data-cat="${esc(s.category)}"><a href="recap/${esc(s.id)}.html"><span class="rmeta"><span class="tag">${esc(s.category)}</span><time datetime="${esc(s.published)}">${mdLabel(s.published)}</time><span>AI 뉴스웨이브</span><span>매체 ${(s.sources || []).length}곳 종합</span></span><strong>${esc(s.title)}</strong><span class="rp">${esc(lead(s))}</span></a></li>`;
+  // 실을 글이 하나도 없으면 빈 상자를 그리지 않고 표시 주석만 남깁니다(다음 배포에서 다시 채워집니다).
+  const block = !brief && !recent.length ? '<!--RECAPS--><!--/RECAPS-->' : `<!--RECAPS--><section id="recaps" class="recaps" aria-labelledby="recapsTitle">
+    <h2 id="recapsTitle">뉴스웨이브 브리핑과 정리 기사 <span>여러 매체 보도에서 확인된 사실을 뉴스웨이브가 정리한 글</span></h2>
+    ${brief ? `<a class="rbrief" href="recap/${esc(brief.id)}.html"><b>AI 브리핑 <time datetime="${esc(brief.published)}">${mdLabel(brief.published)}</time></b><strong>${esc(brief.title)}</strong>${lead(brief, 200) ? `<span class="rp">${esc(lead(brief, 200))}</span>` : ''}${(brief.points || []).length ? `<ul>${brief.points.map((p) => `<li>${esc(p)}</li>`).join('')}</ul>` : ''}<span class="rgo">브리핑 읽기 →</span></a>` : ''}
     <ol>${recent.map(item).join('')}</ol>
-    <a class="rmore" href="recap/">정리 기사 전체 보기 →</a>
+    <a class="rmore" href="recap/">브리핑과 정리 기사 전체 보기 →</a>
   </section><!--/RECAPS-->`;
   const next = ihtml.replace(/<!--RECAPS-->[\s\S]*?<!--\/RECAPS-->/, block);
   if (next !== ihtml) await writeFile(ipath, next);
